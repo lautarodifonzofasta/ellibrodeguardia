@@ -70,8 +70,8 @@
     "opens": ["dolor-abdominal"],
     "dontMiss": [
       { "label": "Embarazo ectópico", "module": "ginecoobs" },
-      { "label": "Aneurisma de aorta", "module": "dolor-abdominal" },
-      { "label": "Isquemia mesentérica", "module": "dolor-abdominal" },
+      { "label": "Aneurisma de aorta", "module": "aneurisma-aorta" },
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" },
       { "label": "Torsión testicular", "module": "escroto-agudo" },
       { "label": "IAM inferior", "module": "dolor-toracico" },
       { "label": "Cetoacidosis", "module": "cad" },
@@ -85,6 +85,7 @@
     "dontMiss": [
       { "label": "Sepsis", "module": "sepsis" },
       { "label": "Meningitis o meningococcemia", "module": "meningitis" },
+      { "label": "Neutropenia febril", "module": "neutropenia-febril" },
       { "label": "Inmunosuprimido con fiebre", "module": "fiebre" },
       { "label": "Pielonefritis", "module": "itu" },
       { "label": "Fascitis necrotizante", "module": "celulitis" },
@@ -170,7 +171,7 @@
     "aliases": ["dolor lumbar", "lumbalgia", "dolor de cintura", "ciática"],
     "opens": ["lumbalgia", "colico-renal"],
     "dontMiss": [
-      { "label": "Aneurisma de aorta", "module": "lumbalgia" },
+      { "label": "Aneurisma de aorta", "module": "aneurisma-aorta" },
       { "label": "Cauda equina", "module": "lumbalgia" },
       { "label": "Espondilodiscitis", "module": "lumbalgia" },
       { "label": "Absceso epidural", "module": null },
@@ -230,7 +231,7 @@
       { "label": "Gangrena de Fournier", "module": "escroto-agudo" },
       { "label": "Hernia inguinal estrangulada", "module": "escroto-agudo" },
       { "label": "Cólico renal (dolor referido)", "module": "colico-renal" },
-      { "label": "Aneurisma de aorta abdominal", "module": "dolor-abdominal" },
+      { "label": "Aneurisma de aorta abdominal", "module": "aneurisma-aorta" },
       { "label": "Torsión testicular", "module": "escroto-agudo" }
     ]
   },
@@ -307,7 +308,7 @@
       { "label": "Cetoacidosis", "module": "cad" },
       { "label": "Intoxicación por CO", "module": "monoxido" },
       { "label": "Sepsis", "module": "sepsis" },
-      { "label": "Isquemia mesentérica", "module": "dolor-abdominal" }
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" }
     ]
   },
   {
@@ -352,6 +353,31 @@
       { "label": "Lesión vascular", "module": "trauma-menor" },
       { "label": "Fractura de cadera", "module": "trauma-menor" },
       { "label": "Escafoides", "module": "trauma-menor" }
+    ]
+  },
+  {
+    "title": "Prurito",
+    "aliases": ["picazón", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "ronchas", "urticaria", "sarpullido que pica"],
+    "opens": ["prurito"],
+    "dontMiss": [
+      { "label": "Anafilaxia", "module": "anafilaxia" },
+      { "label": "Farmacodermia grave", "module": "prurito" },
+      { "label": "Escabiosis", "module": "prurito" },
+      { "label": "Colestasis", "module": "prurito" },
+      { "label": "Colestasis del embarazo", "module": "hepato-embarazo" },
+      { "label": "Linfoma", "module": "prurito" }
+    ]
+  },
+  {
+    "title": "No elimina gases ni materia fecal",
+    "aliases": ["no elimina gases", "no va de cuerpo", "panza hinchada", "distensión abdominal", "vómitos y distensión", "constipado con vómitos"],
+    "opens": ["obstruccion-intestinal"],
+    "dontMiss": [
+      { "label": "Hernia estrangulada", "module": "hernia-complicada" },
+      { "label": "Isquemia intestinal", "module": "isquemia-mesenterica" },
+      { "label": "Vólvulo", "module": "obstruccion-intestinal" },
+      { "label": "Cáncer de colon", "module": "obstruccion-intestinal" },
+      { "label": "Hipokalemia (íleo)", "module": "hipokalemia" }
     ]
   }
 ]

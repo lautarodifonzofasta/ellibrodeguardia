@@ -62,6 +62,36 @@ const homeBox = [
   ['escafoides', 'trauma-menor'],
   ['golpe en la cabeza', 'tec'],
   ['herida de arma blanca', 'politrauma'],
+  ['fiebre en quimioterapia', 'neutropenia-febril'],
+  ['paciente oncológico con fiebre', 'neutropenia-febril'],
+  ['neutropenia', 'neutropenia-febril'],
+  ['le pica todo el cuerpo', 'prurito'],
+  ['picazón', 'prurito'],
+  ['sarna', 'prurito'],
+  ['sodio alto', 'hipernatremia'],
+  ['potasio bajo', 'hipokalemia'],
+  ['hipopotasemia', 'hipokalemia'],
+  ['calcio bajo', 'hipocalcemia'],
+  ['tetania', 'hipocalcemia'],
+  ['calcio alto', 'hipercalcemia'],
+  ['magnesio', 'hipomagnesemia'],
+  ['torsades', 'hipomagnesemia'],
+  ['apendicitis', 'apendicitis'],
+  ['dolor en fosa ilíaca derecha', 'apendicitis'],
+  ['diverticulitis', 'diverticulitis'],
+  ['no elimina gases', 'obstruccion-intestinal'],
+  ['oclusión intestinal', 'obstruccion-intestinal'],
+  ['vólvulo', 'obstruccion-intestinal'],
+  ['isquemia mesentérica', 'isquemia-mesenterica'],
+  ['dolor desproporcionado', 'isquemia-mesenterica'],
+  ['úlcera perforada', 'perforacion-visceral'],
+  ['abdomen en tabla', 'perforacion-visceral'],
+  ['peritonitis', 'perforacion-visceral'],
+  ['hernia atascada', 'hernia-complicada'],
+  ['bulto en la ingle', 'hernia-complicada'],
+  ['aneurisma de aorta', 'aneurisma-aorta'],
+  ['masa pulsátil', 'aneurisma-aorta'],
+  ['abdomen agudo', 'dolor-abdominal'],
 ];
 
 const anyBox = [
@@ -101,6 +131,22 @@ test('lower GI bleeding also brings the chief complaint card with «No te olvide
   const r = first('rectorragia', HOME);
   assert.equal(r.id, 'hemorragia-digestiva');
   assert.ok(r.dontMiss.some(d => d.label === 'Shock hemorrágico'));
+});
+
+test('sub-modules: "parent" names an existing module of the same category, listed before its children', () => {
+  const ids = Object.keys(meta);
+  for (const [id, m] of Object.entries(meta)) {
+    if (!m.parent) continue;
+    assert.ok(meta[m.parent], `${id}: parent "${m.parent}" does not exist`);
+    assert.equal(m.category, meta[m.parent].category, `${id}: must share its parent's category`);
+    assert.ok(ids.indexOf(m.parent) < ids.indexOf(id), `${id}: must come after its parent in meta.json`);
+  }
+});
+
+test('the new chief complaints carry their «No te olvides»', () => {
+  assert.deepEqual(first('picazón', HOME).dontMiss.map(d => d.label).slice(0, 4),
+    ['Anafilaxia', 'Farmacodermia grave', 'Escabiosis', 'Colestasis']);
+  assert.ok(first('febril', HOME).dontMiss.some(d => d.module === 'neutropenia-febril'));
 });
 
 test('«No te olvides» order for testicular and abdominal pain (only the first 4 are shown)', () => {

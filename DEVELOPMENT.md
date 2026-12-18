@@ -111,7 +111,10 @@ Puntos importantes de JSON (así se llama este formato) para no romperlo:
 - Cada línea, salvo la última del bloque, termina con una coma `,`.
 - Los `{` y `}` tienen que quedar en pares — VS Code los resalta si hacés clic al lado de uno.
 - `"sub"` y `"badge"` son opcionales — podés borrar esa línea entera si no la necesitás (pero no dejes una coma de más al final del bloque).
+- `"parent"` es opcional y convierte al módulo en **submódulo** de otro: poné el nombre del módulo al que pertenece (por ejemplo `"parent": "dolor-abdominal"`). Se ve indentado debajo de ese módulo en el menú y, al abrirlo, el encabezado enlaza de vuelta. Tiene que estar en la misma categoría y escrito después del módulo padre. `npm test` lo revisa.
 - `"keywords"` son las palabras con las que alguien buscaría el módulo además del título: siglas, sinónimos y cómo lo dice el paciente («falta de aire», «se desmayó»). No hace falta repetirlas sin tilde ni en plural: el buscador ya lo resuelve. `npm test` avisa si un módulo no tiene keywords.
+
+Cerrá cada módulo con la línea de fuentes y la fecha de revisión, copiando el formato de los demás: `<p class="src-line">Fuentes: guía y año · guía y año. Revisión: 2026-12.</p>`.
 
 Guardá, recargá el navegador, y el módulo nuevo debería aparecer en la categoría correspondiente del menú lateral, en el buscador de la portada y en la lupa (Ctrl/Cmd+K).
 

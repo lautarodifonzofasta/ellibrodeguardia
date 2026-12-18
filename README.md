@@ -25,12 +25,16 @@ El Libro de Guardia es un asistente de guardia: una aplicación web offline para
 | 🫀 Cardiovascular | Dolor torácico, Arritmias, IC aguda, Crisis HTA, TEP, TVP |
 | 🫁 Respiratorio | Disnea, Neumonía, EPOC, Asma GINA 2026 |
 | 🧠 Neurológico | ACV, Convulsiones, Cefalea, Delirium |
+| 🔥 Infectología | Sepsis, Neutropenia febril, Meningitis, ITU |
+| 🧴 Dermatología | Prurito |
+| 🤢 Abdominal | Dolor abdominal agudo y un submódulo por cuadro: Apendicitis, Diverticulitis, Obstrucción intestinal, Isquemia mesentérica, Perforación, Hernia complicada, Aneurisma de aorta |
+| 🧪 Medio interno | Hiponatremia, Hipernatremia, Hipokalemia, Hiperkalemia, Hipocalcemia, Hipercalcemia, Hipomagnesemia |
 | 🤰 Ginecobstétrico | Emergencias obstétricas, HTA gestacional, EPI |
 | 🧬 Psiquiátrico / Toxicología | Agitación, Intoxicaciones, Toxidromes |
 | 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, HEART, NIHSS y más |
 | 💊 Referencia | Drogas de emergencia con dosis |
 
-64 módulos · 20 calculadoras · 53 fármacos con dosis
+78 módulos · 20 calculadoras · 53 fármacos con dosis
 
 ---
 
@@ -57,6 +61,13 @@ El contenido clínico está basado en guías de práctica clínica actualizadas:
 - Surviving Sepsis Campaign 2021
 - AHA/ACC Guidelines (ACLS 2020)
 - Resolución Ministerial 2003/2021 (Ministerio de Salud Argentina)
+- IDSA 2010, ASCO/IDSA 2018, ESMO 2016 y SADI 2013 — Neutropenia febril
+- WSES (World Society of Emergency Surgery) — Apendicitis 2020, diverticulitis 2020, obstrucción por adherencias 2017, isquemia mesentérica 2022, úlcera perforada 2020, hernias complicadas 2017
+- ESVS 2024 — Aneurisma de aorta abdominal
+- Endocrine Society 2023 y Society for Endocrinology 2016 — Calcio
+- British Association of Dermatologists 2018 y guía europea 2019 — Prurito
+
+Cada módulo nuevo cierra con su línea de fuentes y la fecha de revisión.
 
 ---
 

@@ -158,6 +158,14 @@
     "badge": "crit",
     "keywords": ["séptico", "shock séptico", "infección grave", "bacteriemia", "qSOFA", "SOFA", "lactato", "hemocultivos", "antibióticos", "ATB", "primera hora", "bundle", "foco infeccioso"]
   },
+  "neutropenia-febril": {
+    "title": "Neutropenia febril",
+    "category": "🔥 Infectología",
+    "icon": "🧫",
+    "sub": "Antibiótico en la primera hora · MASCC · CISNE",
+    "badge": "crit",
+    "keywords": ["fiebre en quimioterapia", "fiebre posquimioterapia", "paciente oncológico con fiebre", "neutropénico febril", "neutrófilos bajos", "MASCC", "CISNE", "leucemia con fiebre", "trasplante de médula", "piperacilina-tazobactam", "enterocolitis neutropénica", "tiflitis", "catéter implantable", "port-a-cath"]
+  },
   "anafilaxia": {
     "title": "Anafilaxia",
     "category": "🔥 Infectología",
@@ -169,7 +177,7 @@
     "title": "Fiebre sin foco",
     "category": "🔥 Infectología",
     "icon": "🌡️",
-    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "neutropenia", "dengue", "viajero"]
+    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "dengue", "viajero"]
   },
   "meningitis": {
     "title": "Meningitis",
@@ -211,11 +219,79 @@
     "icon": "🤒",
     "keywords": ["faringitis", "amigdalitis", "anginas", "dolor de garganta", "odinofagia", "placas", "estreptococo", "Centor", "McIsaac", "absceso periamigdalino", "penicilina"]
   },
+  "prurito": {
+    "title": "Prurito",
+    "category": "🧴 Dermatología",
+    "icon": "🧴",
+    "sub": "Con o sin lesiones · escabiosis · urticaria",
+    "keywords": ["picazón", "le pica todo el cuerpo", "comezón", "rasquiña", "urticaria", "ronchas", "sarna", "escabiosis", "permetrina", "ivermectina", "alergia en la piel", "farmacodermia", "eccema", "antihistamínico", "prurito sin lesiones"]
+  },
   "dolor-abdominal": {
     "title": "Dolor abdominal agudo",
     "category": "🤢 Abdominal",
     "icon": "🤢",
-    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "apendicitis", "obstrucción intestinal", "perforación", "peritonitis", "isquemia mesentérica", "diverticulitis", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+  },
+  "apendicitis": {
+    "title": "Apendicitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "📍",
+    "sub": "Puntaje AIR e imágenes",
+    "parent": "dolor-abdominal",
+    "keywords": ["apendicitis", "apéndice", "dolor en fosa ilíaca derecha", "FID", "McBurney", "Blumberg", "Rovsing", "AIR", "Alvarado", "apendicectomía", "plastrón apendicular", "absceso apendicular", "apendicolito"]
+  },
+  "diverticulitis": {
+    "title": "Diverticulitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "🧭",
+    "sub": "Clasificación por tomografía",
+    "parent": "dolor-abdominal",
+    "keywords": ["diverticulitis", "divertículos", "dolor en fosa ilíaca izquierda", "FII", "Hinchey", "absceso diverticular", "diverticulosis", "sigmoiditis"]
+  },
+  "obstruccion-intestinal": {
+    "title": "Obstrucción intestinal",
+    "category": "🤢 Abdominal",
+    "icon": "🚧",
+    "sub": "Adherencias, colon y vólvulo",
+    "badge": "crit",
+    "parent": "dolor-abdominal",
+    "keywords": ["oclusión intestinal", "suboclusión", "íleo", "no elimina gases", "no va de cuerpo", "vómitos fecaloides", "bridas", "adherencias", "niveles hidroaéreos", "vólvulo", "vólvulo de sigma", "Ogilvie", "seudoobstrucción", "fecaloma", "distensión abdominal", "Gastrografin", "contraste hidrosoluble"]
+  },
+  "isquemia-mesenterica": {
+    "title": "Isquemia mesentérica aguda",
+    "category": "🤢 Abdominal",
+    "icon": "⏱️",
+    "sub": "Dolor desproporcionado al examen",
+    "badge": "crit",
+    "parent": "dolor-abdominal",
+    "keywords": ["isquemia intestinal", "isquemia mesentérica", "infarto intestinal", "embolia mesentérica", "trombosis mesentérica", "dolor desproporcionado", "angina intestinal", "angiotomografía", "colitis isquémica", "NOMI"]
+  },
+  "perforacion-visceral": {
+    "title": "Perforación de víscera hueca",
+    "category": "🤢 Abdominal",
+    "icon": "💥",
+    "sub": "Úlcera perforada y peritonitis",
+    "badge": "crit",
+    "parent": "dolor-abdominal",
+    "keywords": ["perforación", "úlcera perforada", "peritonitis", "abdomen en tabla", "neumoperitoneo", "aire libre", "aire bajo el diafragma", "perforación intestinal", "peritonitis fecal"]
+  },
+  "hernia-complicada": {
+    "title": "Hernia complicada",
+    "category": "🤢 Abdominal",
+    "icon": "🪢",
+    "sub": "Atascada o estrangulada",
+    "badge": "crit",
+    "parent": "dolor-abdominal",
+    "keywords": ["hernia", "hernia atascada", "hernia estrangulada", "hernia incarcerada", "hernia inguinal", "hernia crural", "hernia femoral", "hernia umbilical", "eventración", "bulto en la ingle", "taxis", "reducción de hernia", "hernia que no entra"]
+  },
+  "aneurisma-aorta": {
+    "title": "Aneurisma de aorta abdominal",
+    "category": "🤢 Abdominal",
+    "icon": "🫀",
+    "sub": "Rotura y aneurisma sintomático",
+    "badge": "crit",
+    "parent": "dolor-abdominal",
+    "keywords": ["aneurisma de aorta", "AAA", "aneurisma roto", "aneurisma de aorta roto", "masa pulsátil", "rotura de aorta", "hipotensión permisiva", "EVAR", "aorta abdominal"]
   },
   "colico-renal": {
     "title": "Cólico renal",
@@ -277,17 +353,52 @@
   },
   "hiponatremia": {
     "title": "Hiponatremia",
-    "category": "🍬 Endocrinológico",
+    "category": "🧪 Medio interno",
     "icon": "🧂",
     "badge": "crit",
     "keywords": ["sodio", "sodio bajo", "natremia", "SIADH", "solución hipertónica", "SF 3%", "mielinólisis", "desmielinización osmótica"]
   },
+  "hipernatremia": {
+    "title": "Hipernatremia",
+    "category": "🧪 Medio interno",
+    "icon": "🏜️",
+    "badge": "crit",
+    "keywords": ["sodio alto", "natremia alta", "deshidratación hipertónica", "déficit de agua", "agua libre", "diabetes insípida", "desmopresina", "anciano deshidratado"]
+  },
+  "hipokalemia": {
+    "title": "Hipokalemia",
+    "category": "🧪 Medio interno",
+    "icon": "🔋",
+    "badge": "crit",
+    "keywords": ["hipopotasemia", "potasio bajo", "kalemia baja", "cloruro de potasio", "reposición de potasio", "onda U", "parálisis periódica", "diuréticos"]
+  },
   "hiperkalemia": {
     "title": "Hiperkalemia",
-    "category": "🍬 Endocrinológico",
+    "category": "🧪 Medio interno",
     "icon": "⚡",
     "badge": "crit",
     "keywords": ["hiperpotasemia", "potasio", "potasio alto", "kalemia", "gluconato de calcio", "insulina con dextrosa", "T picudas", "diálisis"]
+  },
+  "hipocalcemia": {
+    "title": "Hipocalcemia",
+    "category": "🧪 Medio interno",
+    "icon": "🦴",
+    "badge": "crit",
+    "keywords": ["calcio bajo", "calcemia baja", "tetania", "Chvostek", "Trousseau", "gluconato de calcio", "hipoparatiroidismo", "post tiroidectomía", "QT largo", "hormigueo en la boca"]
+  },
+  "hipercalcemia": {
+    "title": "Hipercalcemia",
+    "category": "🧪 Medio interno",
+    "icon": "🧱",
+    "badge": "crit",
+    "keywords": ["calcio alto", "calcemia alta", "crisis hipercalcémica", "hipercalcemia tumoral", "hiperparatiroidismo", "ácido zoledrónico", "pamidronato", "calcitonina", "bisfosfonato", "mieloma"]
+  },
+  "hipomagnesemia": {
+    "title": "Hipomagnesemia",
+    "category": "🧪 Medio interno",
+    "icon": "🧲",
+    "sub": "Con hipermagnesemia",
+    "keywords": ["magnesio", "magnesio bajo", "magnesemia", "sulfato de magnesio", "torsades de pointes", "torsión de puntas", "hipermagnesemia", "magnesio alto", "alcohólico con calambres"]
   },
   "escroto-agudo": {
     "title": "Escroto agudo",

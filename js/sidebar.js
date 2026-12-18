@@ -17,7 +17,8 @@ export function renderSidebar(container, meta) {
     }
     const badge = m.badge ? `<span class="sb-badge b-${m.badge}">${BADGE_LABEL[m.badge] || m.badge.toUpperCase()}</span>` : '';
     const sub = m.sub ? `<div class="sb-item-sub">${m.sub}</div>` : '';
-    html += `<div class="sb-item" data-view="${id}">` +
+    // A module with "parent" is a sub-module: listed right after its parent, indented.
+    html += `<div class="sb-item${m.parent ? ' sb-child' : ''}" data-view="${id}">` +
       `<span class="sb-item-ico">${m.icon}</span>` +
       `<div class="sb-item-txt"><div class="sb-item-name">${m.title}</div>${sub}</div>` +
       badge +

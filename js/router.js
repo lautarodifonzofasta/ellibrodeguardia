@@ -156,8 +156,13 @@ function addViewHeader(container, m) {
   const sub = m.sub || crit
     ? `<p class="view-sub">${m.sub ? `<span>${m.sub}</span>` : ''}${crit}</p>`
     : '';
+  // A sub-module ("parent" in meta.json) links back to the module it belongs to.
+  const parent = m.parent && meta[m.parent];
+  const kicker = parent
+    ? `${m.category} · <a class="view-parent" href="#${m.parent}">${parent.title}</a>`
+    : m.category;
   container.insertAdjacentHTML('afterbegin',
-    `<header class="view-hd"><p class="view-kicker">${m.category}</p><h1 class="view-title">${m.title}</h1>${sub}</header>`);
+    `<header class="view-hd"><p class="view-kicker">${kicker}</p><h1 class="view-title">${m.title}</h1>${sub}</header>`);
 }
 
 // A content module can embed a scored calculator with
