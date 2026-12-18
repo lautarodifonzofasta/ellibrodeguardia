@@ -70,8 +70,8 @@
     "opens": ["dolor-abdominal"],
     "dontMiss": [
       { "label": "Embarazo ectópico", "module": "ginecoobs" },
-      { "label": "Aneurisma de aorta", "module": "dolor-abdominal" },
-      { "label": "Isquemia mesentérica", "module": "dolor-abdominal" },
+      { "label": "Aneurisma de aorta", "module": "aneurisma-aorta" },
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" },
       { "label": "Torsión testicular", "module": "escroto-agudo" },
       { "label": "IAM inferior", "module": "dolor-toracico" },
       { "label": "Cetoacidosis", "module": "cad" },
@@ -85,6 +85,7 @@
     "dontMiss": [
       { "label": "Sepsis", "module": "sepsis" },
       { "label": "Meningitis o meningococcemia", "module": "meningitis" },
+      { "label": "Neutropenia febril", "module": "neutropenia-febril" },
       { "label": "Inmunosuprimido con fiebre", "module": "fiebre" },
       { "label": "Pielonefritis", "module": "itu" },
       { "label": "Fascitis necrotizante", "module": "celulitis" },
@@ -230,7 +231,7 @@
       { "label": "Gangrena de Fournier", "module": "escroto-agudo" },
       { "label": "Hernia inguinal estrangulada", "module": "escroto-agudo" },
       { "label": "Cólico renal (dolor referido)", "module": "colico-renal" },
-      { "label": "Aneurisma de aorta abdominal", "module": "dolor-abdominal" },
+      { "label": "Aneurisma de aorta abdominal", "module": "aneurisma-aorta" },
       { "label": "Torsión testicular", "module": "escroto-agudo" }
     ]
   },
@@ -303,11 +304,11 @@
     "aliases": ["diarrea", "vómitos", "gastroenteritis", "descompostura", "deshidratado", "descompuesto de la panza", "flojo de vientre", "deposiciones líquidas", "caca líquida"],
     "opens": ["gastroenteritis"],
     "dontMiss": [
-      { "label": "Apendicitis", "module": "dolor-abdominal" },
+      { "label": "Apendicitis", "module": "apendicitis" },
       { "label": "Cetoacidosis", "module": "cad" },
       { "label": "Intoxicación por CO", "module": "monoxido" },
       { "label": "Sepsis", "module": "sepsis" },
-      { "label": "Isquemia mesentérica", "module": "dolor-abdominal" }
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" }
     ]
   },
   {
@@ -340,6 +341,42 @@
       { "label": "Mordedura sobre el nudillo", "module": "mordeduras" },
       { "label": "Tétanos", "module": "heridas" },
       { "label": "Sepsis en esplenectomizado", "module": "mordeduras" }
+    ]
+  },
+  {
+    "title": "Paciente oncológico con fiebre",
+    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio"],
+    "opens": ["neutropenia-febril", "sepsis"],
+    "dontMiss": [
+      { "label": "Shock séptico", "module": "sepsis" },
+      { "label": "Enterocolitis neutropénica (tiflitis)", "module": "neutropenia-febril" },
+      { "label": "Infección del catéter", "module": "neutropenia-febril" },
+      { "label": "Neumonía", "module": "neumonia" },
+      { "label": "Meningitis", "module": "meningitis" }
+    ]
+  },
+  {
+    "title": "Picazón",
+    "aliases": ["prurito", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "ronchas que pican", "sarna"],
+    "opens": ["prurito"],
+    "dontMiss": [
+      { "label": "Anafilaxia", "module": "anafilaxia" },
+      { "label": "Farmacodermia grave", "module": "prurito" },
+      { "label": "Colestasis del embarazo", "module": "hepato-embarazo" },
+      { "label": "Linfoma u otra causa sistémica", "module": "prurito" },
+      { "label": "Escabiosis en convivientes", "module": "prurito" }
+    ]
+  },
+  {
+    "title": "Ionograma alterado",
+    "aliases": ["trastorno hidroelectrolítico", "trastornos hidroelectrolíticos", "alteración electrolítica", "desequilibrio electrolítico", "electrolitos", "medio interno", "ionograma"],
+    "opens": ["hiponatremia", "hipernatremia", "hipokalemia", "hiperkalemia", "hipocalcemia", "hipercalcemia", "hipomagnesemia"],
+    "dontMiss": [
+      { "label": "Hiperkalemia con cambios en el ECG", "module": "hiperkalemia" },
+      { "label": "QT largo por potasio, calcio o magnesio bajos", "module": "hipomagnesemia" },
+      { "label": "Cetoacidosis", "module": "cad" },
+      { "label": "Insuficiencia suprarrenal", "module": null },
+      { "label": "Falla renal aguda", "module": "falla-renal" }
     ]
   },
   {

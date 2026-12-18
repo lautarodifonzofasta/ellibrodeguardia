@@ -158,6 +158,14 @@
     "badge": "crit",
     "keywords": ["séptico", "shock séptico", "infección grave", "bacteriemia", "qSOFA", "SOFA", "lactato", "hemocultivos", "antibióticos", "ATB", "primera hora", "bundle", "foco infeccioso"]
   },
+  "neutropenia-febril": {
+    "title": "Neutropenia febril",
+    "category": "🔥 Infectología",
+    "icon": "🎗️",
+    "sub": "Antibiótico en la primera hora · MASCC",
+    "badge": "crit",
+    "keywords": ["neutropénico febril", "neutropenia", "fiebre en quimioterapia", "quimioterapia", "quimio", "paciente oncológico con fiebre", "oncológico", "oncohematológico", "leucemia", "inmunosuprimido", "MASCC", "CISNE", "cefepime", "piperacilina-tazobactam", "tiflitis", "enterocolitis neutropénica", "G-CSF", "filgrastim"]
+  },
   "anafilaxia": {
     "title": "Anafilaxia",
     "category": "🔥 Infectología",
@@ -215,7 +223,59 @@
     "title": "Dolor abdominal agudo",
     "category": "🤢 Abdominal",
     "icon": "🤢",
-    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "apendicitis", "obstrucción intestinal", "perforación", "peritonitis", "isquemia mesentérica", "diverticulitis", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "peritonitis", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+  },
+  "apendicitis": {
+    "title": "Apendicitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "📍",
+    "sub": "Abdomen agudo · Alvarado · AIR",
+    "keywords": ["apendicitis", "apéndice", "dolor en fosa ilíaca derecha", "FID", "McBurney", "Blumberg", "Rovsing", "Alvarado", "AIR", "apendicectomía", "plastrón apendicular", "absceso apendicular", "apendicolito"]
+  },
+  "diverticulitis": {
+    "title": "Diverticulitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "🌀",
+    "sub": "Abdomen agudo · con o sin antibióticos",
+    "keywords": ["diverticulitis", "divertículos", "enfermedad diverticular", "dolor en fosa ilíaca izquierda", "FII", "Hinchey", "absceso diverticular", "sigmoiditis", "perforación diverticular"]
+  },
+  "obstruccion-intestinal": {
+    "title": "Obstrucción intestinal",
+    "category": "🤢 Abdominal",
+    "icon": "⛔",
+    "sub": "Abdomen agudo · bridas · vólvulo",
+    "keywords": ["oclusión intestinal", "íleo", "suboclusión", "bridas", "adherencias", "no elimina gases", "no va de cuerpo", "distensión abdominal", "vómitos fecaloides", "niveles hidroaéreos", "vólvulo", "vólvulo de sigmoides", "Ogilvie", "seudoobstrucción", "sonda nasogástrica", "contraste hidrosoluble", "abdomen distendido"]
+  },
+  "isquemia-mesenterica": {
+    "title": "Isquemia mesentérica",
+    "category": "🤢 Abdominal",
+    "icon": "🩸",
+    "sub": "Abdomen agudo · angioTC sin demora",
+    "badge": "crit",
+    "keywords": ["isquemia intestinal", "infarto intestinal", "infarto mesentérico", "embolia mesentérica", "trombosis mesentérica", "dolor desproporcionado", "angioTC de abdomen", "colitis isquémica", "angina intestinal"]
+  },
+  "ulcera-perforada": {
+    "title": "Úlcera péptica perforada",
+    "category": "🤢 Abdominal",
+    "icon": "💥",
+    "sub": "Abdomen agudo · neumoperitoneo",
+    "badge": "crit",
+    "keywords": ["perforación", "perforación gastroduodenal", "úlcera perforada", "víscera hueca perforada", "neumoperitoneo", "aire libre", "aire subdiafragmático", "abdomen en tabla", "peritonitis", "Boey"]
+  },
+  "hernia-complicada": {
+    "title": "Hernia complicada",
+    "category": "🤢 Abdominal",
+    "icon": "🪢",
+    "sub": "Abdomen agudo · atascada · estrangulada",
+    "keywords": ["hernia atascada", "hernia estrangulada", "hernia incarcerada", "hernia inguinal", "hernia crural", "hernia femoral", "hernia umbilical", "eventración", "bulto en la ingle", "hernia que no reduce", "taxis", "reducción manual", "Richter"]
+  },
+  "aneurisma-aorta": {
+    "title": "Aneurisma de aorta abdominal roto",
+    "category": "🤢 Abdominal",
+    "icon": "🫀",
+    "sub": "Abdomen agudo · hipotensión permisiva",
+    "badge": "crit",
+    "keywords": ["AAA", "aneurisma", "aneurisma de aorta", "aneurisma roto", "aorta abdominal", "masa pulsátil", "rotura de aorta", "hipotensión permisiva", "EVAR", "cirugía vascular"]
   },
   "colico-renal": {
     "title": "Cólico renal",
@@ -227,7 +287,15 @@
     "title": "Cólico biliar / Colecistitis",
     "category": "🤢 Abdominal",
     "icon": "🫐",
-    "keywords": ["colecistitis", "vesícula", "litiasis biliar", "colelitiasis", "colangitis", "coledocolitiasis", "Murphy", "Tokio", "hipocondrio derecho"]
+    "keywords": ["colecistitis", "vesícula", "litiasis biliar", "colelitiasis", "coledocolitiasis", "Murphy", "Tokio", "hipocondrio derecho"]
+  },
+  "colangitis": {
+    "title": "Colangitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "🟡",
+    "sub": "Abdomen agudo · Tokio 2018 · drenaje biliar",
+    "badge": "crit",
+    "keywords": ["colangitis", "Charcot", "tríada de Charcot", "Reynolds", "ictericia con fiebre", "coledocolitiasis", "sepsis biliar", "CPRE", "drenaje biliar", "Tokio", "vía biliar dilatada"]
   },
   "pancreatitis": {
     "title": "Pancreatitis aguda",
@@ -277,17 +345,47 @@
   },
   "hiponatremia": {
     "title": "Hiponatremia",
-    "category": "🍬 Endocrinológico",
+    "category": "💧 Medio interno",
     "icon": "🧂",
     "badge": "crit",
     "keywords": ["sodio", "sodio bajo", "natremia", "SIADH", "solución hipertónica", "SF 3%", "mielinólisis", "desmielinización osmótica"]
   },
+  "hipernatremia": {
+    "title": "Hipernatremia",
+    "category": "💧 Medio interno",
+    "icon": "🏜️",
+    "keywords": ["sodio alto", "sodio elevado", "natremia alta", "déficit de agua libre", "deshidratación hipertónica", "diabetes insípida", "desmopresina", "Adrogué-Madias", "dextrosa 5%"]
+  },
+  "hipokalemia": {
+    "title": "Hipokalemia",
+    "category": "💧 Medio interno",
+    "icon": "🔋",
+    "keywords": ["hipopotasemia", "potasio bajo", "kalemia baja", "cloruro de potasio", "reposición de potasio", "onda U", "debilidad muscular", "parálisis periódica", "calambres"]
+  },
   "hiperkalemia": {
     "title": "Hiperkalemia",
-    "category": "🍬 Endocrinológico",
+    "category": "💧 Medio interno",
     "icon": "⚡",
     "badge": "crit",
     "keywords": ["hiperpotasemia", "potasio", "potasio alto", "kalemia", "gluconato de calcio", "insulina con dextrosa", "T picudas", "diálisis"]
+  },
+  "hipocalcemia": {
+    "title": "Hipocalcemia",
+    "category": "💧 Medio interno",
+    "icon": "🦴",
+    "keywords": ["calcio bajo", "calcemia baja", "tetania", "espasmo carpopedal", "Chvostek", "Trousseau", "parestesias peribucales", "hipoparatiroidismo", "postiroidectomía", "gluconato de calcio", "QT largo", "calcio iónico"]
+  },
+  "hipercalcemia": {
+    "title": "Hipercalcemia",
+    "category": "💧 Medio interno",
+    "icon": "🪨",
+    "keywords": ["calcio alto", "calcemia alta", "hipercalcemia tumoral", "hipercalcemia maligna", "hiperparatiroidismo", "zoledrónico", "pamidronato", "bifosfonato", "calcitonina", "PTH", "QT corto"]
+  },
+  "hipomagnesemia": {
+    "title": "Hipomagnesemia",
+    "category": "💧 Medio interno",
+    "icon": "✨",
+    "keywords": ["magnesio bajo", "magnesemia", "sulfato de magnesio", "torsades de pointes", "torsión de puntas", "hipokalemia refractaria", "alcoholismo", "realimentación"]
   },
   "escroto-agudo": {
     "title": "Escroto agudo",
@@ -409,6 +507,13 @@
     "icon": "🐕",
     "sub": "Perro, gato, humana · antirrábica (Argentina)",
     "keywords": ["mordedura", "mordedura de perro", "lo mordió un perro", "me mordió un perro", "mordida", "mordedura de gato", "arañazo de gato", "mordedura humana", "murciélago", "rabia", "antirrábica", "vacuna antirrábica", "gammaglobulina antirrábica", "profilaxis postexposición", "accidente potencialmente rábico", "zoonosis", "observación del animal", "Pasteurella", "amoxicilina clavulánico", "pelea nudillo", "Zagreb", "Essen", "rata", "mono"]
+  },
+  "prurito": {
+    "title": "Prurito",
+    "category": "🧴 Dermatología",
+    "icon": "🧴",
+    "sub": "Con o sin lesiones · escabiosis · urticaria",
+    "keywords": ["picazón", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "rasquiña", "escozor", "sarna", "escabiosis", "urticaria", "ronchas", "habones", "piel seca", "xerosis", "eccema", "dermatitis", "alergia en la piel", "prurito generalizado", "permetrina", "ivermectina", "antihistamínico", "cetirizina", "loratadina"]
   },
   "agitacion": {
     "title": "Agitación psicomotriz",
