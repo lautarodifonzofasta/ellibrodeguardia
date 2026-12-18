@@ -25,12 +25,16 @@ El Libro de Guardia es un asistente de guardia: una aplicación web offline para
 | 🫀 Cardiovascular | Dolor torácico, Arritmias, IC aguda, Crisis HTA, TEP, TVP |
 | 🫁 Respiratorio | Disnea, Neumonía, EPOC, Asma GINA 2026 |
 | 🧠 Neurológico | ACV, Convulsiones, Cefalea, Delirium |
+| 🦟 Infecciones regionales | Síndrome febril inespecífico, Dengue, otras arbovirosis, Brucelosis, Leptospirosis, Hantavirus, FHA, Triquinosis, Psitacosis |
+| 🧴 Dermatología | Erupción cutánea, Sífilis primaria y secundaria con sus diferenciales, Farmacodermias graves, Urticaria y angioedema, Prurito, Sarna y pediculosis |
+| 🤢 Abdomen agudo | Apendicitis, Diverticulitis, Oclusión intestinal, Isquemia mesentérica, Perforación, Aneurisma de aorta, Hernia complicada |
+| ⚗️ Medio interno | Hiponatremia, Hipernatremia, Hiperkalemia, Hipokalemia, Calcio, Magnesio y fósforo |
 | 🤰 Ginecobstétrico | Emergencias obstétricas, HTA gestacional, EPI |
 | 🧬 Psiquiátrico / Toxicología | Agitación, Intoxicaciones, Toxidromes |
 | 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, HEART, NIHSS y más |
 | 💊 Referencia | Drogas de emergencia con dosis |
 
-64 módulos · 20 calculadoras · 53 fármacos con dosis
+92 módulos · 20 calculadoras · 53 fármacos con dosis
 
 ---
 
