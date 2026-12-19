@@ -19,6 +19,7 @@ const SOURCED = [
   'apendicitis', 'diverticulitis', 'oclusion-intestinal', 'isquemia-mesenterica', 'perforacion-visceral', 'aneurisma-aorta', 'hernia-complicada',
   'dermatologia', 'sifilis', 'farmacodermias', 'urticaria', 'prurito', 'escabiosis',
   'fiebre-regional', 'dengue', 'arbovirosis', 'brucelosis', 'leptospirosis', 'hantavirus', 'fha', 'triquinosis', 'psitacosis',
+  'abdomen-ginecologico', 'embarazo-ectopico', 'abdomen-hemorragico', 'torsion-ovario', 'abdomen-obstetrico',
 ];
 
 test('every clinical module in the menu has its content file', () => {

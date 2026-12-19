@@ -45,7 +45,7 @@
       { "label": "Arritmia", "module": "arritmias" },
       { "label": "TEP", "module": "tep" },
       { "label": "Hemorragia digestiva", "module": "hemorragia-digestiva" },
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Disección aórtica", "module": "dolor-toracico" },
       { "label": "Estenosis aórtica", "module": null }
     ]
@@ -69,7 +69,7 @@
     "aliases": ["dolor de panza", "dolor de estómago", "abdomen agudo"],
     "opens": ["dolor-abdominal"],
     "dontMiss": [
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Aneurisma de aorta", "module": "aneurisma-aorta" },
       { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" },
       { "label": "Torsión testicular", "module": "escroto-agudo" },
@@ -249,9 +249,9 @@
   {
     "title": "Embarazada con dolor o sangrado",
     "aliases": ["embarazada", "sangrado vaginal", "embarazo"],
-    "opens": ["ginecoobs", "hta-gestacional"],
+    "opens": ["ginecoobs", "abdomen-obstetrico", "hta-gestacional"],
     "dontMiss": [
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Desprendimiento de placenta", "module": "ginecoobs" },
       { "label": "Preeclampsia y eclampsia", "module": "hta-gestacional" },
       { "label": "Rotura prematura de membranas", "module": "rpm-puerperal" },
@@ -426,6 +426,18 @@
       { "label": "Oclusión intestinal", "module": "oclusion-intestinal" },
       { "label": "Torsión testicular", "module": "escroto-agudo" },
       { "label": "Aneurisma femoral", "module": null }
+    ]
+  },
+  {
+    "title": "Dolor pélvico en la mujer",
+    "aliases": ["dolor de ovarios", "dolor bajo vientre", "dolor pelviano", "dolor en el bajo vientre"],
+    "opens": ["abdomen-ginecologico"],
+    "dontMiss": [
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
+      { "label": "Hemoperitoneo", "module": "abdomen-hemorragico" },
+      { "label": "Torsión de ovario", "module": "torsion-ovario" },
+      { "label": "Apendicitis", "module": "apendicitis" },
+      { "label": "Absceso tuboovárico", "module": "abdomen-ginecologico" }
     ]
   },
   {

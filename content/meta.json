@@ -334,7 +334,7 @@
     "title": "Dolor abdominal agudo",
     "category": "🤢 Abdominal",
     "icon": "🤢",
-    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "peritonitis", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "peritonitis", "vómitos", "fosa ilíaca derecha", "cuadrantes"]
   },
   "apendicitis": {
     "title": "Apendicitis aguda",
@@ -525,7 +525,47 @@
     "category": "🤰 Ginecobstétrico",
     "icon": "🤰",
     "badge": "crit",
-    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "embarazo ectópico", "ectópico", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola"]
+    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola"]
+  },
+  "abdomen-ginecologico": {
+    "title": "Abdomen agudo ginecológico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🩺",
+    "badge": "crit",
+    "sub": "β-hCG primero · hemorrágico · torsión · absceso tuboovárico",
+    "keywords": ["dolor pelviano agudo", "dolor de ovarios", "dolor bajo vientre", "dolor abdominal bajo en la mujer", "masa anexial", "ATO", "piosalpinx", "pelviperitonitis", "mioma complicado", "degeneración roja", "endometrioma", "Mittelschmerz", "dolor ovulatorio", "dismenorrea", "dolor con la regla", "dolor pélvico", "absceso tuboovárico"]
+  },
+  "embarazo-ectopico": {
+    "title": "Embarazo ectópico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🚨",
+    "badge": "crit",
+    "sub": "Medidas iniciales · β-hCG y ecografía · metotrexato o cirugía",
+    "keywords": ["ectópico", "embarazo extrauterino", "embarazo tubario", "embarazo fuera del útero", "embarazo en la trompa", "embarazo de localización desconocida", "zona discriminatoria", "beta hCG", "subunidad beta", "metotrexato", "salpingectomía", "heterotópico", "anti-D", "Rh negativa", "atraso y dolor"]
+  },
+  "abdomen-hemorragico": {
+    "title": "Abdomen agudo hemorrágico ginecológico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🩸",
+    "badge": "crit",
+    "sub": "Hemoperitoneo · ectópico roto · cuerpo lúteo roto",
+    "keywords": ["hemoperitoneo", "ectópico roto", "cuerpo lúteo hemorrágico", "cuerpo lúteo roto", "quiste hemorrágico", "quiste de ovario roto", "se le reventó un quiste", "rotura folicular", "líquido libre", "Douglas ocupado", "Morrison", "sangrado interno"]
+  },
+  "torsion-ovario": {
+    "title": "Torsión de ovario (torsión anexial)",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "⏱️",
+    "badge": "crit",
+    "sub": "El Doppler con flujo no la descarta · avisar ya",
+    "keywords": ["torsión anexial", "torsión ovárica", "torsión de trompa", "torsión de quiste", "quiste de ovario complicado", "teratoma", "signo del remolino", "whirlpool", "Doppler ovárico", "detorsión", "anexectomía", "dolor de ovario"]
+  },
+  "abdomen-obstetrico": {
+    "title": "Abdomen agudo en la embarazada",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🤰",
+    "badge": "crit",
+    "sub": "Causas obstétricas y no obstétricas · imágenes · cirugía sin demora",
+    "keywords": ["abdomen agudo obstétrico", "embarazada con dolor de panza", "dolor abdominal en el embarazo", "puérpera", "rotura uterina", "hematoma hepático", "apendicitis en embarazada", "tomografía en embarazo", "resonancia en embarazo", "radiación fetal", "analgesia en el embarazo", "AINE en el embarazo", "trauma en embarazada", "cirugía no obstétrica", "panza dura"]
   },
   "hta-gestacional": {
     "title": "HTA gestacional",
@@ -558,7 +598,7 @@
     "title": "Infecciones genitales / EPI",
     "category": "🤰 Ginecobstétrico",
     "icon": "🔬",
-    "keywords": ["EPI", "enfermedad pélvica inflamatoria", "flujo vaginal", "vaginitis", "vaginosis", "candidiasis", "tricomonas", "cervicitis", "clamidia", "Chlamydia", "gonococo", "gonorrea", "dolor pélvico", "absceso tuboovárico"]
+    "keywords": ["EPI", "enfermedad pélvica inflamatoria", "flujo vaginal", "vaginitis", "vaginosis", "candidiasis", "tricomonas", "cervicitis", "clamidia", "Chlamydia", "gonococo", "gonorrea"]
   },
   "vertigo": {
     "title": "Vértigo",
