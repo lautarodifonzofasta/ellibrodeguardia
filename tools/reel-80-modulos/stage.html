@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<title>Reel · Más de 80 módulos</title>
+<!-- Escena del reel «Más de 80 módulos». No es parte de la app: la abre
+     tools/reel-80-modulos/render.mjs con el servidor local y la fotografía
+     cuadro a cuadro (540×960, ampliada y luego llevada a 1080×1920). La app real corre en el
+     iframe del teléfono; frame(t) dibuja el instante t (en segundos). -->
+<style>
+@font-face{font-family:'Bebas Neue';src:url(/presentacion/fonts/bebas-neue.woff2) format('woff2')}
+@font-face{font-family:'Barlow';src:url(/presentacion/fonts/barlow-500.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url(/presentacion/fonts/barlow-condensed-600.woff2) format('woff2');font-weight:600}
+:root{--negro:#0a0a0a;--hueso:#f3f0ea;--gris:#98948d;--rojo:#d0403a;--rojo-texto:#e2574f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:540px;height:960px;overflow:hidden;background:var(--negro);color:var(--hueso)}
+#stage{position:relative;width:540px;height:960px;overflow:hidden;background:var(--negro)}
+#glow{position:absolute;left:50%;top:54%;width:900px;height:900px;margin:-450px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(208,64,58,.34),rgba(208,64,58,.10) 55%,transparent)}
+.abs{position:absolute;left:0;right:0;text-align:center}
+.bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;line-height:.88;letter-spacing:.005em}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+
+/* apertura */
+#intro{inset:0;position:absolute}
+#intro svg{position:absolute;left:50%;top:238px;width:300px;margin-left:-150px;color:var(--rojo)}
+#intro .k{top:496px;font-size:25px;color:var(--gris)}
+#intro .q{top:532px;font-size:94px}
+#intro .q b{font-weight:400;color:var(--rojo-texto)}
+
+/* marca y títulos sobre el teléfono */
+#brand{top:118px;font-size:17px;color:var(--gris)}
+#brand b{color:var(--rojo-texto);font-weight:600}
+#cap{top:142px;font-size:64px;white-space:nowrap}
+#chip{top:738px;display:flex;justify-content:center}
+#chip div{display:flex;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:999px;
+  background:var(--negro);border:1.5px solid #3a3a3a;box-shadow:0 14px 40px rgba(0,0,0,.7);font-size:27px;letter-spacing:.03em}
+#chip i{font-style:normal;background:var(--rojo);color:#fff;border-radius:999px;padding:5px 13px;font-size:21px;letter-spacing:.1em}
+
+/* teléfono */
+#scene{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 52%}
+#phone{position:absolute;left:50%;top:530px;width:410px;height:864px;margin:-432px 0 0 -205px;transform-style:preserve-3d}
+#phone>*{position:absolute;inset:0;border-radius:56px}
+.edge{background:#1a1a1c;border:1.5px solid #4a4a50}
+.front{background:#050505;border:1.5px solid #4a4a50;backface-visibility:hidden;transform:translateZ(.6px)}
+.screen{position:absolute;left:10px;top:10px;width:390px;height:844px;border-radius:46px;overflow:hidden;background:#000}
+.screen iframe{width:390px;height:844px;border:0;display:block}
+.island{position:absolute;left:50%;top:9px;width:96px;height:27px;margin-left:-48px;border-radius:20px;background:#000}
+#gloss{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.10) 50%,transparent 62%);background-size:300% 100%}
+#tap{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.34);border:2px solid rgba(255,255,255,.8);opacity:0}
+.back{background:linear-gradient(145deg,#34343a,#17171a);border:1.5px solid #4a4a50;backface-visibility:hidden;display:flex;align-items:center;justify-content:center}
+.back svg{width:190px;color:#b23a35}
+.back .cam{position:absolute;left:28px;bottom:auto;top:28px;width:120px;height:120px;border-radius:34px;background:#18181a;border:1.5px solid #3a3a3f}
+
+/* cierre */
+#end{inset:0;position:absolute}
+#end .mas{top:150px;font-size:104px}
+#end .n{top:236px;font-size:470px;color:var(--rojo-texto);font-variant-numeric:tabular-nums}
+#end .mod{top:606px;font-size:156px}
+#end .pie{top:752px}
+#end .pie svg{width:60px;color:var(--rojo);vertical-align:middle;margin-right:10px}
+#end .pie span{font-size:25px;vertical-align:middle;letter-spacing:.06em}
+#end .pie b{color:var(--rojo-texto);font-weight:600}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="glow"></div>
+
+  <div id="intro">
+    <div class="abs cond k">Actualización</div>
+    <div class="abs bebas q">¿Cuántos<br>módulos <b>van?</b></div>
+  </div>
+
+  <div id="brand" class="abs cond">El Libro <b>de Guardia</b></div>
+  <div id="cap" class="abs bebas"></div>
+
+  <div id="scene">
+    <div id="phone">
+      <div class="front">
+        <div class="screen">
+          <iframe id="app" title="app"></iframe>
+          <div id="gloss"></div>
+          <div id="tap"></div>
+        </div>
+        <div class="island"></div>
+      </div>
+      <div class="back"><div class="cam"></div></div>
+    </div>
+  </div>
+
+  <div id="chip" class="abs cond"><div><i>Nuevo</i><span></span></div></div>
+
+  <div id="end">
+    <div class="abs bebas mas">Más de</div>
+    <div class="abs bebas n">80</div>
+    <div class="abs bebas mod">módulos</div>
+    <div class="abs cond pie"><span>El Libro <b>de Guardia</b> · @ellibro.deguardia</span></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const E = {
+  lin: k => k,
+  out: k => 1 - (1 - k) ** 3,
+  io: k => (k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2),
+  back: k => 1 + 2.2 * (k - 1) ** 3 + 1.2 * (k - 1) ** 2,
+};
+// Pista de valores: [[t, valor, curva hacia este punto], …]
+function track(keys, t) {
+  if (t <= keys[0][0]) return keys[0][1];
+  for (let i = 1; i < keys.length; i++) {
+    const [t1, v1, e = 'io'] = keys[i], [t0, v0] = keys[i - 1];
+    if (t <= t1) return v0 + (v1 - v0) * E[e](clamp((t - t0) / (t1 - t0)));
+  }
+  return keys.at(-1)[1];
+}
+const win = (t, a, b, fade = .22) => clamp((t - a) / fade) * clamp((b - t) / fade);
+
+// ── Guion (segundos) ─────────────────────────────────────────────
+const M1 = 'neutropenia-febril', M2 = 'imagenes-trauma', M3 = 'asma';
+const T = {
+  intro: 1.4, phoneIn: [1.15, 3.15],
+  ham1: 3.65, sb1: [4.1, 6.25], pick1: 6.45, mod1: [6.8, 8.85],
+  ham2: 8.95, sb2: [9.4, 12.3], pick2: 12.5, mod2: [12.85, 14.75],
+  spin: [14.75, 15.55], mod3: [15.55, 17.4],
+  out: [17.35, 18.15], end: 17.95, total: 21,
+};
+// Lo que se toca en la app y cuándo: lo ejecuta render.mjs una sola vez.
+window.EVENTS = [
+  { t: T.ham1, tap: '#ham-btn' }, { t: T.ham1 + .16, click: '#ham-btn' },
+  { t: T.pick1, tap: `.sb-item[data-view="${M1}"]` }, { t: T.pick1 + .16, click: `.sb-item[data-view="${M1}"]` },
+  { t: T.ham2, tap: '#ham-btn' }, { t: T.ham2 + .16, click: '#ham-btn' },
+  { t: T.pick2, tap: `.sb-item[data-view="${M2}"]` }, { t: T.pick2 + .16, click: `.sb-item[data-view="${M2}"]` },
+  { t: (T.spin[0] + T.spin[1]) / 2, go: M3 },
+];
+window.TOTAL = T.total;
+
+const POSE = {
+  ry: [[T.phoneIn[0], -205], [T.phoneIn[1], -20, 'out'], [T.sb1[0], -18], [T.sb1[1], 17], [T.mod1[1], -11],
+       [10.9, 21], [T.sb2[1], -15], [T.mod2[1], 13], [T.spin[1], 347], [T.mod3[1], 369], [T.out[1], 440, 'lin']],
+  rx: [[T.phoneIn[0], 28], [T.phoneIn[1], 9, 'out'], [T.sb1[1], 4], [T.mod1[1], 11], [T.sb2[1], 2], [T.mod2[1], -6],
+       [T.spin[1], 6], [T.mod3[1], 3], [T.out[1], 30]],
+  rz: [[T.phoneIn[0], -14], [T.phoneIn[1], -2, 'out'], [T.sb1[1], 2], [T.mod1[1], -1.5], [T.sb2[1], 1.5], [T.mod2[1], -1], [T.mod3[1], 1]],
+  s:  [[T.phoneIn[0], .25], [T.phoneIn[1], .72, 'out'], [T.sb1[0], .73], [T.sb1[1], .8], [T.pick1 + .3, .8], [T.mod1[0] + .5, .93],
+       [T.ham2, .93], [T.sb2[0] + .2, .78], [T.sb2[1], .8], [T.pick2 + .3, .8], [T.mod2[0] + .5, .93], [T.spin[0], .93],
+       [(T.spin[0] + T.spin[1]) / 2, .7], [T.spin[1], .9], [T.mod3[1], .95], [T.out[1], .2]],
+  y:  [[T.phoneIn[0], 520], [T.phoneIn[1], 0, 'out'], [T.out[0], 0], [T.out[1], 430]],
+  o:  [[T.phoneIn[0], 0], [T.phoneIn[0] + .25, 1], [T.out[0] + .35, 1], [T.out[1], 0]],
+};
+const CAPS = [
+  [1.7, T.ham1 + .1, 'La app creció'],
+  [T.ham1 + .3, T.pick1 + .2, 'Módulos nuevos'],
+  [T.ham2 + .3, 10.75, 'Y sigue…'],
+  [10.85, T.pick2 + .2, '…y sigue'],
+];
+const CHIPS = [
+  [T.mod1[0] + .1, T.mod1[1] + .05, 'Neutropenia febril'],
+  [T.mod2[0] + .1, T.mod2[1] - .05, '¿Qué imagen pido?'],
+  [T.mod3[0] + .1, T.mod3[1] - .1, 'Crisis asmática'],
+];
+
+// ── Armado ───────────────────────────────────────────────────────
+let doc, sb, scr, sbY = {}, tapAt = null;
+const phone = $('#phone'), app = $('#app');
+
+window.setup = async function () {
+  // El logo es el libro trazado de la intro de la app (index.html).
+  const src = new DOMParser().parseFromString(await (await fetch('/index.html')).text(), 'text/html');
+  const logo = src.querySelector('#splash svg');
+  logo.querySelectorAll('defs,.splash-glow,.splash-rays,.splash-cross').forEach(n => n.remove());
+  logo.removeAttribute('class');
+  $('#intro').prepend(logo.cloneNode(true));
+  $('.back').append(logo.cloneNode(true));
+  $('#end .pie').prepend(logo.cloneNode(true));
+
+  // Canto del teléfono: capas apiladas hacia atrás.
+  const DEPTH = 18;
+  for (let i = 1; i < DEPTH; i++) {
+    const e = document.createElement('div');
+    e.className = 'edge'; e.style.transform = `translateZ(${-i}px)`;
+    phone.prepend(e);
+  }
+  $('.back').style.transform = `translateZ(${-DEPTH}px) rotateY(180deg)`;
+
+  sessionStorage.setItem('elg-splash', '1');           // sin intro
+  localStorage.setItem('elg-theme', 'dark');
+  await new Promise(r => { app.onload = r; app.src = '/index.html'; });
+  doc = app.contentDocument;
+  const st = doc.createElement('style');
+  st.textContent = '::-webkit-scrollbar{display:none}';
+  doc.head.append(st);
+  while (!doc.querySelector('.sb-item') || !doc.querySelector('.home-stat')) await new Promise(r => setTimeout(r, 50));
+  sb = doc.querySelector('#sb-scroll'); scr = doc.querySelector('#screen');
+  for (const id of [M1, M2]) {
+    const it = doc.querySelector(`.sb-item[data-view="${id}"]`);
+    sbY[id] = it.getBoundingClientRect().top - sb.getBoundingClientRect().top + sb.scrollTop - sb.clientHeight * .46;
+  }
+  await document.fonts.load('10px "Bebas Neue"'); await document.fonts.load('600 10px "Barlow Condensed"');
+  await document.fonts.ready;
+};
+
+window.fire = function (ev, t) {
+  if (ev.tap) {
+    const r = doc.querySelector(ev.tap).getBoundingClientRect();
+    tapAt = { t, x: r.left + Math.min(r.width / 2, 150), y: r.top + r.height / 2 };
+  }
+  if (ev.click) doc.querySelector(ev.click).click();
+  if (ev.go) app.contentWindow.location.hash = ev.go;
+};
+
+// Las transiciones y animaciones de la app avanzan con el reloj del video.
+const seen = new WeakMap();
+function stepAnimations(d, dt) {
+  for (const a of d.getAnimations()) {
+    const v = (seen.has(a) ? seen.get(a) : 0) + dt * 1000;
+    seen.set(a, v); a.pause(); a.currentTime = v;
+  }
+}
+
+window.frame = function (t, dt) {
+  stepAnimations(doc, dt);
+
+  // apertura
+  const io = 1 - clamp((t - (T.intro - .35)) / .35);
+  const intro = $('#intro');
+  intro.style.opacity = io;
+  intro.style.transform = `scale(${1.06 - .06 * E.out(clamp(t / 1.2)) + (1 - io) * .12})`;
+  $('#glow').style.opacity = track([[0, 1], [T.intro, .75], [T.out[0], .75], [T.end + .5, 1]], t);
+
+  // marca y títulos
+  let cap = CAPS.find(c => t >= c[0] && t <= c[1]);
+  const capEl = $('#cap');
+  if (cap) {
+    const k = E.out(clamp((t - cap[0]) / .28));
+    capEl.textContent = cap[2];
+    capEl.style.opacity = win(t, cap[0], cap[1], .18);
+    capEl.style.transform = `translateY(${(1 - k) * 26}px)`;
+  } else capEl.style.opacity = 0;
+  const chip = CHIPS.find(c => t >= c[0] && t <= c[1]);
+  const chipEl = $('#chip');
+  if (chip) {
+    const k = E.back(clamp((t - chip[0]) / .32));
+    chipEl.querySelector('span').textContent = chip[2];
+    chipEl.style.opacity = win(t, chip[0], chip[1], .14);
+    chipEl.style.transform = `translateY(${(1 - k) * 40}px) rotate(-2deg) scale(${.9 + .1 * k})`;
+  } else chipEl.style.opacity = 0;
+
+  // teléfono
+  const p = Object.fromEntries(Object.entries(POSE).map(([k, v]) => [k, track(v, t)]));
+  $('#brand').style.opacity = win(t, 1.7, T.out[0], .3) * clamp((.87 - p.s) / .05);   // se esconde cuando el teléfono se acerca
+  const bob = Math.sin(t * 1.7) * 5;
+  phone.style.opacity = p.o;
+  phone.style.visibility = p.o > 0 ? 'visible' : 'hidden';
+  phone.style.transform = `translateY(${p.y + bob}px) scale(${p.s}) rotateX(${p.rx}deg) rotateY(${p.ry}deg) rotateZ(${p.rz}deg)`;
+  $('#gloss').style.backgroundPosition = `${50 + (((p.ry + 540) % 360) - 180) * 1.6}% 0`;
+
+  // la app: scroll del menú y de cada módulo
+  sb.scrollTop = track([[T.sb1[0], 0], [T.sb1[1], sbY[M1]], [T.sb2[0], sbY[M1]], [T.sb2[1], sbY[M2]]], t);
+  const mid = (T.spin[0] + T.spin[1]) / 2;
+  scr.scrollTop =
+    t < T.pick1 ? 0 :
+    t < T.pick2 ? track([[T.mod1[0] + .25, 0], [T.mod1[1], 560]], t) :
+    t < mid ? track([[T.mod2[0] + .25, 0], [T.mod2[1], 640]], t) :
+    track([[T.mod3[0] + .1, 0], [T.mod3[1], 430]], t);
+
+  // toque
+  const tap = $('#tap');
+  if (tapAt && t - tapAt.t < .42) {
+    const k = (t - tapAt.t) / .42;
+    tap.style.left = tapAt.x + 'px'; tap.style.top = tapAt.y + 'px';
+    tap.style.opacity = k < .25 ? k * 4 : 1 - (k - .25) / .75;
+    tap.style.transform = `scale(${k < .4 ? 1.25 - k * .9 : .89 + (k - .4) * .9})`;
+  } else tap.style.opacity = 0;
+
+  // cierre
+  const end = $('#end'), e = t - T.end;
+  end.style.visibility = e > 0 ? 'visible' : 'hidden';
+  if (e > 0) {
+    const inK = (d, dur = .45) => E.out(clamp((e - d) / dur));
+    const mas = end.querySelector('.mas'), n = end.querySelector('.n'), mod = end.querySelector('.mod'), pie = end.querySelector('.pie');
+    mas.style.opacity = inK(0, .3); mas.style.transform = `translateY(${(1 - inK(0)) * 40}px)`;
+    const c = E.out(clamp((e - .12) / .85));
+    n.textContent = Math.round(80 * c);
+    n.style.opacity = inK(.1, .25);
+    const punch = clamp((e - .97) / .5);
+    n.style.transform = `scale(${.72 + .28 * c + (punch > 0 && punch < 1 ? .09 * Math.sin(punch * Math.PI) : 0)})`;
+    mod.style.opacity = inK(.75, .3); mod.style.transform = `translateY(${(1 - inK(.75)) * 50}px)`;
+    pie.style.opacity = inK(1.7, .5); pie.style.transform = `translateY(${(1 - inK(1.7, .5)) * 18}px)`;
+  }
+};
+</script>
+</body>
+</html>
