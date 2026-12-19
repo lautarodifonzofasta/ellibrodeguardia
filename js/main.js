@@ -125,6 +125,9 @@ function initInstallPrompt() {
 
 function registerServiceWorker() {
   if (!('serviceWorker' in navigator)) return;
+  // Dentro de la app de iOS o Android (Capacitor) el contenido ya viaja en el
+  // paquete y WKWebView no admite service workers: solo se registra en la web.
+  if (window.Capacitor?.isNativePlatform?.()) return;
   navigator.serviceWorker.register('sw.js')
     .then(() => console.log('SW: El Libro de Guardia registrado'))
     .catch(e => console.warn('SW no disponible:', e.message));
