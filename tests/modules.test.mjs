@@ -16,7 +16,7 @@ const html = id => readFileSync(url(`content/modules/${id}.html`), 'utf8');
 const SOURCED = [
   'neutropenia-febril',
   'medio-interno', 'hipernatremia', 'hipokalemia', 'calcio', 'magnesio-fosforo',
-  'apendicitis', 'diverticulitis', 'oclusion-intestinal', 'isquemia-mesenterica', 'perforacion-visceral', 'aneurisma-aorta', 'hernia-complicada',
+  'apendicitis', 'diverticulitis', 'oclusion-intestinal', 'isquemia-mesenterica', 'perforacion-visceral', 'aneurisma-aorta', 'hernia-complicada', 'colangitis',
   'dermatologia', 'sifilis', 'farmacodermias', 'urticaria', 'prurito', 'escabiosis',
   'fiebre-regional', 'dengue', 'arbovirosis', 'brucelosis', 'leptospirosis', 'hantavirus', 'fha', 'triquinosis', 'psitacosis',
   'abdomen-ginecologico', 'embarazo-ectopico', 'abdomen-hemorragico', 'torsion-ovario', 'abdomen-obstetrico',

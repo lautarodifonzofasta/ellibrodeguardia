@@ -119,6 +119,19 @@ const homeBox = [
   ['calcio alto', 'calcio'],
   ['tetania', 'calcio'],
   ['síndrome de realimentación', 'magnesio-fosforo'],
+  // Búsquedas que sumó la versión publicada (18/12), con los ids de esta rama
+  ['fiebre en quimioterapia', 'neutropenia-febril'],
+  ['hipopotasemia', 'hipokalemia'],
+  ['calcio bajo', 'calcio'],
+  ['magnesio bajo', 'magnesio-fosforo'],
+  ['dolor en fosa ilíaca derecha', 'apendicitis'],
+  ['vólvulo', 'oclusion-intestinal'],
+  ['neumoperitoneo', 'perforacion-visceral'],
+  ['hernia atascada', 'hernia-complicada'],
+  ['colangitis', 'colangitis'],
+  ['tríada de Charcot', 'colangitis'],
+  ['sodio bajo', 'hiponatremia'],
+  ['potasio alto', 'hiperkalemia'],
 ];
 
 const anyBox = [

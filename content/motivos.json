@@ -232,7 +232,7 @@
       { "label": "Gangrena de Fournier", "module": "escroto-agudo" },
       { "label": "Hernia inguinal estrangulada", "module": "escroto-agudo" },
       { "label": "Cólico renal (dolor referido)", "module": "colico-renal" },
-      { "label": "Aneurisma de aorta abdominal", "module": "dolor-abdominal" },
+      { "label": "Aneurisma de aorta abdominal", "module": "aneurisma-aorta" },
       { "label": "Torsión testicular", "module": "escroto-agudo" }
     ]
   },
@@ -305,11 +305,11 @@
     "aliases": ["diarrea", "vómitos", "gastroenteritis", "descompostura", "deshidratado", "descompuesto de la panza", "flojo de vientre", "deposiciones líquidas", "caca líquida"],
     "opens": ["gastroenteritis"],
     "dontMiss": [
-      { "label": "Apendicitis", "module": "dolor-abdominal" },
+      { "label": "Apendicitis", "module": "apendicitis" },
       { "label": "Cetoacidosis", "module": "cad" },
       { "label": "Intoxicación por CO", "module": "monoxido" },
       { "label": "Sepsis", "module": "sepsis" },
-      { "label": "Isquemia mesentérica", "module": "dolor-abdominal" }
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" }
     ]
   },
   {
@@ -345,6 +345,30 @@
     ]
   },
   {
+    "title": "Paciente oncológico con fiebre",
+    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio"],
+    "opens": ["neutropenia-febril", "sepsis"],
+    "dontMiss": [
+      { "label": "Shock séptico", "module": "sepsis" },
+      { "label": "Enterocolitis neutropénica (tiflitis)", "module": "neutropenia-febril" },
+      { "label": "Infección del catéter", "module": "neutropenia-febril" },
+      { "label": "Neumonía", "module": "neumonia" },
+      { "label": "Meningitis", "module": "meningitis" }
+    ]
+  },
+  {
+    "title": "Ionograma alterado",
+    "aliases": ["trastorno hidroelectrolítico", "trastornos hidroelectrolíticos", "alteración electrolítica", "desequilibrio electrolítico", "electrolitos", "medio interno", "ionograma"],
+    "opens": ["medio-interno", "hiponatremia", "hipernatremia", "hipokalemia", "hiperkalemia", "calcio", "magnesio-fosforo"],
+    "dontMiss": [
+      { "label": "Hiperkalemia con cambios en el ECG", "module": "hiperkalemia" },
+      { "label": "QT largo por potasio, calcio o magnesio bajos", "module": "magnesio-fosforo" },
+      { "label": "Cetoacidosis", "module": "cad" },
+      { "label": "Insuficiencia suprarrenal", "module": null },
+      { "label": "Falla renal aguda", "module": "falla-renal" }
+    ]
+  },
+  {
     "title": "Torcedura, golpe o caída",
     "aliases": ["se torció el tobillo", "torcedura", "esguince", "se dobló el pie", "se cayó y le duele la muñeca", "se le salió el hombro", "se quebró", "golpe en la rodilla", "no puede apoyar el pie", "se cayó y no puede caminar"],
     "opens": ["trauma-menor"],
@@ -371,7 +395,7 @@
   },
   {
     "title": "Picazón",
-    "aliases": ["prurito", "comezón", "le pica todo el cuerpo", "se rasca", "le pica"],
+    "aliases": ["prurito", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "ronchas que pican"],
     "opens": ["prurito", "escabiosis"],
     "dontMiss": [
       { "label": "Anafilaxia", "module": "anafilaxia" },

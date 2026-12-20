@@ -401,7 +401,15 @@
     "title": "Cólico biliar / Colecistitis",
     "category": "🤢 Abdominal",
     "icon": "🫐",
-    "keywords": ["colecistitis", "vesícula", "litiasis biliar", "colelitiasis", "colangitis", "coledocolitiasis", "Murphy", "Tokio", "hipocondrio derecho"]
+    "keywords": ["colecistitis", "vesícula", "litiasis biliar", "colelitiasis", "coledocolitiasis", "Murphy", "Tokio", "hipocondrio derecho"]
+  },
+  "colangitis": {
+    "title": "Colangitis aguda",
+    "category": "🤢 Abdominal",
+    "icon": "🟡",
+    "sub": "Abdomen agudo · Tokio 2018 · drenaje biliar",
+    "badge": "crit",
+    "keywords": ["colangitis", "Charcot", "tríada de Charcot", "Reynolds", "ictericia con fiebre", "coledocolitiasis", "sepsis biliar", "CPRE", "drenaje biliar", "Tokio", "vía biliar dilatada"]
   },
   "pancreatitis": {
     "title": "Pancreatitis aguda",
@@ -451,35 +459,35 @@
   },
   "medio-interno": {
     "title": "Trastornos hidroelectrolíticos",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "⚗️",
     "sub": "Ionograma alterado: enfoque y urgencia",
     "keywords": ["medio interno", "ionograma", "ionograma alterado", "electrolitos", "alteración hidroelectrolítica", "desequilibrio hidroelectrolítico", "calcio corregido", "pseudohiponatremia", "hemólisis de la muestra", "reposición de electrolitos"]
   },
   "hiponatremia": {
     "title": "Hiponatremia",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "🧂",
     "badge": "crit",
     "keywords": ["sodio", "sodio bajo", "natremia", "SIADH", "solución hipertónica", "SF 3%", "mielinólisis", "desmielinización osmótica"]
   },
   "hipernatremia": {
     "title": "Hipernatremia",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "🏜️",
     "sub": "Déficit de agua · velocidad de corrección",
     "keywords": ["sodio alto", "natremia alta", "hipernatremia", "déficit de agua libre", "deshidratación hipertónica", "diabetes insípida", "desmopresina", "anciano deshidratado", "poliuria", "dextrosa al 5%", "agua libre"]
   },
   "hiperkalemia": {
     "title": "Hiperkalemia",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "⚡",
     "badge": "crit",
     "keywords": ["hiperpotasemia", "potasio", "potasio alto", "kalemia", "gluconato de calcio", "insulina con dextrosa", "T picudas", "diálisis"]
   },
   "hipokalemia": {
     "title": "Hipokalemia",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "🍌",
     "sub": "Reposición oral e IV · magnesio",
     "badge": "crit",
@@ -487,14 +495,14 @@
   },
   "calcio": {
     "title": "Hipocalcemia e hipercalcemia",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "🦴",
     "sub": "Tetania · crisis hipercalcémica",
     "keywords": ["calcio", "calcemia", "calcio bajo", "calcio alto", "hipocalcemia", "hipercalcemia", "calcio iónico", "calcio corregido", "tetania", "Chvostek", "Trousseau", "hormigueo peribucal", "gluconato de calcio", "hipoparatiroidismo", "postiroidectomía", "hiperparatiroidismo", "hipercalcemia tumoral", "hipercalcemia maligna", "ácido zoledrónico", "pamidronato", "calcitonina", "denosumab", "QT corto"]
   },
   "magnesio-fosforo": {
     "title": "Magnesio y fósforo",
-    "category": "⚗️ Medio interno",
+    "category": "💧 Medio interno",
     "icon": "🧲",
     "sub": "Hipo e hipermagnesemia · realimentación",
     "keywords": ["magnesio", "magnesemia", "hipomagnesemia", "magnesio bajo", "hipermagnesemia", "intoxicación por magnesio", "sulfato de magnesio", "torsades de pointes", "torsión de puntas", "fósforo", "fosfatemia", "hipofosfatemia", "fósforo bajo", "hiperfosfatemia", "síndrome de realimentación", "alcohólico desnutrido", "omeprazol y magnesio"]

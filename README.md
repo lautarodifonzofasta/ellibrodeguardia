@@ -25,16 +25,17 @@ El Libro de Guardia es un asistente de guardia: una aplicación web offline para
 | 🫀 Cardiovascular | Dolor torácico, Arritmias, IC aguda, Crisis HTA, TEP, TVP |
 | 🫁 Respiratorio | Disnea, Neumonía, EPOC, Asma GINA 2026 |
 | 🧠 Neurológico | ACV, Convulsiones, Cefalea, Delirium |
+| 🔥 Infectología | Sepsis, Neutropenia febril, Meningitis, ITU |
 | 🦟 Infecciones regionales | Síndrome febril inespecífico, Dengue, otras arbovirosis, Brucelosis, Leptospirosis, Hantavirus, FHA, Triquinosis, Psitacosis |
 | 🧴 Dermatología | Erupción cutánea, Sífilis primaria y secundaria con sus diferenciales, Farmacodermias graves, Urticaria y angioedema, Prurito, Sarna y pediculosis |
-| 🤢 Abdomen agudo | Apendicitis, Diverticulitis, Oclusión intestinal, Isquemia mesentérica, Perforación, Aneurisma de aorta, Hernia complicada |
-| ⚗️ Medio interno | Hiponatremia, Hipernatremia, Hiperkalemia, Hipokalemia, Calcio, Magnesio y fósforo |
+| 🤢 Abdominal | Dolor abdominal y un módulo por cuadro: apendicitis, diverticulitis, oclusión intestinal, isquemia mesentérica, perforación, hernia complicada, colangitis, aneurisma de aorta |
+| 💧 Medio interno | Hiponatremia, Hipernatremia, Hiperkalemia, Hipokalemia, Calcio, Magnesio y fósforo |
 | 🤰 Ginecobstétrico | Emergencias obstétricas, abdomen agudo ginecológico y en la embarazada, embarazo ectópico, torsión de ovario, HTA gestacional, EPI |
 | 🧬 Psiquiátrico / Toxicología | Agitación, Intoxicaciones, Toxidromes |
 | 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, HEART, NIHSS y más |
 | 💊 Referencia | Drogas de emergencia con dosis |
 
-97 módulos · 20 calculadoras · 53 fármacos con dosis
+98 módulos · 20 calculadoras · 53 fármacos con dosis
 
 ---
 
