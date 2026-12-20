@@ -346,7 +346,7 @@
   },
   {
     "title": "Paciente oncológico con fiebre",
-    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio"],
+    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio", "quimioterapia", "quimio", "oncológico con fiebre", "defensas bajas"],
     "opens": ["neutropenia-febril", "sepsis"],
     "dontMiss": [
       { "label": "Shock séptico", "module": "sepsis" },
@@ -416,17 +416,6 @@
       { "label": "Fiebre hemorrágica argentina", "module": "fha" },
       { "label": "Meningococcemia", "module": "meningitis" },
       { "label": "Paludismo en el viajero", "module": "fiebre-regional" }
-    ]
-  },
-  {
-    "title": "Fiebre en quimioterapia",
-    "aliases": ["quimioterapia", "quimio", "oncológico con fiebre", "defensas bajas"],
-    "opens": ["neutropenia-febril", "sepsis"],
-    "dontMiss": [
-      { "label": "Shock séptico", "module": "sepsis" },
-      { "label": "Enterocolitis neutropénica", "module": "neutropenia-febril" },
-      { "label": "Infección del catéter", "module": "neutropenia-febril" },
-      { "label": "Neumonía", "module": "neumonia" }
     ]
   },
   {
