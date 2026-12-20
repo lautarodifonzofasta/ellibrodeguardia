@@ -1,0 +1,13 @@
+{
+  "appId": "com.ellibrodeguardia.app",
+  "appName": "El Libro de Guardia",
+  "webDir": "www",
+  "backgroundColor": "#181c24",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#181c24"
+  },
+  "android": {
+    "backgroundColor": "#181c24"
+  }
+}

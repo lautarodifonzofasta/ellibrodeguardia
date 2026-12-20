@@ -2,8 +2,21 @@
   "name": "el-libro-de-guardia",
   "private": true,
   "type": "module",
-  "description": "Dev-only manifest — not a build step. Declares ES module syntax so `node --test` can run the calculator tests; the deployed site is plain static files and ignores this file entirely (browsers don't read package.json).",
+  "description": "Dev-only manifest. Declares ES module syntax so `node --test` can run the tests, and lists Capacitor for the iOS and Android apps (see APP-TIENDAS.md). The deployed site is plain static files and ignores this file entirely.",
   "scripts": {
-    "test": "node --test \"tests/**/*.test.mjs\""
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "app:www": "node tools/build-app.mjs",
+    "app:sync": "node tools/build-app.mjs && npx cap sync",
+    "app:ios": "node tools/build-app.mjs && npx cap sync ios && npx cap open ios",
+    "app:android": "node tools/build-app.mjs && npx cap sync android && npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/assets": "^3.0.5"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "@capacitor/android": "^8.0.0"
   }
 }
