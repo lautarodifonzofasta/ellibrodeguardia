@@ -158,14 +158,6 @@
     "badge": "crit",
     "keywords": ["séptico", "shock séptico", "infección grave", "bacteriemia", "qSOFA", "SOFA", "lactato", "hemocultivos", "antibióticos", "ATB", "primera hora", "bundle", "foco infeccioso"]
   },
-  "neutropenia-febril": {
-    "title": "Neutropenia febril",
-    "category": "🔥 Infectología",
-    "icon": "🎗️",
-    "sub": "Antibiótico en la primera hora · MASCC",
-    "badge": "crit",
-    "keywords": ["neutropénico febril", "neutropenia", "fiebre en quimioterapia", "quimioterapia", "quimio", "paciente oncológico con fiebre", "oncológico", "oncohematológico", "leucemia", "inmunosuprimido", "MASCC", "CISNE", "cefepime", "piperacilina-tazobactam", "tiflitis", "enterocolitis neutropénica", "G-CSF", "filgrastim"]
-  },
   "anafilaxia": {
     "title": "Anafilaxia",
     "category": "🔥 Infectología",
@@ -177,7 +169,15 @@
     "title": "Fiebre sin foco",
     "category": "🔥 Infectología",
     "icon": "🌡️",
-    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "neutropenia", "dengue", "viajero"]
+    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "viajero"]
+  },
+  "neutropenia-febril": {
+    "title": "Neutropenia febril",
+    "category": "🔥 Infectología",
+    "icon": "🧪",
+    "sub": "Antibiótico en la primera hora · MASCC",
+    "badge": "crit",
+    "keywords": ["neutropénico febril", "neutropenia", "fiebre y quimioterapia", "fiebre en quimioterapia", "paciente oncológico con fiebre", "hizo quimio y tiene fiebre", "oncohematológico", "leucemia con fiebre", "neutrófilos bajos", "glóbulos blancos bajos", "defensas bajas", "RAN", "MASCC", "CISNE", "piperacilina-tazobactam", "cefepime", "filgrastim", "G-CSF", "catéter implantable", "mucositis"]
   },
   "meningitis": {
     "title": "Meningitis",
@@ -205,7 +205,7 @@
     "category": "🔥 Infectología",
     "icon": "🦠",
     "sub": "Úlcera genital · Antiviral · Embarazo",
-    "keywords": ["herpes", "herpes vulvar", "herpes simple", "HSV", "úlcera genital", "llaga genital", "vesículas genitales", "ITS", "ETS", "VDRL", "sífilis", "VIH", "HIV", "aciclovir", "valaciclovir"]
+    "keywords": ["herpes", "herpes vulvar", "herpes simple", "HSV", "úlcera genital", "llaga genital", "vesículas genitales", "ITS", "ETS", "VDRL", "VIH", "HIV", "aciclovir", "valaciclovir"]
   },
   "itu": {
     "title": "ITU / Pielonefritis",
@@ -219,63 +219,177 @@
     "icon": "🤒",
     "keywords": ["faringitis", "amigdalitis", "anginas", "dolor de garganta", "odinofagia", "placas", "estreptococo", "Centor", "McIsaac", "absceso periamigdalino", "penicilina"]
   },
+  "fiebre-regional": {
+    "title": "Síndrome febril agudo inespecífico",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🗺️",
+    "sub": "Según la exposición: qué pensar y qué notificar",
+    "keywords": ["SFAI", "síndrome febril inespecífico", "fiebre y mialgias", "fiebre y dolor de cuerpo", "fiebre y dolor muscular", "fiebre en zona rural", "fiebre en trabajador rural", "fiebre del viajero", "fiebre al volver de viaje", "zoonosis", "enfermedades endémicas", "infecciones regionales", "infecciones locorregionales", "paludismo", "malaria", "gota gruesa", "rickettsia", "fiebre manchada", "garrapata", "notificación obligatoria", "SNVS", "ficha epidemiológica", "plaquetas bajas con fiebre", "leucopenia y plaquetopenia"]
+  },
+  "dengue": {
+    "title": "Dengue",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🦟",
+    "sub": "Signos de alarma · grupos A, B, C · hidratación",
+    "badge": "crit",
+    "keywords": ["dengue con signos de alarma", "dengue grave", "dengue hemorrágico", "Aedes", "mosquito", "picadura de mosquito", "fiebre quebrantahuesos", "dolor retroocular", "dolor detrás de los ojos", "fiebre y dolor de cuerpo", "fiebre y plaquetas bajas", "plaquetopenia", "hematocrito", "hemoconcentración", "signo del lazo", "NS1", "arbovirus", "vacuna del dengue", "Qdenga"]
+  },
+  "arbovirosis": {
+    "title": "Chikungunya, Zika, fiebre amarilla y Oropouche",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🦟",
+    "sub": "Las otras arbovirosis",
+    "keywords": ["chikungunya", "chikunguña", "zika", "fiebre amarilla", "Oropouche", "arbovirosis", "arbovirus", "fiebre con artritis", "fiebre y dolor articular", "artralgias intensas", "fiebre con sarpullido", "embarazada con zika", "microcefalia", "Guillain-Barré", "encefalitis de San Luis", "virus del Nilo Occidental", "vacuna antiamarílica", "viaje a Brasil", "viaje a Misiones"]
+  },
+  "brucelosis": {
+    "title": "Brucelosis",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🐄",
+    "sub": "Fiebre prolongada · exposición rural o lácteos crudos",
+    "keywords": ["Brucella", "fiebre ondulante", "fiebre de Malta", "fiebre prolongada", "sudoración nocturna", "trabajador de frigorífico", "trabajador rural", "veterinario", "leche sin pasteurizar", "queso de cabra", "queso casero", "sacroileítis", "espondilitis", "orquitis", "Rosa de Bengala", "BPA", "Wright", "Huddleson", "doxiciclina y rifampicina", "enfermedad profesional", "zoonosis"]
+  },
+  "leptospirosis": {
+    "title": "Leptospirosis",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🐀",
+    "sub": "Inundación, roedores · Weil · hemorragia pulmonar",
+    "badge": "crit",
+    "keywords": ["Leptospira", "inundación", "inundados", "agua estancada", "ratas", "roedores", "orina de rata", "síndrome de Weil", "fiebre con ictericia", "fiebre e ictericia", "dolor de pantorrillas", "inyección conjuntival", "hemorragia pulmonar", "falla renal con fiebre", "MAT", "microaglutinación", "profilaxis con doxiciclina", "zoonosis"]
+  },
+  "hantavirus": {
+    "title": "Hantavirus",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🐁",
+    "sub": "Síndrome cardiopulmonar · derivar temprano",
+    "badge": "crit",
+    "keywords": ["hanta", "síndrome cardiopulmonar por hantavirus", "síndrome pulmonar por hantavirus", "SCPH", "ratón colilargo", "roedores silvestres", "ratones", "galpón", "desmalezar", "leña", "camping", "virus Andes", "Epuyén", "Patagonia", "fiebre y plaquetas bajas", "distrés respiratorio", "edema pulmonar no cardiogénico", "ECMO"]
+  },
+  "fha": {
+    "title": "Fiebre hemorrágica argentina",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🌾",
+    "sub": "Virus Junín · plasma inmune antes del día 8",
+    "badge": "crit",
+    "keywords": ["FHA", "mal de los rastrojos", "virus Junín", "Junín", "fiebre hemorrágica", "plasma inmune", "plasma de convaleciente", "Candid#1", "vacuna de la fiebre hemorrágica", "Pergamino", "INEVH", "Maiztegui", "trabajador rural con fiebre", "cosecha", "leucopenia y plaquetopenia", "petequias en el paladar", "ribavirina"]
+  },
+  "triquinosis": {
+    "title": "Triquinosis",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🐖",
+    "sub": "Chacinados caseros · edema palpebral · eosinofilia",
+    "keywords": ["triquinelosis", "Trichinella", "triquina", "chacinados", "chorizo casero", "chorizo seco", "salame casero", "carne de cerdo", "comió cerdo", "jabalí", "puma", "carneada", "edema palpebral", "ojos hinchados", "párpados hinchados", "mialgias con eosinofilia", "eosinofilia", "CPK alta", "albendazol", "mebendazol", "brote", "zoonosis"]
+  },
+  "psitacosis": {
+    "title": "Psitacosis",
+    "category": "🦟 Infecciones regionales",
+    "icon": "🦜",
+    "sub": "Neumonía atípica y contacto con aves",
+    "keywords": ["Chlamydia psittaci", "Chlamydophila psittaci", "ornitosis", "fiebre de los loros", "loro", "cotorra", "cata", "paloma", "aves", "pájaros", "jaula", "compró un loro", "neumonía atípica", "neumonía y cefalea", "disociación pulso-temperatura", "doxiciclina", "zoonosis"]
+  },
+  "dermatologia": {
+    "title": "Erupción cutánea: enfoque en guardia",
+    "category": "🧴 Dermatología",
+    "icon": "🔎",
+    "sub": "Banderas rojas · lo que veo → qué pienso",
+    "badge": "crit",
+    "keywords": ["dermatología", "piel", "rash", "erupción", "sarpullido", "exantema", "brote en la piel", "manchas en la piel", "ronchas", "granitos", "ampollas", "vesículas", "petequias", "púrpura", "eritrodermia", "lesiones en la piel", "fiebre y rash", "fiebre con manchas", "rash palmoplantar", "manchas en palmas y plantas", "sarampión", "varicela", "mano-pie-boca", "corticoides tópicos", "eccema", "dermatitis"]
+  },
+  "sifilis": {
+    "title": "Sífilis: primaria, secundaria y diferenciales",
+    "category": "🧴 Dermatología",
+    "icon": "🎭",
+    "sub": "Chancro · exantema · VDRL · penicilina benzatínica",
+    "keywords": ["sífilis", "sífilis secundaria", "secundarismo", "lúes", "sífilis primaria", "chancro", "roséola sifilítica", "sifílides", "rash en palmas y plantas", "manchas en palmas y plantas", "condilomas planos", "collarete de Biett", "alopecia en parches", "VDRL", "RPR", "VDRL positiva", "treponémica", "no treponémica", "FTA-abs", "test rápido de sífilis", "prozona", "penicilina benzatínica", "benzatínica", "Jarisch-Herxheimer", "neurosífilis", "sífilis ocular", "sífilis en el embarazo", "pitiriasis rosada", "psoriasis en gotas", "ITS", "ETS", "Treponema"]
+  },
+  "farmacodermias": {
+    "title": "Farmacodermias graves",
+    "category": "🧴 Dermatología",
+    "icon": "💊",
+    "sub": "Stevens-Johnson / NET · DRESS · PEGA",
+    "badge": "crit",
+    "keywords": ["reacción a medicamentos", "reacción cutánea a fármacos", "alergia a un medicamento", "erupción por medicamento", "exantema por fármacos", "toxicodermia", "Stevens-Johnson", "SJS", "necrólisis epidérmica tóxica", "NET", "Lyell", "DRESS", "PEGA", "pustulosis exantemática", "Nikolsky", "se le despega la piel", "ampollas y fiebre", "SCORTEN", "eritema multiforme", "piel escaldada", "alopurinol", "lamotrigina", "carbamazepina", "sulfas"]
+  },
+  "urticaria": {
+    "title": "Urticaria y angioedema",
+    "category": "🧴 Dermatología",
+    "icon": "🔴",
+    "sub": "Con o sin habones · IECA · hereditario",
+    "keywords": ["urticaria aguda", "ronchas", "habones", "ronchas que pican", "se brotó", "brotado", "alergia en la piel", "angioedema", "hinchazón de labios", "labio hinchado", "se le hinchó la cara", "hinchazón de lengua", "edema de úvula", "angioedema por IECA", "enalapril", "angioedema hereditario", "icatibant", "C1 inhibidor", "antihistamínicos", "cetirizina", "loratadina", "difenhidramina", "urticaria vasculitis"]
+  },
+  "prurito": {
+    "title": "Prurito",
+    "category": "🧴 Dermatología",
+    "icon": "🖐️",
+    "sub": "Con o sin lesiones · causas sistémicas",
+    "keywords": ["picazón", "comezón", "le pica todo el cuerpo", "le pica", "se rasca", "rascado", "prurito generalizado", "prurito sin lesiones", "prurito nocturno", "piel seca", "xerosis", "prurito senil", "prurito colestásico", "prurito urémico", "prurito acuagénico", "linfoma", "dermatitis atópica", "dermatitis de contacto", "eccema", "antihistamínicos", "emolientes"]
+  },
+  "escabiosis": {
+    "title": "Sarna y pediculosis",
+    "category": "🧴 Dermatología",
+    "icon": "🪳",
+    "sub": "Permetrina · ivermectina · tratar a los convivientes",
+    "keywords": ["escabiosis", "sarna", "escabiasis", "ácaro", "Sarcoptes", "surcos", "picazón de noche", "pica de noche", "pican todos en la casa", "sarna costrosa", "sarna noruega", "permetrina", "ivermectina", "piojos", "pediculosis", "liendres", "ladillas", "pediculosis pubis", "piojo del cuerpo", "geriátrico"]
+  },
   "dolor-abdominal": {
     "title": "Dolor abdominal agudo",
     "category": "🤢 Abdominal",
     "icon": "🤢",
-    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "peritonitis", "vómitos", "fosa ilíaca derecha", "cuadrantes", "torsión ovárica", "torsión de ovario", "torsión anexial"]
+    "keywords": ["dolor de panza", "dolor de estómago", "abdomen agudo", "peritonitis", "vómitos", "fosa ilíaca derecha", "cuadrantes"]
   },
   "apendicitis": {
     "title": "Apendicitis aguda",
     "category": "🤢 Abdominal",
     "icon": "📍",
     "sub": "Abdomen agudo · Alvarado · AIR",
-    "keywords": ["apendicitis", "apéndice", "dolor en fosa ilíaca derecha", "FID", "McBurney", "Blumberg", "Rovsing", "Alvarado", "AIR", "apendicectomía", "plastrón apendicular", "absceso apendicular", "apendicolito"]
+    "badge": "crit",
+    "keywords": ["apéndice", "dolor en fosa ilíaca derecha", "FID", "McBurney", "Blumberg", "Rovsing", "psoas", "Alvarado", "AIR", "plastrón apendicular", "absceso apendicular", "apendicolito", "apendicectomía", "peritonitis apendicular", "dolor que empezó en el ombligo", "dolor abajo a la derecha"]
   },
   "diverticulitis": {
     "title": "Diverticulitis aguda",
     "category": "🤢 Abdominal",
     "icon": "🌀",
-    "sub": "Abdomen agudo · con o sin antibióticos",
-    "keywords": ["diverticulitis", "divertículos", "enfermedad diverticular", "dolor en fosa ilíaca izquierda", "FII", "Hinchey", "absceso diverticular", "sigmoiditis", "perforación diverticular"]
+    "sub": "Abdomen agudo · Hinchey · con o sin antibiótico",
+    "keywords": ["divertículos", "diverticulosis", "enfermedad diverticular", "dolor en fosa ilíaca izquierda", "FII", "Hinchey", "absceso diverticular", "perforación de colon", "sigmoiditis", "dolor abajo a la izquierda", "fístula colovesical"]
   },
-  "obstruccion-intestinal": {
-    "title": "Obstrucción intestinal",
+  "oclusion-intestinal": {
+    "title": "Oclusión intestinal",
     "category": "🤢 Abdominal",
     "icon": "⛔",
-    "sub": "Abdomen agudo · bridas · vólvulo",
-    "keywords": ["oclusión intestinal", "íleo", "suboclusión", "bridas", "adherencias", "no elimina gases", "no va de cuerpo", "distensión abdominal", "vómitos fecaloides", "niveles hidroaéreos", "vólvulo", "vólvulo de sigmoides", "Ogilvie", "seudoobstrucción", "sonda nasogástrica", "contraste hidrosoluble", "abdomen distendido"]
+    "sub": "Abdomen agudo · bridas · vólvulo · colon",
+    "badge": "crit",
+    "keywords": ["obstrucción intestinal", "íleo", "íleo mecánico", "suboclusión", "bridas", "adherencias", "vólvulo", "vólvulo de sigma", "vólvulo de ciego", "Ogilvie", "seudoobstrucción", "no elimina gases", "no va de cuerpo", "distensión abdominal", "panza hinchada", "vómitos fecaloides", "niveles hidroaéreos", "sonda nasogástrica", "SNG", "Gastrografin", "fecaloma"]
   },
   "isquemia-mesenterica": {
     "title": "Isquemia mesentérica",
     "category": "🤢 Abdominal",
     "icon": "🩸",
-    "sub": "Abdomen agudo · angioTC sin demora",
+    "sub": "Abdomen agudo · dolor desproporcionado",
     "badge": "crit",
-    "keywords": ["isquemia intestinal", "infarto intestinal", "infarto mesentérico", "embolia mesentérica", "trombosis mesentérica", "dolor desproporcionado", "angioTC de abdomen", "colitis isquémica", "angina intestinal"]
+    "keywords": ["isquemia intestinal", "infarto intestinal", "infarto mesentérico", "embolia mesentérica", "trombosis mesentérica", "trombosis venosa mesentérica", "isquemia no oclusiva", "colitis isquémica", "dolor desproporcionado al examen", "angina intestinal", "angio-TC abdominal", "lactato alto con dolor abdominal", "fibrilación auricular con dolor abdominal", "neumatosis intestinal"]
   },
-  "ulcera-perforada": {
-    "title": "Úlcera péptica perforada",
+  "perforacion-visceral": {
+    "title": "Úlcera perforada y perforación de víscera hueca",
     "category": "🤢 Abdominal",
     "icon": "💥",
     "sub": "Abdomen agudo · neumoperitoneo",
     "badge": "crit",
-    "keywords": ["perforación", "perforación gastroduodenal", "úlcera perforada", "víscera hueca perforada", "neumoperitoneo", "aire libre", "aire subdiafragmático", "abdomen en tabla", "peritonitis", "Boey"]
-  },
-  "hernia-complicada": {
-    "title": "Hernia complicada",
-    "category": "🤢 Abdominal",
-    "icon": "🪢",
-    "sub": "Abdomen agudo · atascada · estrangulada",
-    "keywords": ["hernia atascada", "hernia estrangulada", "hernia incarcerada", "hernia inguinal", "hernia crural", "hernia femoral", "hernia umbilical", "eventración", "bulto en la ingle", "hernia que no reduce", "taxis", "reducción manual", "Richter"]
+    "keywords": ["úlcera perforada", "perforación intestinal", "perforación gástrica", "perforación de colon", "víscera perforada", "perforación", "neumoperitoneo", "aire libre", "aire subdiafragmático", "abdomen en tabla", "peritonitis", "peritonitis difusa", "Boerhaave", "rotura esofágica", "dolor en puñalada"]
   },
   "aneurisma-aorta": {
-    "title": "Aneurisma de aorta abdominal roto",
+    "title": "Aneurisma de aorta abdominal",
     "category": "🤢 Abdominal",
     "icon": "🫀",
-    "sub": "Abdomen agudo · hipotensión permisiva",
+    "sub": "Abdomen agudo · roto o sintomático",
     "badge": "crit",
-    "keywords": ["AAA", "aneurisma", "aneurisma de aorta", "aneurisma roto", "aorta abdominal", "masa pulsátil", "rotura de aorta", "hipotensión permisiva", "EVAR", "cirugía vascular"]
+    "keywords": ["AAA", "aneurisma roto", "aneurisma de aorta", "aorta abdominal", "rotura de aneurisma", "masa pulsátil", "masa abdominal que late", "dolor lumbar con hipotensión", "cólico renal en mayor de 60", "hipotensión permisiva", "EVAR", "cirugía vascular", "aneurisma sintomático"]
+  },
+  "hernia-complicada": {
+    "title": "Hernia atascada o estrangulada",
+    "category": "🤢 Abdominal",
+    "icon": "🪢",
+    "sub": "Abdomen agudo · taxis · cuándo no reducir",
+    "badge": "crit",
+    "keywords": ["hernia", "hernia inguinal", "hernia crural", "hernia femoral", "hernia umbilical", "eventración", "hernia incisional", "hernia incarcerada", "hernia irreductible", "hernia estrangulada", "hernia atascada", "bulto en la ingle", "se le salió la hernia", "la hernia no entra", "taxis", "reducción de hernia"]
   },
   "colico-renal": {
     "title": "Cólico renal",
@@ -343,6 +457,13 @@
     "icon": "🦋",
     "keywords": ["tormenta tiroidea", "hipertiroidismo", "tirotoxicosis", "coma mixedematoso", "hipotiroidismo", "metimazol", "propiltiouracilo", "Burch-Wartofsky"]
   },
+  "medio-interno": {
+    "title": "Trastornos hidroelectrolíticos",
+    "category": "💧 Medio interno",
+    "icon": "⚗️",
+    "sub": "Ionograma alterado: enfoque y urgencia",
+    "keywords": ["medio interno", "ionograma", "ionograma alterado", "electrolitos", "alteración hidroelectrolítica", "desequilibrio hidroelectrolítico", "calcio corregido", "pseudohiponatremia", "hemólisis de la muestra", "reposición de electrolitos"]
+  },
   "hiponatremia": {
     "title": "Hiponatremia",
     "category": "💧 Medio interno",
@@ -354,13 +475,8 @@
     "title": "Hipernatremia",
     "category": "💧 Medio interno",
     "icon": "🏜️",
-    "keywords": ["sodio alto", "sodio elevado", "natremia alta", "déficit de agua libre", "deshidratación hipertónica", "diabetes insípida", "desmopresina", "Adrogué-Madias", "dextrosa 5%"]
-  },
-  "hipokalemia": {
-    "title": "Hipokalemia",
-    "category": "💧 Medio interno",
-    "icon": "🔋",
-    "keywords": ["hipopotasemia", "potasio bajo", "kalemia baja", "cloruro de potasio", "reposición de potasio", "onda U", "debilidad muscular", "parálisis periódica", "calambres"]
+    "sub": "Déficit de agua · velocidad de corrección",
+    "keywords": ["sodio alto", "natremia alta", "hipernatremia", "déficit de agua libre", "deshidratación hipertónica", "diabetes insípida", "desmopresina", "anciano deshidratado", "poliuria", "dextrosa al 5%", "agua libre"]
   },
   "hiperkalemia": {
     "title": "Hiperkalemia",
@@ -369,23 +485,27 @@
     "badge": "crit",
     "keywords": ["hiperpotasemia", "potasio", "potasio alto", "kalemia", "gluconato de calcio", "insulina con dextrosa", "T picudas", "diálisis"]
   },
-  "hipocalcemia": {
-    "title": "Hipocalcemia",
+  "hipokalemia": {
+    "title": "Hipokalemia",
+    "category": "💧 Medio interno",
+    "icon": "🍌",
+    "sub": "Reposición oral e IV · magnesio",
+    "badge": "crit",
+    "keywords": ["hipopotasemia", "potasio bajo", "kalemia baja", "cloruro de potasio", "ClK", "reposición de potasio", "onda U", "debilidad muscular", "calambres", "parálisis periódica", "diuréticos", "vómitos y potasio", "QT largo"]
+  },
+  "calcio": {
+    "title": "Hipocalcemia e hipercalcemia",
     "category": "💧 Medio interno",
     "icon": "🦴",
-    "keywords": ["calcio bajo", "calcemia baja", "tetania", "espasmo carpopedal", "Chvostek", "Trousseau", "parestesias peribucales", "hipoparatiroidismo", "postiroidectomía", "gluconato de calcio", "QT largo", "calcio iónico"]
+    "sub": "Tetania · crisis hipercalcémica",
+    "keywords": ["calcio", "calcemia", "calcio bajo", "calcio alto", "hipocalcemia", "hipercalcemia", "calcio iónico", "calcio corregido", "tetania", "Chvostek", "Trousseau", "hormigueo peribucal", "gluconato de calcio", "hipoparatiroidismo", "postiroidectomía", "hiperparatiroidismo", "hipercalcemia tumoral", "hipercalcemia maligna", "ácido zoledrónico", "pamidronato", "calcitonina", "denosumab", "QT corto"]
   },
-  "hipercalcemia": {
-    "title": "Hipercalcemia",
+  "magnesio-fosforo": {
+    "title": "Magnesio y fósforo",
     "category": "💧 Medio interno",
-    "icon": "🪨",
-    "keywords": ["calcio alto", "calcemia alta", "hipercalcemia tumoral", "hipercalcemia maligna", "hiperparatiroidismo", "zoledrónico", "pamidronato", "bifosfonato", "calcitonina", "PTH", "QT corto"]
-  },
-  "hipomagnesemia": {
-    "title": "Hipomagnesemia",
-    "category": "💧 Medio interno",
-    "icon": "✨",
-    "keywords": ["magnesio bajo", "magnesemia", "sulfato de magnesio", "torsades de pointes", "torsión de puntas", "hipokalemia refractaria", "alcoholismo", "realimentación"]
+    "icon": "🧲",
+    "sub": "Hipo e hipermagnesemia · realimentación",
+    "keywords": ["magnesio", "magnesemia", "hipomagnesemia", "magnesio bajo", "hipermagnesemia", "intoxicación por magnesio", "sulfato de magnesio", "torsades de pointes", "torsión de puntas", "fósforo", "fosfatemia", "hipofosfatemia", "fósforo bajo", "hiperfosfatemia", "síndrome de realimentación", "alcohólico desnutrido", "omeprazol y magnesio"]
   },
   "escroto-agudo": {
     "title": "Escroto agudo",
@@ -413,7 +533,47 @@
     "category": "🤰 Ginecobstétrico",
     "icon": "🤰",
     "badge": "crit",
-    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "embarazo ectópico", "ectópico", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola"]
+    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola"]
+  },
+  "abdomen-ginecologico": {
+    "title": "Abdomen agudo ginecológico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🩺",
+    "badge": "crit",
+    "sub": "β-hCG primero · hemorrágico · torsión · absceso tuboovárico",
+    "keywords": ["dolor pelviano agudo", "dolor de ovarios", "dolor bajo vientre", "dolor abdominal bajo en la mujer", "masa anexial", "ATO", "piosalpinx", "pelviperitonitis", "mioma complicado", "degeneración roja", "endometrioma", "Mittelschmerz", "dolor ovulatorio", "dismenorrea", "dolor con la regla", "dolor pélvico", "absceso tuboovárico"]
+  },
+  "embarazo-ectopico": {
+    "title": "Embarazo ectópico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🚨",
+    "badge": "crit",
+    "sub": "Medidas iniciales · β-hCG y ecografía · metotrexato o cirugía",
+    "keywords": ["ectópico", "embarazo extrauterino", "embarazo tubario", "embarazo fuera del útero", "embarazo en la trompa", "embarazo de localización desconocida", "zona discriminatoria", "beta hCG", "subunidad beta", "metotrexato", "salpingectomía", "heterotópico", "anti-D", "Rh negativa", "atraso y dolor"]
+  },
+  "abdomen-hemorragico": {
+    "title": "Abdomen agudo hemorrágico ginecológico",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🩸",
+    "badge": "crit",
+    "sub": "Hemoperitoneo · ectópico roto · cuerpo lúteo roto",
+    "keywords": ["hemoperitoneo", "ectópico roto", "cuerpo lúteo hemorrágico", "cuerpo lúteo roto", "quiste hemorrágico", "quiste de ovario roto", "se le reventó un quiste", "rotura folicular", "líquido libre", "Douglas ocupado", "Morrison", "sangrado interno"]
+  },
+  "torsion-ovario": {
+    "title": "Torsión de ovario (torsión anexial)",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "⏱️",
+    "badge": "crit",
+    "sub": "El Doppler con flujo no la descarta · avisar ya",
+    "keywords": ["torsión anexial", "torsión ovárica", "torsión de trompa", "torsión de quiste", "quiste de ovario complicado", "teratoma", "signo del remolino", "whirlpool", "Doppler ovárico", "detorsión", "anexectomía", "dolor de ovario"]
+  },
+  "abdomen-obstetrico": {
+    "title": "Abdomen agudo en la embarazada",
+    "category": "🤰 Ginecobstétrico",
+    "icon": "🤰",
+    "badge": "crit",
+    "sub": "Causas obstétricas y no obstétricas · imágenes · cirugía sin demora",
+    "keywords": ["abdomen agudo obstétrico", "embarazada con dolor de panza", "dolor abdominal en el embarazo", "puérpera", "rotura uterina", "hematoma hepático", "apendicitis en embarazada", "tomografía en embarazo", "resonancia en embarazo", "radiación fetal", "analgesia en el embarazo", "AINE en el embarazo", "trauma en embarazada", "cirugía no obstétrica", "panza dura"]
   },
   "hta-gestacional": {
     "title": "HTA gestacional",
@@ -446,7 +606,7 @@
     "title": "Infecciones genitales / EPI",
     "category": "🤰 Ginecobstétrico",
     "icon": "🔬",
-    "keywords": ["EPI", "enfermedad pélvica inflamatoria", "flujo vaginal", "vaginitis", "vaginosis", "candidiasis", "tricomonas", "cervicitis", "clamidia", "Chlamydia", "gonococo", "gonorrea", "dolor pélvico", "absceso tuboovárico"]
+    "keywords": ["EPI", "enfermedad pélvica inflamatoria", "flujo vaginal", "vaginitis", "vaginosis", "candidiasis", "tricomonas", "cervicitis", "clamidia", "Chlamydia", "gonococo", "gonorrea"]
   },
   "vertigo": {
     "title": "Vértigo",
@@ -507,13 +667,6 @@
     "icon": "🐕",
     "sub": "Perro, gato, humana · antirrábica (Argentina)",
     "keywords": ["mordedura", "mordedura de perro", "lo mordió un perro", "me mordió un perro", "mordida", "mordedura de gato", "arañazo de gato", "mordedura humana", "murciélago", "rabia", "antirrábica", "vacuna antirrábica", "gammaglobulina antirrábica", "profilaxis postexposición", "accidente potencialmente rábico", "zoonosis", "observación del animal", "Pasteurella", "amoxicilina clavulánico", "pelea nudillo", "Zagreb", "Essen", "rata", "mono"]
-  },
-  "prurito": {
-    "title": "Prurito",
-    "category": "🧴 Dermatología",
-    "icon": "🧴",
-    "sub": "Con o sin lesiones · escabiosis · urticaria",
-    "keywords": ["picazón", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "rasquiña", "escozor", "sarna", "escabiosis", "urticaria", "ronchas", "habones", "piel seca", "xerosis", "eccema", "dermatitis", "alergia en la piel", "prurito generalizado", "permetrina", "ivermectina", "antihistamínico", "cetirizina", "loratadina"]
   },
   "agitacion": {
     "title": "Agitación psicomotriz",
