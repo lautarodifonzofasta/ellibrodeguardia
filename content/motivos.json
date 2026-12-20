@@ -45,7 +45,7 @@
       { "label": "Arritmia", "module": "arritmias" },
       { "label": "TEP", "module": "tep" },
       { "label": "Hemorragia digestiva", "module": "hemorragia-digestiva" },
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Disección aórtica", "module": "dolor-toracico" },
       { "label": "Estenosis aórtica", "module": null }
     ]
@@ -69,7 +69,7 @@
     "aliases": ["dolor de panza", "dolor de estómago", "abdomen agudo"],
     "opens": ["dolor-abdominal"],
     "dontMiss": [
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Aneurisma de aorta", "module": "aneurisma-aorta" },
       { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" },
       { "label": "Torsión testicular", "module": "escroto-agudo" },
@@ -81,12 +81,13 @@
   {
     "title": "Fiebre",
     "aliases": ["febril", "temperatura", "fiebre sin foco"],
-    "opens": ["fiebre", "sepsis"],
+    "opens": ["fiebre", "sepsis", "fiebre-regional"],
     "dontMiss": [
       { "label": "Sepsis", "module": "sepsis" },
       { "label": "Meningitis o meningococcemia", "module": "meningitis" },
       { "label": "Neutropenia febril", "module": "neutropenia-febril" },
       { "label": "Inmunosuprimido con fiebre", "module": "fiebre" },
+      { "label": "Dengue con signos de alarma", "module": "dengue" },
       { "label": "Pielonefritis", "module": "itu" },
       { "label": "Fascitis necrotizante", "module": "celulitis" },
       { "label": "Fiebre puerperal", "module": "rpm-puerperal" }
@@ -240,7 +241,7 @@
     "aliases": ["llaga genital", "herpes", "herpes vulvar", "vesículas genitales"],
     "opens": ["herpes-genital"],
     "dontMiss": [
-      { "label": "Sífilis", "module": "herpes-genital" },
+      { "label": "Sífilis", "module": "sifilis" },
       { "label": "VIH", "module": "herpes-genital" },
       { "label": "Mpox", "module": "herpes-genital" }
     ]
@@ -248,9 +249,9 @@
   {
     "title": "Embarazada con dolor o sangrado",
     "aliases": ["embarazada", "sangrado vaginal", "embarazo"],
-    "opens": ["ginecoobs", "hta-gestacional"],
+    "opens": ["ginecoobs", "abdomen-obstetrico", "hta-gestacional"],
     "dontMiss": [
-      { "label": "Embarazo ectópico", "module": "ginecoobs" },
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
       { "label": "Desprendimiento de placenta", "module": "ginecoobs" },
       { "label": "Preeclampsia y eclampsia", "module": "hta-gestacional" },
       { "label": "Rotura prematura de membranas", "module": "rpm-puerperal" },
@@ -260,7 +261,7 @@
   {
     "title": "Reacción alérgica",
     "aliases": ["alergia", "urticaria", "ronchas", "picadura", "labios hinchados"],
-    "opens": ["anafilaxia"],
+    "opens": ["anafilaxia", "urticaria"],
     "dontMiss": [
       { "label": "Edema de glotis", "module": "anafilaxia" },
       { "label": "Shock", "module": "shock" }
@@ -345,7 +346,7 @@
   },
   {
     "title": "Paciente oncológico con fiebre",
-    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio"],
+    "aliases": ["fiebre en quimioterapia", "quimio con fiebre", "fiebre y cáncer", "oncológico febril", "neutropénico febril", "fiebre después de la quimio", "quimioterapia", "quimio", "oncológico con fiebre", "defensas bajas"],
     "opens": ["neutropenia-febril", "sepsis"],
     "dontMiss": [
       { "label": "Shock séptico", "module": "sepsis" },
@@ -356,24 +357,12 @@
     ]
   },
   {
-    "title": "Picazón",
-    "aliases": ["prurito", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "ronchas que pican", "sarna"],
-    "opens": ["prurito"],
-    "dontMiss": [
-      { "label": "Anafilaxia", "module": "anafilaxia" },
-      { "label": "Farmacodermia grave", "module": "prurito" },
-      { "label": "Colestasis del embarazo", "module": "hepato-embarazo" },
-      { "label": "Linfoma u otra causa sistémica", "module": "prurito" },
-      { "label": "Escabiosis en convivientes", "module": "prurito" }
-    ]
-  },
-  {
     "title": "Ionograma alterado",
     "aliases": ["trastorno hidroelectrolítico", "trastornos hidroelectrolíticos", "alteración electrolítica", "desequilibrio electrolítico", "electrolitos", "medio interno", "ionograma"],
-    "opens": ["hiponatremia", "hipernatremia", "hipokalemia", "hiperkalemia", "hipocalcemia", "hipercalcemia", "hipomagnesemia"],
+    "opens": ["medio-interno", "hiponatremia", "hipernatremia", "hipokalemia", "hiperkalemia", "calcio", "magnesio-fosforo"],
     "dontMiss": [
       { "label": "Hiperkalemia con cambios en el ECG", "module": "hiperkalemia" },
-      { "label": "QT largo por potasio, calcio o magnesio bajos", "module": "hipomagnesemia" },
+      { "label": "QT largo por potasio, calcio o magnesio bajos", "module": "magnesio-fosforo" },
       { "label": "Cetoacidosis", "module": "cad" },
       { "label": "Insuficiencia suprarrenal", "module": null },
       { "label": "Falla renal aguda", "module": "falla-renal" }
@@ -389,6 +378,93 @@
       { "label": "Lesión vascular", "module": "trauma-menor" },
       { "label": "Fractura de cadera", "module": "trauma-menor" },
       { "label": "Escafoides", "module": "trauma-menor" }
+    ]
+  },
+  {
+    "title": "Erupción en la piel",
+    "aliases": ["rash", "sarpullido", "manchas en la piel", "brote en la piel", "exantema", "ampollas", "se brotó"],
+    "opens": ["dermatologia", "farmacodermias"],
+    "dontMiss": [
+      { "label": "Meningococcemia", "module": "meningitis" },
+      { "label": "Stevens-Johnson / NET", "module": "farmacodermias" },
+      { "label": "Fascitis necrotizante", "module": "celulitis" },
+      { "label": "Anafilaxia", "module": "anafilaxia" },
+      { "label": "Sífilis secundaria", "module": "sifilis" },
+      { "label": "Dengue", "module": "dengue" }
+    ]
+  },
+  {
+    "title": "Picazón",
+    "aliases": ["prurito", "le pica", "le pica todo el cuerpo", "comezón", "se rasca", "ronchas que pican"],
+    "opens": ["prurito", "escabiosis"],
+    "dontMiss": [
+      { "label": "Anafilaxia", "module": "anafilaxia" },
+      { "label": "Farmacodermia grave", "module": "farmacodermias" },
+      { "label": "Colestasis del embarazo", "module": "hepato-embarazo" },
+      { "label": "Sarna en los convivientes", "module": "escabiosis" },
+      { "label": "Linfoma u otra causa sistémica", "module": "prurito" }
+    ]
+  },
+  {
+    "title": "Fiebre y dolor de cuerpo",
+    "aliases": ["fiebre y mialgias", "fiebre con dolor muscular", "dolor de cuerpo", "cuerpo cortado", "fiebre en zona rural"],
+    "opens": ["fiebre-regional", "dengue"],
+    "dontMiss": [
+      { "label": "Dengue con signos de alarma", "module": "dengue" },
+      { "label": "Hantavirus", "module": "hantavirus" },
+      { "label": "Leptospirosis", "module": "leptospirosis" },
+      { "label": "Fiebre hemorrágica argentina", "module": "fha" },
+      { "label": "Meningococcemia", "module": "meningitis" },
+      { "label": "Paludismo en el viajero", "module": "fiebre-regional" }
+    ]
+  },
+  {
+    "title": "Panza hinchada, no elimina gases",
+    "aliases": ["distensión abdominal", "no elimina gases", "no va de cuerpo", "panza hinchada", "vómitos fecaloides"],
+    "opens": ["oclusion-intestinal"],
+    "dontMiss": [
+      { "label": "Hernia estrangulada", "module": "hernia-complicada" },
+      { "label": "Isquemia mesentérica", "module": "isquemia-mesenterica" },
+      { "label": "Vólvulo", "module": "oclusion-intestinal" },
+      { "label": "Perforación", "module": "perforacion-visceral" },
+      { "label": "Cáncer de colon", "module": "oclusion-intestinal" }
+    ]
+  },
+  {
+    "title": "Bulto en la ingle",
+    "aliases": ["bulto inguinal", "se le salió la hernia", "la hernia no entra", "bulto en el ombligo"],
+    "opens": ["hernia-complicada"],
+    "dontMiss": [
+      { "label": "Estrangulación con isquemia intestinal", "module": "hernia-complicada" },
+      { "label": "Oclusión intestinal", "module": "oclusion-intestinal" },
+      { "label": "Torsión testicular", "module": "escroto-agudo" },
+      { "label": "Aneurisma femoral", "module": null }
+    ]
+  },
+  {
+    "title": "Dolor pélvico en la mujer",
+    "aliases": ["dolor de ovarios", "dolor bajo vientre", "dolor pelviano", "dolor en el bajo vientre"],
+    "opens": ["abdomen-ginecologico"],
+    "dontMiss": [
+      { "label": "Embarazo ectópico", "module": "embarazo-ectopico" },
+      { "label": "Hemoperitoneo", "module": "abdomen-hemorragico" },
+      { "label": "Torsión de ovario", "module": "torsion-ovario" },
+      { "label": "Apendicitis", "module": "apendicitis" },
+      { "label": "Absceso tuboovárico", "module": "abdomen-ginecologico" }
+    ]
+  },
+  {
+    "title": "Fiebre y dolor de cabeza",
+    "aliases": ["fiebre y cefalea", "cefalea con fiebre", "dolor de cabeza con fiebre"],
+    "opens": ["meningitis", "fiebre-regional"],
+    "dontMiss": [
+      { "label": "Meningococcemia", "module": "meningitis" },
+      { "label": "Dengue", "module": "dengue" },
+      { "label": "Leptospirosis", "module": "leptospirosis" },
+      { "label": "Hantavirus", "module": "hantavirus" },
+      { "label": "Hemorragia subaracnoidea", "module": "cefalea" },
+      { "label": "Fiebre hemorrágica argentina", "module": "fha" },
+      { "label": "Psitacosis", "module": "psitacosis" }
     ]
   }
 ]

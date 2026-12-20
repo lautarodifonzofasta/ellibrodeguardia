@@ -1,144 +1,167 @@
-<div class="cl cl-b"><div class="cl-ico">🔎</div><div class="cl-body"><span class="cl-title">Es un síntoma, no un diagnóstico</span>Primera pregunta: ¿hay una lesión primaria de piel o solo marcas de rascado sobre piel sana? Eso separa la dermatosis de la causa sistémica.</div></div>
-
+<div class="cl cl-a"><div class="cl-ico">🔎</div><div class="cl-body"><span class="cl-title">Picazón: primero decidir si hay lesiones de piel propias o solo marcas de rascado</span>Con lesiones, la causa suele estar en la piel (y la sarna es la que no se puede escapar). Sin lesiones, o solo con excoriaciones, buscar una causa sistémica, un fármaco o piel seca antes de dar un antihistamínico y alta.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-eval')">🔎 Evaluación</div>
-  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-causas')">📋 Causas</div>
-  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-tto')">💊 Tratamiento</div>
-  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-dest')">🚩 Estudios y destino</div>
+  <div class="tab on" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-enf')">🔍 Enfoque</div>
+  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-con')">🩹 Con lesiones</div>
+  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-sin')">🧠 Sin lesiones</div>
+  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-tto')">💊 Qué pedir y tratar</div>
+  <div class="tab" data-tab-grp="pru" onclick="switchTab(this,'pru','pru-dest')">🏠 Destino</div>
 </div>
 
-<div id="pru-eval" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">Lo que no puede esperar</span>
-    <strong>Anafilaxia:</strong> prurito de palmas, plantas o cuero cabelludo con urticaria y compromiso respiratorio, digestivo o hipotensión → adrenalina IM (<a class="xref" href="#anafilaxia" onclick="navId('anafilaxia');return false">módulo Anafilaxia</a>)<br>
-    <strong>Farmacodermia grave:</strong> fiebre, dolor de piel, ampollas o despegamiento, lesiones en mucosas, edema facial, adenopatías → suspender el fármaco e internar<br>
-    <strong>Embarazada del 2.º o 3.er trimestre</strong> con prurito de palmas y plantas, peor de noche y sin lesiones → colestasis intrahepática del embarazo (<a class="xref" href="#hepato-embarazo" onclick="navId('hepato-embarazo');return false">módulo Hepatopatías del embarazo</a>)
-  </div></div>
+<div id="pru-enf" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Cuatro pasos</div><div class="sec-hd-line"></div></div>
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">¿Es parte de algo agudo y grave?</div><div class="step-body">Prurito de minutos con habones, disnea o hipotensión: <a class="xref" href="#anafilaxia" onclick="navId('anafilaxia');return false">anafilaxia</a>. Exantema con fármaco nuevo, fiebre, dolor de piel o mucosas tomadas: <a class="xref" href="#farmacodermias" onclick="navId('farmacodermias');return false">farmacodermia grave</a>.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Desvestir y mirar toda la piel</div><div class="step-body">Incluye pliegues entre los dedos, muñecas, axilas, ombligo, genitales, nalgas, cuero cabelludo y pies. <strong>Lesión primaria</strong> es la que puso la enfermedad (pápula, vesícula, habón, placa, surco). <strong>Lesión secundaria</strong> es la que hizo el paciente al rascarse: excoriaciones lineales, costras, piel engrosada, nódulos. La zona media de la espalda, donde no llega la mano, respetada («signo de la mariposa»), indica que todo lo que se ve es rascado.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Tres preguntas que resuelven la mayoría</div><div class="step-body"><strong>¿Pica más de noche y le pica a alguien más en la casa?</strong> Sarna. <strong>¿Qué fármaco empezó o cambió en los últimos 2 meses?</strong> <strong>¿Cuánto hace?</strong> Menos de 6 semanas es agudo; más, crónico y obliga a estudiar.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Clasificar</div><div class="step-body">Con lesiones primarias: ver «Con lesiones». Sin lesiones o solo rascado: ver «Sin lesiones».</div></div></div>
+</div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Banderas rojas</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Hallazgo</th><th>Pensar en</th></tr></thead>
+  <tbody>
+    <tr><td>Fiebre, sudoración nocturna, pérdida de peso, adenopatías</td><td><span class="tag t-r">Linfoma</span> (el prurito puede preceder en meses), VIH, tuberculosis</td></tr>
+    <tr><td>Ictericia, coluria, acolia, dolor en hipocondrio derecho</td><td><span class="tag t-r">Colestasis</span>: obstrucción biliar, hepatitis, cirrosis biliar (<a class="xref" href="#colico-biliar" onclick="navId('colico-biliar');return false">ver Patología biliar</a>)</td></tr>
+    <tr><td><strong>Embarazada</strong>, 2.º o 3.er trimestre, prurito de palmas y plantas que empeora de noche, sin lesiones</td><td><span class="tag t-r">Colestasis intrahepática del embarazo</span>: riesgo fetal (<a class="xref" href="#hepato-embarazo" onclick="navId('hepato-embarazo');return false">ver Hígado y embarazo</a>)</td></tr>
+    <tr><td>Prurito al contacto con el agua, sin lesiones; cara roja, cefalea, trombosis previa</td><td><span class="tag t-a">Policitemia vera</span></td></tr>
+    <tr><td>Anciano con prurito intenso de semanas, placas rojas tipo roncha o eccema, y luego <strong>ampollas tensas</strong></td><td><span class="tag t-a">Penfigoide ampollar</span></td></tr>
+    <tr><td>Fármaco nuevo, eosinofilia, edema facial</td><td><span class="tag t-r">DRESS</span></td></tr>
+    <tr><td>Edemas, oliguria, náuseas, enfermo renal conocido</td><td><span class="tag t-a">Uremia</span> (<a class="xref" href="#falla-renal" onclick="navId('falla-renal');return false">ver Falla renal</a>)</td></tr>
+    <tr><td>Inmunosuprimido o institucionalizado con costras gruesas en manos y pies</td><td><span class="tag t-r">Sarna costrosa</span>: muy contagiosa</td></tr>
+    <tr><td>Prurito generalizado de más de 6 semanas sin causa</td><td>Estudiar; no cerrar como «alergia» o «nervios»</td></tr>
+  </tbody>
+</table></div>
+<div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Lo que engaña</span>La sarna en una persona muy aseada casi no muestra lesiones · La sarna tratada con corticoides pierde su aspecto típico · El penfigoide pica semanas antes de la primera ampolla · La sífilis secundaria <strong>no</strong> pica: un exantema que no pica no es de este módulo (<a class="xref" href="#sifilis" onclick="navId('sifilis');return false">ver Sífilis</a>) · «Psicógeno» es un diagnóstico de exclusión.</div></div>
+</div></div>
+</div>
 
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Anamnesis</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li><strong>Tiempo:</strong> agudo (&lt;6 semanas) o crónico (≥6 semanas)</li>
-    <li><strong>Distribución:</strong> localizado o generalizado · horario (nocturno: escabiosis, colestasis)</li>
-    <li><strong>Convivientes con picazón:</strong> escabiosis hasta demostrar lo contrario</li>
-    <li><strong>Fármacos nuevos</strong> (últimas semanas): opioides, antibióticos, alopurinol, IECA, estatinas, hidroclorotiazida, amiodarona, antipalúdicos</li>
-    <li><strong>Desencadenantes:</strong> agua (acuagénico: policitemia vera), calor, alimentos, productos nuevos sobre la piel</li>
-    <li><strong>Síntomas generales:</strong> fiebre, sudoración nocturna, pérdida de peso, ictericia, coluria, poliuria</li>
-    <li>Embarazo · enfermedad renal, hepática, tiroidea o hematológica conocida · VIH</li>
-  </ul>
+<div id="pru-con" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+  <thead><tr><th>Causa</th><th>Qué se ve y dónde</th><th>Conducta</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Escabiosis</strong></td><td>Prurito que empeora de noche, convivientes o pareja con picazón. Pápulas, costritas y <strong>surcos</strong> (líneas finas de pocos milímetros) entre los dedos, cara anterior de muñecas, axilas, areolas, ombligo, cintura, nalgas, genitales (nódulos en pene y escroto). Respeta cara y cuero cabelludo en el adulto</td><td>Tratar al paciente y a todos los convivientes a la vez (<a class="xref" href="#escabiosis" onclick="navId('escabiosis');return false">ver Sarna y pediculosis</a>)</td></tr>
+    <tr><td><strong>Pediculosis</strong></td><td>Cuero cabelludo y nuca; vello púbico; o excoriaciones en hombros y tronco en persona en situación de calle (piojo en las costuras)</td><td><a class="xref" href="#escabiosis" onclick="navId('escabiosis');return false">Ver Sarna y pediculosis</a></td></tr>
+    <tr><td><strong>Urticaria</strong></td><td>Habones que cambian de lugar; cada uno dura menos de 24 h</td><td><a class="xref" href="#urticaria" onclick="navId('urticaria');return false">Ver Urticaria</a></td></tr>
+    <tr><td><strong>Farmacodermia</strong></td><td>Exantema simétrico de tronco y miembros, 4 a 14 días después de un fármaco nuevo</td><td>Buscar signos de alarma (<a class="xref" href="#farmacodermias" onclick="navId('farmacodermias');return false">ver Farmacodermias</a>)</td></tr>
+    <tr><td><strong>Dermatitis atópica</strong></td><td>Piel seca, placas rojas mal delimitadas con descamación y engrosamiento en pliegues de codos y rodillas, cuello, párpados, manos. Antecedente de asma o rinitis. Brotes</td><td>Emolientes abundantes y corticoide tópico según la zona. Costras amarillentas o vesículas agrupadas dolorosas: sobreinfección bacteriana o herpética (esta última es urgencia: aciclovir)</td></tr>
+    <tr><td><strong>Dermatitis de contacto</strong></td><td>Eritema, vesículas y exudación con bordes que dibujan el contacto: manos, muñeca del reloj, lóbulos, cuello, párpados (esmalte), pies (calzado). Lineal tras contacto con plantas</td><td>Retirar el agente. Corticoide tópico. Extensa o en cara: curso corto de corticoide oral</td></tr>
+    <tr><td><strong>Picaduras (prurigo)</strong></td><td>Pápulas con punto central, agrupadas o en línea, en zonas expuestas; chinches de cama: en hilera, al despertar</td><td>Corticoide tópico, antihistamínico. Control del ambiente</td></tr>
+    <tr><td><strong>Tiñas</strong></td><td>Placa anular con borde activo descamativo y centro más claro; ingle (respeta el escroto); entre los dedos del pie</td><td>Antimicótico tópico 2 a 4 semanas. <strong>No dar corticoide solo</strong>: la borra y la extiende</td></tr>
+    <tr><td><strong>Penfigoide ampollar</strong></td><td>Mayor de 70 años. Prurito intenso; placas urticarianas o eccematosas fijas y luego ampollas tensas, grandes, de contenido claro, en abdomen bajo, ingles y cara interna de los muslos. Suele respetar la boca. Lo desencadenan gliptinas y diuréticos, entre otros</td><td>Dermatología en días. Corticoide tópico muy potente mientras tanto. Internar si es extenso o el paciente es frágil</td></tr>
+    <tr><td><strong>Varicela</strong></td><td>Vesículas sobre base roja en distintos estadios, con fiebre</td><td><a class="xref" href="#herpes-zoster" onclick="navId('herpes-zoster');return false">Ver Herpes zóster</a></td></tr>
+    <tr><td><strong>Liquen plano · psoriasis</strong></td><td>Pápulas violáceas planas en muñecas y tobillos · placas rojas con escama blanca gruesa en codos, rodillas y cuero cabelludo</td><td>Dermatología ambulatoria</td></tr>
+  </tbody>
+</table></div>
+</div></div>
+</div>
 
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Examen de toda la piel</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>Con buena luz y sin ropa: pliegues, espacios interdigitales, muñecas, genitales, cuero cabelludo, uñas y mucosas</li>
-    <li><strong>Lesión primaria</strong> (habón, pápula, vesícula, placa, surco) = dermatosis</li>
-    <li><strong>Solo lesiones por rascado</strong> (excoriaciones lineales, liquenificación, nódulos de prurigo) con la zona media de la espalda respetada = buscar causa sistémica, neurológica o psicógena</li>
-    <li>Piel seca (xerosis): la causa más frecuente en mayores de 65 años</li>
-    <li>Palpar ganglios, hígado y bazo</li>
-  </ul>
-</div></div></div>
+<div id="pru-sin" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">Prurito generalizado sin erupción</span>En el mayor de 65 años lo más frecuente es la piel seca. En todos, descartar fármacos y causa sistémica. Y volver a buscar sarna.</div></div>
+<div class="tbl-wrap mt-12"><table class="tbl">
+  <thead><tr><th>Causa</th><th>Pistas</th><th>Qué confirma</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Xerosis (piel seca)</strong></td><td>Anciano, invierno, baños calientes y largos, jabones. Piel opaca, con escama fina y grietas «en lecho de río seco», sobre todo en piernas, flancos y brazos</td><td>Mejora en 2 semanas con emolientes. Si no mejora, estudiar</td></tr>
+    <tr><td><strong>Fármacos</strong></td><td><strong>Opioides</strong> (también tramadol y codeína), IECA, estatinas, alopurinol, diuréticos tiazídicos, amiodarona, antibióticos, antipalúdicos, antidepresivos, expansores con almidón</td><td>Relación temporal y mejoría al suspender</td></tr>
+    <tr><td><strong>Colestasis</strong></td><td>Empieza en palmas y plantas, empeora de noche. Ictericia, coluria; puede faltar al inicio. Fármacos hepatotóxicos, litiasis, tumor, colangitis biliar primaria</td><td>FAL, GGT y bilirrubina elevadas. Ecografía</td></tr>
+    <tr><td><strong>Colestasis del embarazo</strong></td><td>Segunda mitad del embarazo, palmoplantar, nocturno, sin lesiones</td><td>Ácidos biliares y hepatograma. Obstetricia (<a class="xref" href="#hepato-embarazo" onclick="navId('hepato-embarazo');return false">ver Hígado y embarazo</a>)</td></tr>
+    <tr><td><strong>Enfermedad renal crónica</strong></td><td>Enfermedad avanzada o en diálisis. Espalda, brazos, generalizado</td><td>Urea y creatinina. No es propio de la falla renal aguda</td></tr>
+    <tr><td><strong>Linfoma de Hodgkin y otros</strong></td><td>Joven con prurito intenso, a veces con ardor, sudoración nocturna, fiebre, pérdida de peso, adenopatías, dolor ganglionar al tomar alcohol</td><td>Hemograma, LDH, VSG, Rx de tórax (mediastino)</td></tr>
+    <tr><td><strong>Policitemia vera</strong></td><td><strong>Prurito acuagénico</strong>: aparece a los minutos de la ducha, sin lesiones. Plétora, esplenomegalia, trombosis</td><td>Hematocrito y hemoglobina elevados</td></tr>
+    <tr><td><strong>Ferropenia</strong></td><td>Con o sin anemia. Pérdidas digestivas o ginecológicas, dieta</td><td>Ferritina</td></tr>
+    <tr><td><strong>Tiroides</strong></td><td>Hipertiroidismo: piel caliente y húmeda, pérdida de peso, temblor, taquicardia. Hipotiroidismo: por piel seca</td><td>TSH (<a class="xref" href="#tiroides" onclick="navId('tiroides');return false">ver Tiroides</a>)</td></tr>
+    <tr><td><strong>Diabetes</strong></td><td>Más bien localizado: genital o perianal por candidiasis; neuropático en cuero cabelludo o tronco</td><td>Glucemia</td></tr>
+    <tr><td><strong>VIH</strong></td><td>Prurito crónico, piel seca, foliculitis, dermatitis seborreica extensa</td><td>Serología</td></tr>
+    <tr><td><strong>Hepatitis C · parasitosis</strong></td><td>Factores de riesgo · eosinofilia, viaje, prurito anal nocturno</td><td>Serología · parasitológico</td></tr>
+    <tr><td><strong>Neuropático</strong></td><td><strong>Localizado</strong>, en un territorio, con ardor, pinchazos o hipoestesia. Entre las escápulas (notalgia), cara externa de los antebrazos, después de un zóster</td><td>Clínico. Sin lesiones primarias</td></tr>
+    <tr><td><strong>Psicógeno</strong></td><td>Excoriaciones solo donde llega la mano, lesiones en distinto estadio, ansiedad o depresión, convicción de tener parásitos</td><td>Exclusión, con estudios normales</td></tr>
+  </tbody>
+</table></div>
+<p class="mt-8">Prurito localizado sin lesiones (anal, vulvar, escrotal, cuero cabelludo): pensar primero en causas locales (candidiasis, oxiuros, dermatitis de contacto por productos, liquen escleroso, pediculosis) antes que en una enfermedad sistémica.</p>
+</div></div>
+</div>
 
-<div id="pru-causas" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Con lesiones de piel</div><div class="sec-hd-line"></div></div>
-  <div class="tbl-wrap"><table class="tbl">
-    <thead><tr><th>Cuadro</th><th>Pista</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Urticaria</strong></td><td>Habones que cambian de lugar y duran menos de 24 h cada uno, con o sin angioedema</td></tr>
-      <tr><td><strong>Escabiosis</strong></td><td>Prurito nocturno, convivientes afectados; surcos y pápulas en espacios interdigitales, muñecas, axilas, areolas, ombligo, genitales y glúteos. En el adulto respeta cara y cuero cabelludo</td></tr>
-      <tr><td><strong>Eccema</strong> (atópico, de contacto, numular)</td><td>Placas eritematosas con vesículas o descamación; pliegues en el atópico, zona de contacto en el alérgico o irritativo</td></tr>
-      <tr><td><strong>Xerosis</strong></td><td>Piel seca y descamada en piernas y flancos, peor en invierno y con baños calientes</td></tr>
-      <tr><td><strong>Picaduras</strong> (prurigo)</td><td>Pápulas agrupadas o en línea en zonas expuestas</td></tr>
-      <tr><td><strong>Micosis</strong></td><td>Placa anular de borde activo; pliegues macerados</td></tr>
-      <tr><td><strong>Pediculosis</strong></td><td>Liendres en nuca y detrás de las orejas; excoriaciones en hombros y cintura en la corporal</td></tr>
-      <tr><td><strong>Varicela</strong></td><td>Vesículas en distintos estadios, con fiebre</td></tr>
-      <tr><td><strong>Farmacodermia</strong></td><td>Exantema morbiliforme a los 4–14 días de un fármaco nuevo</td></tr>
-      <tr><td><strong>Penfigoide ampollar</strong></td><td>Anciano con prurito intenso y placas urticarianas; las ampollas tensas pueden tardar semanas en aparecer</td></tr>
-    </tbody>
-  </table></div>
+<div id="pru-tto" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Qué pedir en la guardia</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Con lesiones primarias y diagnóstico clínico</strong> (sarna, urticaria, eccema, picaduras): nada</li>
+  <li><strong>Generalizado sin lesiones, con alguna bandera roja o de más de 6 semanas:</strong> hemograma con fórmula, urea, creatinina, hepatograma con FAL y bilirrubina, glucemia</li>
+  <li>Embarazada: hepatograma y ácidos biliares; consulta obstétrica en el día</li>
+  <li>Ictericia o colestasis en el laboratorio: ecografía abdominal</li>
+  <li>Síntomas B o adenopatías: Rx de tórax, LDH, VSG</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Qué se pide por consultorio</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>La guía británica indica <strong>hemograma y ferritina a todo prurito generalizado crónico sin erupción</strong>, más función hepática y renal</li>
+  <li>Según la clínica: TSH (solo con signos de enfermedad tiroidea), VIH y hepatitis B y C, LDH y VSG, proteinograma, Rx de tórax, parasitológico</li>
+  <li>No pedir «pruebas de alergia» ni IgE por un prurito sin lesiones</li>
+  <li>Estudios normales no cierran el caso: reevaluar si persiste. El prurito puede anticipar la enfermedad de base</li>
+</ul>
 
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Generalizado sin lesiones primarias</div><div class="sec-hd-line"></div></div>
-  <div class="tbl-wrap"><table class="tbl">
-    <thead><tr><th>Grupo</th><th>Causas</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Hepatobiliar</strong></td><td>Colestasis de cualquier causa (obstrucción biliar, colangitis biliar primaria, fármacos, embarazo)</td></tr>
-      <tr><td><strong>Renal</strong></td><td>Enfermedad renal crónica avanzada, diálisis</td></tr>
-      <tr><td><strong>Hematológico</strong></td><td>Ferropenia (aun sin anemia) · policitemia vera · linfoma de Hodgkin y otros linfomas</td></tr>
-      <tr><td><strong>Endocrino</strong></td><td>Hipertiroidismo, hipotiroidismo, diabetes</td></tr>
-      <tr><td><strong>Infeccioso</strong></td><td>VIH, hepatitis B y C, parasitosis</td></tr>
-      <tr><td><strong>Fármacos</strong></td><td>Opioides, y los de la lista de la anamnesis: puede aparecer sin exantema</td></tr>
-      <tr><td><strong>Neuropático</strong></td><td>Suele ser localizado: postherpético, notalgia parestésica (escápula), braquiorradial (antebrazo)</td></tr>
-      <tr><td><strong>Psicógeno</strong></td><td>Diagnóstico de exclusión</td></tr>
-    </tbody>
-  </table></div>
-  <p class="mt-8">En muchos casos de prurito crónico generalizado no se encuentra la causa: igual hay que reevaluar con el tiempo, porque la enfermedad de base puede manifestarse después.</p>
-</div></div></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Tratamiento sintomático, para todos</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Emolientes</strong> en cantidad, al menos 2 veces por día y después del baño con la piel apenas húmeda: vaselina, cremas con urea al 5–10% o glicerina</li>
+  <li>Baños cortos, con agua tibia. Sustituto del jabón, sin perfume. Secar sin frotar</li>
+  <li>Ropa de algodón, holgada; sin lana ni sintéticos sobre la piel. Ambiente fresco, sobre todo de noche. Uñas cortas</li>
+  <li>Lociones con mentol al 1% o calamina: alivio breve</li>
+  <li><strong>Corticoide tópico</strong> solo sobre piel inflamada (eccema, zonas engrosadas por rascado), no sobre piel normal. En el mayor de 65 años con piel seca y eccema fino: emoliente más corticoide tópico de potencia media durante 2 semanas, y reevaluar</li>
+  <li><strong>No dar corticoides sistémicos por un prurito sin diagnóstico</strong></li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Antihistamínicos: cuándo sirven y cuándo no</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Sirven</strong> cuando el prurito es por histamina: urticaria, picaduras, reacciones alérgicas. Usar los de segunda generación: <span class="drug">Cetirizina</span> <span class="dose">10 mg/día VO</span>, <span class="drug">Loratadina</span> <span class="dose">10 mg/día VO</span> o <span class="drug">Fexofenadina</span> <span class="dose">180 mg/día VO</span></li>
+  <li><strong>Sirven poco o nada</strong> en el prurito colestásico, urémico, por linfoma, neuropático, por opioides y en la xerosis. Se pueden probar, pero no hay que insistir ni subir la dosis</li>
+  <li><strong>Evitar los sedantes</strong> (difenhidramina, hidroxicina, clorfeniramina) <strong>en mayores de 65 años</strong>: confusión, caídas, retención urinaria; la guía británica los desaconseja salvo uso breve o en cuidados paliativos</li>
+  <li>En el adulto joven con prurito nocturno que no deja dormir, un sedante por pocas noches es aceptable, avisando que no maneje</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Según la causa</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Causa</th><th>En la guardia</th><th>Lo que sigue (especialista)</th></tr></thead>
+  <tbody>
+    <tr><td>Sarna</td><td>Permetrina o ivermectina, a todos los convivientes</td><td>Control en 2 a 4 semanas</td></tr>
+    <tr><td>Fármacos</td><td>Suspender o cambiar el sospechoso si se puede</td><td>—</td></tr>
+    <tr><td>Opioides</td><td>Bajar la dosis o rotar de opioide. No es alergia</td><td>Dolor o cuidados paliativos</td></tr>
+    <tr><td>Colestasis</td><td>Buscar y resolver la obstrucción. Emolientes</td><td>Colestiramina, rifampicina y otros: hepatología</td></tr>
+    <tr><td>Colestasis del embarazo</td><td>Obstetricia en el día</td><td>Ácido ursodesoxicólico y definición del momento del parto</td></tr>
+    <tr><td>Urémico</td><td>Emolientes. Revisar adecuación de diálisis, calcio y fósforo</td><td>Gabapentina o pregabalina en dosis ajustadas a la función renal: nefrología</td></tr>
+    <tr><td>Ferropenia</td><td>Derivar para reposición y búsqueda del origen</td><td>Clínica</td></tr>
+    <tr><td>Linfoma, policitemia</td><td>Derivación preferente a hematología con el laboratorio hecho</td><td>Tratamiento de la enfermedad</td></tr>
+    <tr><td>Neuropático</td><td>Emolientes, frío local</td><td>Gabapentina o pregabalina, capsaicina tópica</td></tr>
+  </tbody>
+</table></div>
+</div></div>
+</div>
 
-<div id="pru-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Medidas generales, para todos</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li><strong>Emolientes</strong> abundantes, al menos dos veces por día y después del baño: es el tratamiento de base</li>
-    <li>Baños cortos con agua tibia · sustituto de jabón · secar sin frotar</li>
-    <li>Uñas cortas · ropa de algodón holgada · ambiente fresco</li>
-    <li>Loción refrescante (mentol 1%, calamina) como alivio</li>
-  </ul>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Según la causa</div><div class="sec-hd-line"></div></div>
-  <div class="algo">
-    <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Urticaria aguda</div><div class="step-body">
-      Antihistamínico H1 de segunda generación: <span class="drug">Cetirizina</span> <span class="dose">10 mg/día</span>, <span class="drug">Loratadina</span> <span class="dose">10 mg/día</span> o <span class="drug">Fexofenadina</span> <span class="dose">180 mg/día</span><br>
-      Si no alcanza, se puede aumentar hasta 4 veces la dosis habitual<br>
-      Cuadro extenso o con angioedema: curso corto de corticoide, <span class="drug">Meprednisona</span> <span class="dose">16–40 mg/día</span> (equivale a prednisona 20–50 mg/día; dosis de adulto), no más de 10 días<br>
-      Con compromiso respiratorio, digestivo o hipotensión es anafilaxia: adrenalina
-    </div></div></div>
-    <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Escabiosis</div><div class="step-body">
-      <span class="drug">Permetrina 5% crema</span>: en toda la piel del cuello a los pies (con cara y cuero cabelludo en lactantes y ancianos), bajo las uñas y en pliegues; dejar <span class="dose">8–12 h</span>, lavar y <span class="dose">repetir a los 7–14 días</span><br>
-      o <span class="drug">Ivermectina</span> <span class="dose">200 µg/kg VO con comida</span>, <span class="dose">repetir a los 7 días</span>. No en embarazadas ni en niños de menos de 15 kg: en ellos, permetrina<br>
-      Si falla la permetrina bien aplicada (hay resistencia descripta), pasar a ivermectina<br>
-      <strong>Tratar a todos los convivientes y contactos estrechos el mismo día</strong>, tengan o no síntomas<br>
-      Ropa, sábanas y toallas: lavar a 50 °C o más, o guardar en bolsa cerrada 1 semana<br>
-      El prurito puede seguir 2–4 semanas después de un tratamiento correcto: no es fracaso
-    </div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Eccema</div><div class="step-body">
-      Corticoide tópico 1–2 veces por día por 1–2 semanas: <span class="drug">Hidrocortisona 1%</span> en cara y pliegues, <span class="drug">Betametasona 0,05–0,1%</span> en cuerpo<br>
-      Retirar el contactante sospechoso · emolientes
-    </div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Xerosis</div><div class="step-body">
-      Emolientes (con urea 5–10% si no hay fisuras) y medidas generales. Suele alcanzar
-    </div></div></div>
-    <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Generalizado sin lesiones</div><div class="step-body">
-      Medidas generales, suspender el fármaco sospechoso si se puede, pedir los estudios iniciales y derivar. El tratamiento es el de la causa (hierro en la ferropenia, resolver la colestasis, optimizar la diálisis)
-    </div></div></div>
-  </div>
-
-  <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Errores frecuentes</span>
-    <strong>Corticoides sistémicos sin diagnóstico:</strong> no. Enmascaran la dermatosis y el prurito rebota al suspenderlos<br>
-    <strong>Antihistamínicos sedativos</strong> (difenhidramina, hidroxicina): solo por pocos días si el prurito no deja dormir; evitarlos en ancianos (caídas, confusión, retención urinaria)<br>
-    <strong>Antihistamínicos en prurito renal o colestásico:</strong> sirven poco, no es mediado por histamina
-  </div></div>
-</div></div></div>
-
-<div id="pru-dest" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Estudios</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li><strong>Ninguno</strong> si es agudo y la causa se ve en la piel</li>
-    <li><strong>Generalizado sin lesiones, o crónico sin causa:</strong> hemograma con fórmula y ferritina · hepatograma con bilirrubina y fosfatasa alcalina · urea y creatinina · glucemia · TSH</li>
-    <li>Según la clínica: eritrosedimentación y LDH · Rx de tórax (adenopatías mediastinales) · serología de VIH y hepatitis B y C · ácidos biliares en la embarazada</li>
-  </ul>
-
-  <div class="cl cl-r mt-8"><div class="cl-ico">🚩</div><div class="cl-body"><span class="cl-title">Banderas rojas: estudiar pronto</span>Fiebre, sudoración nocturna o pérdida de peso · adenopatías o esplenomegalia · ictericia o coluria · prurito al contacto con el agua · generalizado de más de 6 semanas sin lesiones · anciano con prurito intenso y placas urticarianas o ampollas.</div></div>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Internar</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>Anafilaxia</li>
-    <li>Farmacodermia grave (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS) o eritrodermia</li>
-    <li>Sobreinfección extensa con compromiso general</li>
-    <li>Sarna costrosa (noruega): muy contagiosa, con aislamiento de contacto</li>
-    <li>Colestasis con colangitis u obstrucción biliar</li>
-  </ul>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Alta</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>La mayoría: medidas generales, tratamiento de la causa y control</li>
-    <li>Dermatología: dermatosis que no responde en 2 semanas, duda diagnóstica, sospecha de penfigoide</li>
-    <li>Clínica médica: prurito generalizado sin lesiones, con los estudios iniciales pedidos</li>
-    <li><strong>Volver si</strong>: dificultad para respirar o tragar, hinchazón de labios o lengua, fiebre, ampollas, lesiones en la boca o los ojos, color amarillo de la piel</li>
-  </ul>
-  <p class="src-line">Fuentes: British Association of Dermatologists, prurito generalizado sin dermatosis de base (Millington et al., Br J Dermatol 2018;178:34) · Guía europea S2k de prurito crónico (Weisshaar et al., Acta Derm Venereol 2025;105:adv44220) · Guía internacional de urticaria EAACI/GA²LEN/EuroGuiDerm/APAAACI (Zuberbier et al., Allergy 2026;81:2582) · Guía europea de escabiosis (Salavastru et al., J Eur Acad Dermatol Venereol 2017;31:1248). Revisión: 2026-12.</p>
-</div></div></div>
+<div id="pru-dest" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Internar o consulta en el día</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Farmacodermia con signos de alarma, eritrodermia</li>
+  <li>Ictericia obstructiva, colangitis, falla hepática (<a class="xref" href="#higado-descompensado" onclick="navId('higado-descompensado');return false">ver Hígado descompensado</a>)</li>
+  <li><strong>Embarazada con sospecha de colestasis:</strong> obstetricia en el día</li>
+  <li>Uremia con criterio de diálisis</li>
+  <li>Sospecha firme de linfoma con compromiso general, masa mediastinal o citopenias</li>
+  <li>Hematocrito muy alto con síntomas de hiperviscosidad o trombosis</li>
+  <li>Penfigoide extenso o en paciente frágil; eccema sobreinfectado por herpes</li>
+  <li>Sarna costrosa: aislamiento de contacto</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Alta con derivación</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Clínica médica</strong>, en 1 a 2 semanas y con los pedidos hechos: prurito generalizado sin lesiones de más de 6 semanas o con alguna bandera roja ya estudiada en la guardia</li>
+  <li><strong>Dermatología:</strong> lesiones sin diagnóstico, sospecha de penfigoide, eccema que no responde en 2 semanas, prurito que persiste con estudios normales</li>
+  <li>Dar por escrito las medidas generales y el plan: el paciente que solo recibe un antihistamínico vuelve</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Volver a la guardia si</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Aparecen ampollas, dolor de piel, llagas en la boca o fiebre</li>
+  <li>Piel u ojos amarillos, orina oscura</li>
+  <li>Ronchas con falta de aire, hinchazón de labios o lengua</li>
+  <li>Embarazada: prurito que aumenta o disminución de movimientos fetales</li>
+  <li>Empieza a picarle a los convivientes</li>
+  <li>Sudoración nocturna, fiebre persistente, pérdida de peso o ganglios</li>
+</ul>
+<p class="src-line">Fuentes: Millington et al., British Association of Dermatologists' guidelines for the investigation and management of generalized pruritus in adults without an underlying dermatosis, 2018, Br J Dermatol 2018;178:34-60 · Weisshaar et al., European S2k Guideline on Chronic Pruritus (EDF/EADV), Acta Derm Venereol 2019;99:469-506 · Salavastru et al., European guideline for the management of scabies (IUSTI), J Eur Acad Dermatol Venereol 2017;31:1248-1253. Revisión: 2026-12.</p>
+</div></div>
+</div>

@@ -1,79 +1,160 @@
-<div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">La TC define todo</span>Confirma el diagnóstico y separa la no complicada (ambulatoria, muchas veces sin antibióticos) de la complicada.</div></div>
-
+<div class="cl cl-b"><div class="cl-ico">🎯</div><div class="cl-body"><span class="cl-title">La TC decide todo</span>Separa la no complicada (muchas veces ambulatoria y sin antibiótico) de la complicada (internación, antibiótico IV y cirugía al tanto). En el inmunosuprimido, antibiótico e internación siempre.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-dx')">🔍 Diagnóstico</div>
-  <div class="tab" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-clas')">📊 Clasificación</div>
+  <div class="tab on" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-sosp')">🚨 Sospecha</div>
+  <div class="tab" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-pedir')">🧪 Pedir y clasificar</div>
   <div class="tab" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-tto')">💊 Tratamiento</div>
+  <div class="tab" data-tab-grp="dvt" onclick="switchTab(this,'dvt','dvt-dest')">🏥 Destino</div>
 </div>
-
-<div id="dvt-dx" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Clínica</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>Dolor en la fosa ilíaca izquierda o el hipogastrio, de días de evolución</li>
-    <li>Fiebre, cambio del ritmo evacuatorio, náuseas; a veces síntomas urinarios por vecindad</li>
-    <li>Dolor y defensa localizados; masa palpable si hay plastrón o absceso</li>
-  </ul>
-  <div class="cl cl-r mt-8"><div class="cl-ico">🚩</div><div class="cl-body"><span class="cl-title">Signos de complicación</span>Defensa generalizada o abdomen en tabla · sepsis o hipotensión · distensión y vómitos (obstrucción) · neumaturia o fecaluria (fístula colovesical).</div></div>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Estudios</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>Hemograma, PCR, urea y creatinina, orina completa · β-hCG en la mujer en edad fértil</li>
-    <li><strong>TC de abdomen y pelvis con contraste IV:</strong> estudio de elección ante la sospecha</li>
-    <li>Ecografía por operador entrenado: alternativa si no hay TC o está contraindicada</li>
-    <li>PCR &gt;170 mg/L orienta a diverticulitis complicada; una PCR baja no la descarta</li>
-  </ul>
-  <p>Diferenciales: cáncer de colon, colitis isquémica, apendicitis, cólico renal, patología ginecológica, enfermedad inflamatoria intestinal.</p>
-</div></div></div>
-
-<div id="dvt-clas" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Clasificación tomográfica WSES</div><div class="sec-hd-line"></div></div>
-  <div class="tbl-wrap"><table class="tbl">
-    <thead><tr><th>Estadio</th><th>Hallazgo en la TC</th></tr></thead>
-    <tbody>
-      <tr><td><span class="tag t-g">No complicada · 0</span></td><td>Divertículos, engrosamiento de la pared, aumento de densidad de la grasa pericólica</td></tr>
-      <tr><td><span class="tag t-a">1a</span></td><td>Burbujas de aire pericólico o escaso líquido pericólico, sin absceso (hasta 5 cm del segmento inflamado)</td></tr>
-      <tr><td><span class="tag t-a">1b</span></td><td>Absceso ≤4 cm</td></tr>
-      <tr><td><span class="tag t-a">2a</span></td><td>Absceso &gt;4 cm</td></tr>
-      <tr><td><span class="tag t-r">2b</span></td><td>Aire a distancia (a más de 5 cm del segmento inflamado)</td></tr>
-      <tr><td><span class="tag t-r">3</span></td><td>Líquido difuso sin aire libre a distancia</td></tr>
-      <tr><td><span class="tag t-r">4</span></td><td>Líquido difuso con aire libre a distancia</td></tr>
-    </tbody>
-  </table></div>
-  <p class="mt-8">Hinchey, la clasificación quirúrgica clásica: I absceso pericólico · II absceso pélvico o a distancia · III peritonitis purulenta · IV peritonitis fecal.</p>
-</div></div></div>
-
-<div id="dvt-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">No complicada, inmunocompetente y sin sepsis: sin antibióticos</div><div class="step-body">
-      Manejo ambulatorio si tolera la vía oral y tiene quien lo acompañe<br>
-      Dieta líquida y progresar según tolerancia · <span class="drug">Paracetamol</span> <span class="dose">1 g c/6–8h</span><br>
-      <strong>Control clínico dentro de los 7 días</strong>, antes si empeora
-    </div></div></div>
-    <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">No complicada, pero con antibióticos</div><div class="step-body">
-      Inmunocompromiso · comorbilidades o fragilidad · signos de respuesta sistémica o sepsis · vómitos persistentes · PCR &gt;140 mg/L o leucocitos &gt;15.000/mm³ · colección líquida o segmento largo comprometido en la TC · más de 5 días de síntomas<br>
-      Vía oral: <span class="drug">Amoxicilina-clavulánico</span> <span class="dose">875/125 mg c/8–12h</span> por <span class="dose">4–7 días</span> (10–14 días en el inmunocomprometido)<br>
-      Alergia a betalactámicos: <span class="drug">Ciprofloxacina</span> <span class="dose">500 mg c/12h</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg c/8h</span>, sabiendo que la resistencia local de <em>E. coli</em> a quinolonas es alta
-    </div></div></div>
-    <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Internar</div><div class="step-body">
-      Toda diverticulitis complicada · sepsis · intolerancia oral · dolor que no se controla · inmunocompromiso · comorbilidad importante · sin contención en su casa
-    </div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Complicada: antibióticos intravenosos</div><div class="step-body">
-      <span class="drug">Ceftriaxona</span> <span class="dose">2 g IV/día</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg IV c/8h</span><br>
-      Grave, sepsis o adquirida en el hospital: <span class="drug">Piperacilina-tazobactam</span> <span class="dose">4,5 g IV c/6h</span><br>
-      Con el foco controlado: <span class="dose">4 días</span> de tratamiento
-    </div></div></div>
-    <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Según el estadio</div><div class="step-body">
-      <strong>Aire pericólico (1a):</strong> antibióticos y control clínico<br>
-      <strong>Absceso ≤4 cm (1b):</strong> antibióticos solos<br>
-      <strong>Absceso &gt;4 cm (2a):</strong> drenaje percutáneo más antibióticos<br>
-      <strong>Aire a distancia sin líquido difuso (2b):</strong> tratamiento no quirúrgico solo en pacientes estables seleccionados, con control estricto; si no, cirugía<br>
-      <strong>Peritonitis difusa (3–4):</strong> reanimación, antibióticos y cirugía urgente
-    </div></div></div>
-    <div class="step"><div class="step-n">6</div><div class="step-c"><div class="step-title">Después del episodio</div><div class="step-body">
-      Colonoscopía a las 6–8 semanas después de una diverticulitis complicada, o del primer episodio si no tiene una colonoscopía de buena calidad en el último año<br>
-      Dieta con fibra, actividad física, dejar de fumar. No hace falta evitar semillas ni frutos secos
-    </div></div></div>
-  </div>
-  <p>Volver al mapa por cuadrantes: <a class="xref" href="#dolor-abdominal" onclick="navId('dolor-abdominal');return false">Dolor abdominal agudo</a>.</p>
-  <p class="src-line">Fuentes: WSES 2020 (Sartelli et al., World J Emerg Surg 15:32) · ASCRS 2020 (Hall et al., Dis Colon Rectum 63:728) · AGA Clinical Practice Update 2021 (Peery et al., Gastroenterology 160:906) · Surgical Infection Society 2017 (Mazuski et al., Surg Infect 18:1) y actualización 2024 (Huston et al., Surg Infect 25:419) · SADI 2018, infecciones intraabdominales (Medicina (B Aires) 78:417). Revisión: 2026-12.</p>
-</div></div></div>
+<div id="dvt-sosp" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Cuadro típico</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Dolor continuo en <strong>fosa ilíaca izquierda</strong> o hipogastrio, de uno a varios días</li>
+  <li>Fiebre, cambio del hábito intestinal (constipación o diarrea), náuseas</li>
+  <li>Dolor y defensa localizados; a veces masa palpable</li>
+  <li>Episodios previos parecidos</li>
+</ul>
+<div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Lo que engaña</span><strong>Sigma redundante</strong>: el dolor puede estar en hipogastrio o a la derecha y parecer una apendicitis.<br><strong>Síntomas urinarios y piuria</strong> por vecindad con la vejiga. <strong>Neumaturia o fecaluria</strong>: fístula colovesical.<br><strong>Sangrado rectal importante no es diverticulitis</strong>: pensar en hemorragia diverticular, colitis isquémica o cáncer.<br><strong>El diagnóstico solo clínico se equivoca seguido</strong>: en el primer episodio, TC.</div></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Diferenciales que no se pueden escapar</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Diagnóstico</th><th>Pista</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Cáncer de colon</strong> perforado u obstructivo</td><td>Pérdida de peso, anemia, sangrado, cambio del hábito de semanas. En la TC puede ser indistinguible: por eso la colonoscopía posterior</td></tr>
+    <tr><td><strong>Colitis isquémica</strong></td><td>Mayor, vasculópata o tras hipotensión; dolor cólico y sangre en la materia fecal en 24 h, poca fiebre (<a class="xref" href="#isquemia-mesenterica" onclick="navId('isquemia-mesenterica');return false">ver módulo</a>)</td></tr>
+    <tr><td><strong>Patología ginecológica</strong></td><td>Ectópico, EPI, absceso tuboovárico, torsión de ovario: BHCG y ecografía (<a class="xref" href="#ginecoobs" onclick="navId('ginecoobs');return false">ver módulo</a>)</td></tr>
+    <tr><td>Cólico renal, pielonefritis</td><td>Dolor lumbar irradiado, hematuria (<a class="xref" href="#colico-renal" onclick="navId('colico-renal');return false">ver módulo</a>)</td></tr>
+    <tr><td>Apendicitis</td><td>Dolor a la derecha o pelviano (<a class="xref" href="#apendicitis" onclick="navId('apendicitis');return false">ver módulo</a>)</td></tr>
+    <tr><td>Apendagitis epiploica</td><td>Dolor muy localizado, sin fiebre, laboratorio normal; diagnóstico por TC; sin antibiótico</td></tr>
+    <tr><td>Aneurisma de aorta, hernia complicada, oclusión</td><td>Mayor de 60 años con dolor en flanco o FII: mirar aorta e ingles</td></tr>
+    <tr><td>Enfermedad inflamatoria intestinal, colitis infecciosa</td><td>Diarrea con sangre, joven, cuadro prolongado</td></tr>
+  </tbody>
+</table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Poblaciones difíciles</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Inmunosuprimido</strong> (corticoides, quimioterapia, trasplante): poca fiebre, poca defensa y laboratorio poco alterado aun con perforación. TC siempre, antibiótico siempre, internación y cirugía al tanto</li>
+  <li><strong>Anciano</strong>: cuadro apagado, más complicaciones y más diagnósticos alternativos graves. Umbral bajo para TC e internación</li>
+  <li><strong>Embarazada</strong>: rara. Ecografía y RM; decidir con obstetricia y cirugía</li>
+  <li><strong>Menor de 50 años</strong>: se diagnostica tarde porque se piensa primero en otra cosa</li>
+</ul>
+</div></div>
+</div>
+<div id="dvt-pedir" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Laboratorio</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Hemograma y <strong>PCR</strong>. PCR &gt;140 mg/L o leucocitos &gt;15.000 por mm³ se asocian a cuadro más grave o complicado; valores bajos no descartan complicación en las primeras horas</li>
+  <li>Creatinina e ionograma. Orina completa. <strong>BHCG</strong> en mujer en edad fértil</li>
+  <li>Con sepsis: lactato y hemocultivos (<a class="xref" href="#sepsis" onclick="navId('sepsis');return false">ver módulo</a>)</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Imagen</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>TC de abdomen y pelvis con contraste IV</strong>: de elección. Confirma, clasifica y muestra otros diagnósticos</li>
+  <li>Pedirla en: primer episodio, cuadro moderado o grave, falta de mejoría a las 48–72 h, inmunosuprimido, anciano, duda diagnóstica</li>
+  <li><strong>Ecografía</strong> por operador entrenado: alternativa si no hay TC, en embarazadas y jóvenes. Si es negativa o dudosa y la sospecha sigue, TC</li>
+  <li>La Rx simple solo sirve para buscar neumoperitoneo u oclusión</li>
+  <li><strong>Colonoscopía en agudo: no</strong></li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Clasificación por TC (WSES)</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Estadio</th><th>Hallazgo</th></tr></thead>
+  <tbody>
+    <tr><td><span class="tag t-g">0 · No complicada</span></td><td>Divertículos, pared engrosada, aumento de densidad de la grasa pericólica</td></tr>
+    <tr><td><span class="tag t-a">1a</span></td><td>Burbujas de aire o poco líquido pericólico, sin absceso (dentro de los 5 cm del segmento inflamado)</td></tr>
+    <tr><td><span class="tag t-a">1b</span></td><td>Absceso ≤4 cm</td></tr>
+    <tr><td><span class="tag t-r">2a</span></td><td>Absceso &gt;4 cm</td></tr>
+    <tr><td><span class="tag t-r">2b</span></td><td>Aire a distancia (a más de 5 cm del segmento inflamado)</td></tr>
+    <tr><td><span class="tag t-r">3</span></td><td>Líquido difuso sin aire libre a distancia</td></tr>
+    <tr><td><span class="tag t-r">4</span></td><td>Líquido difuso con aire libre a distancia</td></tr>
+  </tbody>
+</table></div>
+<p class="mt-8"><strong>Hinchey</strong> (la que suele usar el cirujano): I absceso pericólico · II absceso pelviano o a distancia · III peritonitis purulenta · IV peritonitis fecal.</p>
+</div></div>
+</div>
+<div id="dvt-tto" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">No complicada (estadio 0)</div><div class="sec-hd-line"></div></div>
+<div class="cl cl-g"><div class="cl-ico">✅</div><div class="cl-body"><span class="cl-title">Sin antibiótico si se cumple todo</span>Confirmada por TC · inmunocompetente · sin sepsis ni signos de inflamación sistémica · sin comorbilidades importantes · tolera la vía oral · puede volver a control (WSES 2020, AGA 2021, NICE NG147).</div></div>
+<ul class="bullets">
+  <li><span class="drug">Paracetamol</span> <span class="dose">1 g c/6–8h</span>. Evitar AINE y opioides si se puede</li>
+  <li>Dieta líquida mientras duela y progresar según tolerancia</li>
+  <li><strong>Control en 48–72 h.</strong> Si no mejora o empeora: reevaluar, repetir imagen e indicar antibiótico</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Dar antibiótico aunque sea no complicada si</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Inmunosupresión, fragilidad o comorbilidades importantes</li>
+  <li>Vómitos o síntomas que no ceden</li>
+  <li>PCR &gt;140 mg/L o leucocitos &gt;15.000 por mm³</li>
+  <li>TC con colección líquida o un segmento largo inflamado</li>
+  <li>No hay TC que confirme que es no complicada</li>
+</ul>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Vía oral (ambulatorio)</th><th>Dosis</th></tr></thead>
+  <tbody>
+    <tr><td>Primera elección</td><td><span class="drug">Amoxicilina-clavulánico</span> <span class="dose">500/125 mg c/8h por 5 días</span> (NICE NG147). La presentación habitual de 875/125 mg se da <span class="dose">c/8–12h</span></td></tr>
+    <tr><td>Alergia a penicilina</td><td><span class="drug">Ciprofloxacina</span> <span class="dose">500 mg c/12h</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg c/8h por 5 días</span>. La resistencia de <em>E. coli</em> a quinolonas es alta: control estricto a las 48–72 h</td></tr>
+  </tbody>
+</table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Complicada</div><div class="sec-hd-line"></div></div>
+<p>Internación, ayuno inicial, hidratación IV, analgesia, antibiótico IV y <strong>consulta con cirugía</strong>.</p>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Hallazgo</th><th>Conducta</th></tr></thead>
+  <tbody>
+    <tr><td><span class="tag t-a">Aire pericólico</span> (1a)</td><td>Antibiótico IV y control clínico</td></tr>
+    <tr><td><span class="tag t-a">Absceso chico</span> (menos de 4–5 cm)</td><td>Antibiótico solo. Si no mejora en 48–72 h: nueva TC y drenaje</td></tr>
+    <tr><td><span class="tag t-r">Absceso grande</span> (4–5 cm o más)</td><td><strong>Drenaje percutáneo</strong> + antibiótico. Si no se puede drenar y el paciente está estable, antibiótico solo con control estrecho</td></tr>
+    <tr><td><span class="tag t-r">Aire a distancia sin líquido difuso</span> (2b)</td><td>En pacientes seleccionados y estables, tratamiento no operatorio con vigilancia estrecha; lo decide cirugía. Si empeora: operar</td></tr>
+    <tr><td><span class="tag t-r">Peritonitis difusa</span> (3–4) o sepsis</td><td>Reanimación (<a class="xref" href="#sepsis" onclick="navId('sepsis');return false">ver módulo</a>), antibiótico de inmediato y <strong>cirugía urgente</strong></td></tr>
+    <tr><td>Obstrucción o fístula</td><td>Internación y cirugía (<a class="xref" href="#oclusion-intestinal" onclick="navId('oclusion-intestinal');return false">ver módulo</a>)</td></tr>
+  </tbody>
+</table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Antibióticos IV (infección intraabdominal de la comunidad)</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap mt-8"><table class="tbl">
+  <thead><tr><th>Escenario</th><th>Esquema</th></tr></thead>
+  <tbody>
+    <tr><td><span class="tag t-g">Leve a moderada</span></td><td><span class="drug">Ceftriaxona</span> <span class="dose">2 g IV c/24h</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg IV c/8h</span></td></tr>
+    <tr><td>Joven con función renal normal (de elección para SADI 2018), o alergia grave a betalactámicos</td><td><span class="drug">Gentamicina</span> <span class="dose">5 mg/kg IV c/24h</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg IV c/8h</span></td></tr>
+    <tr><td><span class="tag t-r">Grave</span>: sepsis, peritonitis difusa, inmunosuprimido, internación o antibióticos recientes</td><td><span class="drug">Piperacilina-tazobactam</span> <span class="dose">4,5 g IV c/6h</span>. Con shock o riesgo de BLEE: <a class="xref" href="#sepsis" onclick="navId('sepsis');return false">ver módulo</a></td></tr>
+  </tbody>
+</table></div>
+<ul class="bullets">
+  <li><strong>No usar ampicilina-sulbactam ni ciprofloxacina como empíricos en el internado</strong>: resistencia alta de <em>E. coli</em> en Argentina (SADI 2018)</li>
+  <li>Duración: <strong>4 días después de controlar el foco</strong> (drenaje o cirugía). Sin foco drenable, según la evolución; pasar a vía oral cuando tolere y mejore</li>
+</ul>
+</div></div>
+</div>
+<div id="dvt-dest" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd"><div class="sec-hd-lbl">Internar</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Diverticulitis <strong>complicada</strong> (estadio 1a en adelante)</li>
+  <li>Sepsis, peritonismo que excede la FII o dolor que no se controla con analgésicos orales</li>
+  <li>No tolera la vía oral</li>
+  <li><strong>Inmunosuprimido</strong>, anciano frágil o comorbilidad importante</li>
+  <li>Fracaso del tratamiento ambulatorio</li>
+  <li>Sin TC y cuadro moderado o grave</li>
+  <li>Sin red de apoyo o sin posibilidad de volver a control</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Alta</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>No complicada por TC, sin criterios de internación, dolor controlado y tolera líquidos</li>
+  <li>Con o sin antibiótico según la pestaña Tratamiento, y <strong>control en 48–72 h</strong></li>
+  <li><strong>Volver antes si</strong>: fiebre que aparece o persiste, dolor que aumenta o se extiende, vómitos, abdomen duro o distendido, no elimina gases, sangre en la materia fecal, o no mejora en 2–3 días</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Colonoscopía después del episodio</div><div class="sec-hd-line"></div></div>
+<p>A las <strong>6–8 semanas</strong> de resuelto el cuadro. Derivar para pedirla si:</p>
+<ul class="bullets">
+  <li>Fue <strong>complicada</strong></li>
+  <li>Primer episodio y no tiene una colonoscopía reciente de buena calidad</li>
+  <li>Síntomas de alarma: sangrado, anemia, pérdida de peso, cambio persistente del hábito</li>
+  <li>La TC dejó dudas (masa, adenopatías, segmento corto con «hombros»)</li>
+</ul>
+<p>Después de una no complicada confirmada por TC, sin síntomas de alarma y con el tamizaje al día, no hace falta de rutina (WSES 2020).</p>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Al alta, además</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>No hace falta prohibir semillas ni frutos secos</li>
+  <li>Mesalazina, rifaximina o probióticos no previenen la recurrencia (AGA 2021)</li>
+  <li>Derivar a cirugía en forma programada: episodio complicado, inmunosuprimido, recurrencias que afectan la vida diaria</li>
+</ul>
+<p class="src-line">Fuentes: Sartelli et al., WSES 2020, guías de diverticulitis aguda del colon izquierdo, World J Emerg Surg 15:32 · Peery et al., AGA Clinical Practice Update 2021, Gastroenterology 160:906 · NICE NG147, Diverticular disease (2019) · Hall et al., ASCRS 2020, Dis Colon Rectum 63:728 · SADI 2018, Infecciones intraabdominales, Medicina (B Aires) 78:417 · Sartelli et al., WSES 2017, infecciones intraabdominales, World J Emerg Surg 12:29. Revisión: 2026-12.</p>
+</div></div>
+</div>
