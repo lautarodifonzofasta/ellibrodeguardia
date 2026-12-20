@@ -128,6 +128,22 @@ input, select, textarea { outline: none; }
 .b-ref  { background: var(--blue-bg); color: var(--acc); border: 1px solid var(--blue-bd); }
 .b-calc { background: var(--grn-bg); color: var(--green); border: 1px solid var(--grn-bd); }
 .sb-div { display: none; }
+/* Foldable sections: the heading is a button, the items hide when folded. */
+.sb-section-btn {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; border: 0; background: none; font-family: inherit; text-align: left;
+  cursor: pointer; border-radius: 10px; padding: 12px 10px;
+  transition: background var(--t), color var(--t);
+}
+@media (hover: hover) { .sb-section-btn:hover { color: var(--text2); background: var(--glass); } }
+.sb-section-btn:focus-visible { outline: 2px solid var(--acc); outline-offset: -2px; }
+.sb-chev { font-size: 15px; line-height: 1; transition: transform var(--t); }
+.sb-section:not(.collapsed) > .sb-section-btn .sb-chev { transform: rotate(90deg); }
+.sb-section.collapsed > .sb-section-items { display: none; }
+/* Typing in the sidebar box swaps the menu for one flat list of results. */
+.sb-scroll.filtering > .sb-section { display: none; }
+.sb-results .sb-section-lbl { padding-top: 6px; }
+.sb-noresults { padding: 4px 10px; font-size: 13px; color: var(--text2); }
 
 /* ── SHELL ── */
 #shell { flex: 1; display: flex; flex-direction: column; height: 100dvh; overflow: hidden; min-width: 0; }
