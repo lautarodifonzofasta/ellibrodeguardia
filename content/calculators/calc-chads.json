@@ -1,32 +1,71 @@
 {
   "id": "calc-chads",
-  "title": "CHA₂DS₂-VASc",
+  "title": "CHA₂DS₂-VA",
+  "maxScore": 8,
   "intro": {
     "kind": "b",
     "icon": "ℹ️",
-    "title": "CHA₂DS₂-VASc — riesgo tromboembólico en fibrilación auricular no valvular",
-    "text": "Score ≥2 (hombre) o ≥3 (mujer) → anticoagulación recomendada."
+    "title": "CHA₂DS₂-VA — riesgo tromboembólico en fibrilación auricular clínica",
+    "text": "ESC 2024 sacó el sexo del puntaje. Equivale al CHA₂DS₂-VASc restando el punto por sexo femenino; las guías AHA/ACC 2023 siguen usando CHA₂DS₂-VASc (≥2 hombres, ≥3 mujeres). Con miocardiopatía hipertrófica o amiloidosis cardíaca se anticoagula siempre. Con prótesis valvular mecánica o estenosis mitral moderada-grave el puntaje no aplica: anticoagular con antagonista de la vitamina K."
   },
   "groups": [
     {
       "id": "chads",
-      "label": null,
+      "label": "Antecedentes",
       "type": "multi",
       "options": [
-        { "label": "<strong>C</strong> — Insuficiencia Cardíaca / FEVI <40%", "points": 1, "badge": "+1" },
-        { "label": "<strong>H</strong> — Hipertensión arterial", "points": 1, "badge": "+1" },
-        { "label": "<strong>A₂</strong> — Edad ≥75 años", "points": 2, "badge": "+2" },
-        { "label": "<strong>D</strong> — Diabetes mellitus", "points": 1, "badge": "+1" },
-        { "label": "<strong>S₂</strong> — ACV / TIA / Tromboembolismo previo", "points": 2, "badge": "+2" },
-        { "label": "<strong>V</strong> — Enfermedad vascular (IAM, arteriopatía periférica, placa Ao)", "points": 1, "badge": "+1" },
-        { "label": "<strong>A</strong> — Edad 65–74 años", "points": 1, "badge": "+1" },
-        { "label": "<strong>Sc</strong> — Sexo femenino", "points": 1, "badge": "+1" }
+        {
+          "label": "<strong>C</strong> — Insuficiencia cardíaca clínica (cualquier FEVI) o FEVI ≤40% asintomática",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "<strong>H</strong> — Hipertensión arterial (&gt;140/90 en dos ocasiones o en tratamiento)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "<strong>D</strong> — Diabetes mellitus (tipo 1 o 2, o en tratamiento hipoglucemiante)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "<strong>S₂</strong> — ACV, AIT o tromboembolismo arterial previo",
+          "points": 2,
+          "badge": "+2"
+        },
+        {
+          "label": "<strong>V</strong> — Enfermedad vascular: coronaria (IAM, angina, revascularización o lesión significativa en imagen) o periférica (claudicación, revascularización, intervención sobre aorta abdominal, placa aórtica compleja)",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "chads-edad",
+      "label": "<strong>A</strong> — Edad",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;65 años",
+          "points": 0
+        },
+        {
+          "label": "65–74 años",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "≥75 años",
+          "points": 2,
+          "badge": "+2"
+        }
       ]
     }
   ],
   "result": {
     "initialScore": 0,
     "initialLabel": "Seleccioná los criterios presentes",
-    "note": "0 (H) / 0–1 (M): no anticoagular · ≥2 (H) / ≥3 (M): anticoagular"
+    "note": "0: el puntaje no indica anticoagular · 1: considerar · ≥2: recomendada"
   }
 }
