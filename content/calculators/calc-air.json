@@ -1,0 +1,165 @@
+{
+  "id": "calc-air",
+  "title": "AIR",
+  "requireAll": true,
+  "maxScore": 12,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "AIR — Appendicitis Inflammatory Response",
+    "text": "Siete ítems, tres de laboratorio. Da veredicto cuando están todos marcados. WSES 2020 recomienda el AIR o el AAS en adultos."
+  },
+  "groups": [
+    {
+      "id": "air-vom",
+      "code": "vómitos",
+      "label": "Vómitos",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "air-fid",
+      "code": "dolor en FID",
+      "label": "Dolor en fosa ilíaca derecha",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "air-reb",
+      "code": "rebote",
+      "label": "Rebote o defensa",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Leve",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Moderado",
+          "points": 2,
+          "badge": "+2"
+        },
+        {
+          "label": "Intenso",
+          "points": 3,
+          "badge": "+3"
+        }
+      ]
+    },
+    {
+      "id": "air-temp",
+      "code": "temperatura",
+      "label": "Temperatura ≥38,5 °C",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "air-pmn",
+      "code": "neutrófilos",
+      "label": "Neutrófilos",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;70%",
+          "points": 0
+        },
+        {
+          "label": "70–84%",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "≥85%",
+          "points": 2,
+          "badge": "+2"
+        }
+      ]
+    },
+    {
+      "id": "air-gb",
+      "code": "leucocitos",
+      "label": "Leucocitos por mm³",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;10.000",
+          "points": 0
+        },
+        {
+          "label": "10.000–14.999",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "≥15.000",
+          "points": 2,
+          "badge": "+2"
+        }
+      ]
+    },
+    {
+      "id": "air-pcr",
+      "code": "PCR",
+      "label": "PCR",
+      "type": "single",
+      "hint": "El AIR usa mg/L. Si el laboratorio informa en mg/dL, multiplicá por 10: 1 mg/dL = 10 mg/L.",
+      "options": [
+        {
+          "label": "&lt;10 mg/L",
+          "points": 0
+        },
+        {
+          "label": "10–49 mg/L",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "≥50 mg/L",
+          "points": 2,
+          "badge": "+2"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Marcá los 7 ítems",
+    "note": "0–4 bajo · 5–8 intermedio · 9–12 alto"
+  }
+}

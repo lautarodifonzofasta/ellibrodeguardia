@@ -32,10 +32,10 @@ El Libro de Guardia es un asistente de guardia: una aplicación web offline para
 | 💧 Medio interno | Hiponatremia, Hipernatremia, Hiperkalemia, Hipokalemia, Calcio, Magnesio y fósforo |
 | 🤰 Ginecobstétrico | Emergencias obstétricas, abdomen agudo ginecológico y en la embarazada, embarazo ectópico, torsión de ovario, HTA gestacional, EPI |
 | 🧬 Psiquiátrico / Toxicología | Agitación, Intoxicaciones, Toxidromes |
-| 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, HEART, NIHSS y más |
+| 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, PSI, HEART, NIHSS, AIR, Alvarado, MASCC y más |
 | 💊 Referencia | Drogas de emergencia con dosis |
 
-98 módulos · 20 calculadoras · 53 fármacos con dosis
+98 módulos · 26 calculadoras · 53 fármacos con dosis
 
 ---
 

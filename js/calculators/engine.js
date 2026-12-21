@@ -163,7 +163,9 @@ export function renderScoredCalculator(container, definition, interpret) {
     });
     const r = interpret(score, { untestable, points });
     resultEl.className = `calc-result ${SEVERITY_CLASS[r.severity]}`;
-    if (scoreEl) scoreEl.textContent = definition.maxScore ? `${score} / ${definition.maxScore}` : score;
+    // Decimal comma, like the badges (Wells: "+1,5").
+    const shown = String(score).replace('.', ',');
+    if (scoreEl) scoreEl.textContent = definition.maxScore ? `${shown} / ${definition.maxScore}` : shown;
     resultEl.querySelector('.cr-label').textContent = r.label;
     if (r.detailHtml !== undefined) detailEl.innerHTML = r.detailHtml;
     else detailEl.textContent = r.detail;

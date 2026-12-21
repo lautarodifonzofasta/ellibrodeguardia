@@ -56,7 +56,7 @@
 </div>
 <div id="nf-riesgo" class="tab-pane">
 <div class="card"><div class="card-body">
-<p>El riesgo se define <strong>después</strong> de la primera dosis. Ningún puntaje reemplaza al juicio clínico: ante la duda, alto riesgo.</p>
+<p>El riesgo se define <strong>sin demorar</strong> la primera dosis, que va dentro de la primera hora. Ningún puntaje reemplaza al juicio clínico: ante la duda, alto riesgo.</p>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">Alto riesgo sin necesidad de puntaje</div><div class="sec-hd-line"></div></div>
 <ul class="bullets">
   <li>Hipotensión, hipoxemia, confusión o cualquier disfunción de órgano</li>
@@ -66,41 +66,9 @@
   <li>Vómitos o imposibilidad de tomar por boca</li>
 </ul>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">Puntaje MASCC</div><div class="sec-hd-line"></div></div>
-<div class="tbl-wrap mt-8"><table class="tbl">
-  <thead><tr><th>Ítem</th><th>Puntos</th></tr></thead>
-  <tbody>
-    <tr><td>Carga de enfermedad: sin síntomas o síntomas leves</td><td>5</td></tr>
-    <tr><td>Carga de enfermedad: síntomas moderados</td><td>3</td></tr>
-    <tr><td>Sin hipotensión (sistólica &gt;90 mmHg)</td><td>5</td></tr>
-    <tr><td>Sin EPOC</td><td>4</td></tr>
-    <tr><td>Tumor sólido, o hematológico sin infección fúngica previa</td><td>4</td></tr>
-    <tr><td>Sin deshidratación que requiera hidratación parenteral</td><td>3</td></tr>
-    <tr><td>Ambulatorio al comenzar la fiebre</td><td>3</td></tr>
-    <tr><td>Menor de 60 años</td><td>2</td></tr>
-  </tbody>
-</table></div>
-<ul class="bullets">
-  <li>Los dos ítems de carga de enfermedad no se suman: se elige uno. Síntomas graves o paciente moribundo: 0</li>
-  <li>Máximo 26. <span class="tag t-g">≥21: bajo riesgo</span> <span class="tag t-r">&lt;21: alto riesgo</span></li>
-  <li>No usarlo en leucemia aguda en inducción ni en trasplante alogénico</li>
-</ul>
+<div class="mt-8" data-calculator="calc-mascc"></div>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">Puntaje CISNE</div><div class="sec-hd-line"></div></div>
-<p>Solo para <strong>tumor sólido, paciente estable</strong> y sin otra razón para internarse. Sirve para no dar de alta a un MASCC ≥21 que en realidad tiene riesgo.</p>
-<div class="tbl-wrap mt-8"><table class="tbl">
-  <thead><tr><th>Ítem</th><th>Puntos</th></tr></thead>
-  <tbody>
-    <tr><td>Estado funcional ECOG ≥2</td><td>2</td></tr>
-    <tr><td>Hiperglucemia de estrés: glucemia inicial ≥121 mg/dl, o ≥250 mg/dl en diabéticos o con corticoides</td><td>2</td></tr>
-    <tr><td>EPOC en tratamiento</td><td>1</td></tr>
-    <tr><td>Enfermedad cardiovascular crónica</td><td>1</td></tr>
-    <tr><td>Mucositis grado ≥2</td><td>1</td></tr>
-    <tr><td>Monocitos &lt;200/mm³</td><td>1</td></tr>
-  </tbody>
-</table></div>
-<ul class="bullets">
-  <li><span class="tag t-g">0: bajo</span> <span class="tag t-a">1–2: intermedio</span> <span class="tag t-r">≥3: alto</span></li>
-  <li>CISNE ≥3: internar aunque el MASCC sea ≥21 (ASCO/IDSA 2018)</li>
-</ul>
+<div class="mt-8" data-calculator="calc-cisne"></div>
 </div></div>
 </div>
 <div id="nf-atb" class="tab-pane">

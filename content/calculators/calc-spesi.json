@@ -1,0 +1,56 @@
+{
+  "id": "calc-spesi",
+  "title": "sPESI",
+  "maxScore": 6,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "sPESI — gravedad del TEP confirmado, paciente estable",
+    "text": "Un punto por cada criterio. Con hipotensión o shock no corresponde: es TEP de alto riesgo."
+  },
+  "groups": [
+    {
+      "id": "spesi",
+      "label": null,
+      "type": "multi",
+      "options": [
+        {
+          "label": "Edad &gt;80 años",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Cáncer (antecedente o activo)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Enfermedad cardiopulmonar crónica (insuficiencia cardíaca o enfermedad pulmonar crónica)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "FC ≥110 lpm",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "PAS &lt;100 mmHg",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "SatO₂ &lt;90%",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": 0,
+    "initialLabel": "Marcá los criterios presentes",
+    "note": "0 bajo riesgo · ≥1 riesgo no bajo"
+  }
+}

@@ -4,7 +4,9 @@
 // entry of its own: calc-tac-craneo is embedded in content/modules/tec.html
 // via <div data-calculator="calc-tac-craneo"> (mounted by js/router.js),
 // calc-qsofa in content/modules/sepsis.html, and calc-twist in
-// content/modules/escroto-agudo.html.
+// content/modules/escroto-agudo.html. Also embedded: calc-air and calc-alvarado
+// (apendicitis), calc-mascc and calc-cisne (neutropenia-febril), calc-spesi and
+// calc-wells-tep (tep), calc-bwps (tiroides) and calc-psi (the calc-psi module).
 import { interpret as gcs } from './calc-gcs.js';
 import { interpret as sofa } from './calc-sofa.js';
 import { interpret as wellsTep } from './calc-wells-tep.js';
@@ -21,6 +23,13 @@ import { interpret as news2 } from './calc-news2.js';
 import { interpret as oakland } from './calc-oakland.js';
 import { compute as pef } from './calc-pef.js';
 import { compute as gases } from './calc-gases.js';
+import { interpret as air } from './calc-air.js';
+import { interpret as alvarado } from './calc-alvarado.js';
+import { interpret as mascc } from './calc-mascc.js';
+import { interpret as cisne } from './calc-cisne.js';
+import { interpret as spesi } from './calc-spesi.js';
+import { interpret as bwps } from './calc-bwps.js';
+import { compute as psi } from './calc-psi.js';
 
 export const SCORED_CALCULATORS = {
   'calc-gcs': gcs,
@@ -37,6 +46,12 @@ export const SCORED_CALCULATORS = {
   'calc-nihss': nihss,
   'calc-news2': news2,
   'calc-oakland': oakland,
+  'calc-air': air,
+  'calc-alvarado': alvarado,
+  'calc-mascc': mascc,
+  'calc-cisne': cisne,
+  'calc-spesi': spesi,
+  'calc-bwps': bwps,
 };
 
 // Free-input calculators rendered by js/calculators/form-engine.js: the JSON
@@ -44,4 +59,5 @@ export const SCORED_CALCULATORS = {
 export const FORM_CALCULATORS = {
   'calc-pef': pef,
   'calc-gases': gases,
+  'calc-psi': psi,
 };

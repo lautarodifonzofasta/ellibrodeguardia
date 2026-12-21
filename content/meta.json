@@ -734,12 +734,12 @@
     "keywords": ["HEART", "riesgo de dolor torácico"]
   },
   "calc-chads": {
-    "title": "CHA₂DS₂-VASc",
+    "title": "CHA₂DS₂-VA",
     "category": "🧮 Calculadoras",
     "icon": "🩺",
     "badge": "calc",
     "type": "calculator",
-    "keywords": ["CHA2DS2-VASc", "CHADS", "anticoagular FA", "fibrilación auricular"]
+    "keywords": ["CHA2DS2-VA", "CHA2DS2-VASc", "CHADS", "anticoagular FA", "fibrilación auricular"]
   },
   "calc-nihss": {
     "title": "NIHSS",

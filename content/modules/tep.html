@@ -31,26 +31,7 @@
 <div id="tep-algo" class="tab-pane">
   <div class="card"><div class="card-header"><div class="card-ico ico-blue">📊</div><div class="card-header-text"><div class="card-title">Score de Wells para TEP</div></div></div>
   <div class="card-body">
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Criterio</th><th>Puntos</th></tr></thead>
-      <tbody>
-        <tr><td>Signos/síntomas de TVP</td><td class="tbl-dose">+3</td></tr>
-        <tr><td>Diagnóstico alternativo menos probable que TEP</td><td class="tbl-dose">+3</td></tr>
-        <tr><td>FC &gt;100 lpm</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>Inmovilización o cirugía en últimas 4 semanas</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>TEP o TVP previo</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>Hemoptisis</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Cáncer activo (tratamiento en últimos 6 meses)</td><td class="tbl-dose">+1</td></tr>
-      </tbody>
-    </table></div>
-    <div class="tbl-wrap mt-8"><table class="tbl">
-      <thead><tr><th>Score</th><th>Probabilidad</th><th>Prevalencia TEP</th><th>Conducta</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag t-g">≤1</span></td><td>Baja</td><td>~10%</td><td>D-dímero → si neg: descarta</td></tr>
-        <tr><td><span class="tag t-a">2–6</span></td><td>Moderada</td><td>~30%</td><td>D-dímero → si pos: TC-AP</td></tr>
-        <tr><td><span class="tag t-r">&gt;6</span></td><td>Alta</td><td>~65%</td><td>TC-AP directamente</td></tr>
-      </tbody>
-    </table></div>
+    <div data-calculator="calc-wells-tep"></div>
     <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><strong>D-dímero</strong> solo útil si probabilidad baja/moderada. Alto D-dímero sin TC <em>no confirma</em> TEP. En &gt;50 años: usar umbral ajustado = edad × 10 mcg/L.</div></div>
     <div class="sec-hd mt-12"><div class="sec-hd-lbl">ECG en TEP</div><div class="sec-hd-line"></div></div>
     <ul class="bullets">
@@ -92,8 +73,9 @@
           <span class="drug">Rivaroxabán</span> <span class="dose">15 mg c/12h × 21 días → 20 mg/día</span> (NACO alternativo)
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Decisión de internación — score sPESI</div><div class="step-body">
-          <strong>sPESI = 0</strong> + troponina y BNP normales + eco sin disfunción VD → considerar alta precoz<br>
-          <strong>sPESI ≥1</strong> o disfunción VD → internar 48–72h mínimo
+          <strong>sPESI = 0</strong>, sin disfunción del VD (eco o TC) y con troponina normal → candidato a alta precoz si no hay comorbilidad grave y están asegurados el seguimiento y la anticoagulación<br>
+          <strong>sPESI ≥1</strong>, disfunción del VD o troponina elevada → internar y estratificar (intermedio-bajo o intermedio-alto)
+          <div class="mt-8" data-calculator="calc-spesi"></div>
         </div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Duración anticoagulación</div><div class="step-body">Factor provocador transitorio (cirugía, inmovilización): 3 meses<br>Sin factor identificado: 3–6 meses mínimo, discutir indefinida<br>Cáncer: preferir HBPM o NACO, indefinida</div></div></div>
       </div>

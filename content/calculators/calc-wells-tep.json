@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Wells Score para TEP",
-    "text": "Usarlo cuando la sospecha clínica existe pero no es segura. Guía el uso de D-dímero y TC-AP."
+    "text": "Solo en pacientes hemodinámicamente estables: con hipotensión o shock, ir al algoritmo de TEP de alto riesgo. Guía el uso de D-dímero y angio-TC."
   },
   "groups": [
     {
@@ -13,19 +13,47 @@
       "label": null,
       "type": "multi",
       "options": [
-        { "label": "Signos o síntomas de TVP", "points": 3, "badge": "+3" },
-        { "label": "Diagnóstico alternativo menos probable que TEP", "points": 3, "badge": "+3" },
-        { "label": "FC >100 lpm", "points": 1.5, "badge": "+1,5" },
-        { "label": "Inmovilización o cirugía en últimas 4 semanas", "points": 1.5, "badge": "+1,5" },
-        { "label": "TEP o TVP previo documentado", "points": 1.5, "badge": "+1,5" },
-        { "label": "Hemoptisis", "points": 1, "badge": "+1" },
-        { "label": "Cáncer activo o tratado en últimos 6 meses", "points": 1, "badge": "+1" }
+        {
+          "label": "Signos clínicos de TVP (edema y dolor a la palpación del trayecto venoso profundo)",
+          "points": 3,
+          "badge": "+3"
+        },
+        {
+          "label": "TEP tan o más probable que un diagnóstico alternativo",
+          "points": 3,
+          "badge": "+3"
+        },
+        {
+          "label": "FC >100 lpm",
+          "points": 1.5,
+          "badge": "+1,5"
+        },
+        {
+          "label": "Inmovilización ≥3 días o cirugía en las últimas 4 semanas",
+          "points": 1.5,
+          "badge": "+1,5"
+        },
+        {
+          "label": "TEP o TVP previo documentado",
+          "points": 1.5,
+          "badge": "+1,5"
+        },
+        {
+          "label": "Hemoptisis",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Cáncer en tratamiento, tratado en los últimos 6 meses o en cuidados paliativos",
+          "points": 1,
+          "badge": "+1"
+        }
       ]
     }
   ],
   "result": {
     "initialScore": 0,
     "initialLabel": "Seleccioná los criterios presentes",
-    "note": "<2: baja prob. → D-dímero · 2–6: moderada → D-dímero o TC · >6: alta → TC directo"
+    "note": "&lt;2 baja · 2–6 moderada · &gt;6 alta. Dicotómico: ≤4 TEP improbable · &gt;4 TEP probable"
   }
 }
