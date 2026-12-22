@@ -145,9 +145,13 @@ export function renderScoredCalculator(container, definition, interpret) {
     const detailEl = resultEl.querySelector('.cr-detail');
     const required = grids.filter(g => !g.hasAttribute('data-optional'));
     const missing = required.filter(g => !g.querySelector('.calc-opt.sel'));
-    if (definition.requireAll && missing.length) {
+    // Nothing marked (first render, after "Borrar respuestas" or after
+    // unmarking everything) looks the same as before the first tap, unless
+    // the calculator shows its "nothing marked" result on purpose.
+    const nothing = !container.querySelector('.calc-opt.sel') && !definition.showInitialResult;
+    if ((definition.requireAll && missing.length) || nothing) {
       const pending = definition.result || {};
-      resultEl.className = 'calc-result is-pending';
+      resultEl.className = definition.requireAll ? 'calc-result is-pending' : 'calc-result';
       if (scoreEl) scoreEl.textContent = pending.initialScore ?? '';
       // Coded items, once the exam has started: say which ones are left.
       const listMissing = required.every(g => g.dataset.code) && missing.length < required.length;
