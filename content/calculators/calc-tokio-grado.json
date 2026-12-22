@@ -67,6 +67,18 @@
           "points": 1
         }
       ]
+    },
+    {
+      "id": "tg-rev",
+      "label": "Si no hay ninguno",
+      "type": "multi",
+      "optional": true,
+      "options": [
+        {
+          "label": "Revisé todos los criterios de grado II y III: ninguno presente",
+          "points": 0
+        }
+      ]
     }
   ],
   "result": {

@@ -28,7 +28,8 @@ export function compute(v) {
   // can only rise with more data, so it shows at once.
   if (r && !v['psi-revisado'] && (r.score === 'I' || /^Clase (II|III)$/.test(r.label))) {
     return { severity: 'neutral', score: '—', label: 'Confirmá la revisión',
-      lines: [`Con lo cargado da ${r.score === 'I' ? 'clase I' : r.label.toLowerCase()}. Para informar una clase baja, marcá al final «Revisé antecedentes y examen»: lo que no está marcado cuenta como ausente.`] };
+      lines: [`Con lo cargado da ${r.score === 'I' ? 'clase I' : r.label.replace('Clase', 'clase')}. Para informar una clase baja, marcá al final «Revisé antecedentes, examen físico y el laboratorio disponible»: lo que no está marcado cuenta como ausente.`,
+        ...(v['psi-o2'] ? ['Hipoxemia al ingreso: internar aunque la clase sea baja (Fine 1997).'] : [])] };
   }
   return r;
 }

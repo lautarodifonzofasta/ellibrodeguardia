@@ -84,10 +84,14 @@
       <span class="bisap-pt" id="bisap-pt-p">+1</span>
     </div>
 
+    <div class="bisap-row">
+      <label><input type="checkbox" id="bisap-rev" onchange="calcBISAP()"><span>Revisé sensorio, SIRS y derrame<span class="bisap-sub">Lo que no está marcado cuenta como ausente</span></span></label>
+    </div>
+
     <div class="bisap-out" id="bisap-out">
       <div class="bisap-score"><span id="bisap-score">—</span><span style="font-size:.45em;opacity:.6"> / 5</span></div>
-      <div class="bisap-risk" id="bisap-risk">Falta urea/BUN y edad</div>
-      <div class="bisap-note" id="bisap-line">BISAP incompleto: falta urea/BUN y edad.</div>
+      <div class="bisap-risk" id="bisap-risk">Falta urea/BUN, edad y revisar sensorio, SIRS y derrame</div>
+      <div class="bisap-note" id="bisap-line">BISAP incompleto: falta urea/BUN, edad y revisar sensorio, SIRS y derrame.</div>
       <div class="bisap-btns">
         <button type="button" onclick="copyBISAP(this)">Copiar para la evolución</button>
         <button type="button" onclick="resetBISAP()">Limpiar</button>
