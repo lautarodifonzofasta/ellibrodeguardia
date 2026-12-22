@@ -42,8 +42,8 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
     "note": "0–1: ambulatorio · 2: internación breve o ambulatorio supervisado · 3–5: internación, evaluar UCI"
   }
 }

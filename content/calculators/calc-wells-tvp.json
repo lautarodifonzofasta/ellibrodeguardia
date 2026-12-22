@@ -67,8 +67,8 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
     "note": "≤1 improbable → D-dímero · ≥2 probable → eco Doppler"
   }
 }

@@ -30,7 +30,7 @@ export function interpret(score, { untestable = [] } = {}) {
   if (score === 0) {
     severity = 'green';
     label = 'Sin déficit en la escala';
-    lines.push(LOW, LYSIS);
+    lines.push(LOW, LYSIS, DAPT);
   } else if (score <= 4) {
     severity = 'amber';
     label = 'ACV leve (1–4)';

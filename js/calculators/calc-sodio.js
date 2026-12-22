@@ -38,6 +38,7 @@ export function compute({ na, peso, act, riesgo }) {
   const r1 = perBolus.toFixed(1).replace('.', ',');
   const lines = [
     `<strong>Agua corporal total:</strong> ${tbw.toFixed(1).replace('.', ',')} L`,
+    'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa.',
     `<strong>Síntomas graves o moderadamente graves:</strong> SF 3% 150 ml IV en 20 min. Medir el Na y repetir hasta 2 veces más; objetivo +5 mEq/L en la primera hora. Suspender si mejoran los síntomas, si sube 10 o si llega a 130.`,
     `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}. Por la fórmula, unos ${ceilingMl} ml de SF 3% llegarían a ese límite: es un techo, no una indicación.`,
     '⚠ La fórmula no cuenta las pérdidas ni la diuresis: medir el Na después de cada bolo y luego cada 4–6 h. Si aparece poliuria, el Na puede subir de golpe.',

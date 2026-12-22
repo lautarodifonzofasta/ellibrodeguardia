@@ -49,8 +49,8 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Marcá los criterios presentes",
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
     "note": "0 bajo riesgo · ≥1 riesgo no bajo"
   }
 }

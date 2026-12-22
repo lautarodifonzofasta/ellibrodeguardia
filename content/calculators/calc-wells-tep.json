@@ -52,8 +52,8 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
     "note": "&lt;2 baja · 2–6 moderada · &gt;6 alta. Dicotómico: ≤4 TEP improbable · &gt;4 TEP probable"
   }
 }

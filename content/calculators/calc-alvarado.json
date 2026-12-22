@@ -59,8 +59,8 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Marcá lo que tiene el paciente",
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
     "note": "0–4 bajo · 5–6 intermedio · 7–10 alto"
   }
 }
