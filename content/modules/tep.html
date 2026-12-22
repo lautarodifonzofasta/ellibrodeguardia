@@ -1,5 +1,5 @@
 
-<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP masivo = emergencia con mortalidad >50%</span>Inestabilidad hemodinámica → trombolisis sistémica sin esperar TC.</div></div>
+<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo (ex «masivo»): mortalidad intrahospitalaria ~20%, más de 40% con colapso o paro</span>Inestable con eco que muestra sobrecarga del VD y TC no disponible de inmediato → reperfusión sin esperar la TC. Sin dilatación del VD, buscar otra causa del shock.</div></div>
 
 <div class="tabs">
   <div class="tab on" data-tab-grp="tep" onclick="switchTab(this,'tep','tep-flags')">🚩 Sospecha</div>
@@ -48,15 +48,15 @@
     <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Sub-masivo / Leve</div>
   </div>
   <div id="tep-masivo" class="tab-pane on">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP masivo = hipotensión (PAS &lt;90 o caída &gt;40 mmHg) + criterios de TEP</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta</div></div>
+    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo = paro cardíaco, shock obstructivo (PAS &lt;90 o vasopresores + hipoperfusión), o PAS &lt;90 / caída ≥40 mmHg durante más de 15 min no explicada por arritmia, hipovolemia o sepsis</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta. Empezar <span class="drug">HNF IV</span> con bolo ajustado a peso apenas se sospecha.</div></div>
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Trombolisis sistémica</div><div class="step-body">
           <span class="drug">Alteplase (rtPA)</span> <span class="dose">100 mg IV en 2h</span><br>
           O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h × 24h</span><br>
-          <strong>Contraindicaciones absolutas:</strong> ACV hemorrágico previo, ACV isquémico &lt;3m, neoplasia intracraneal, cirugía mayor &lt;3 semanas, hemorragia activa
+          <strong>Contraindicaciones absolutas (ESC 2019):</strong> ACV hemorrágico o de origen desconocido, ACV isquémico &lt;6 meses, neoplasia del SNC, trauma mayor, cirugía o TEC &lt;3 semanas, diátesis hemorrágica, sangrado activo<br><strong>Relativas:</strong> AIT &lt;6 meses, anticoagulación oral, embarazo o 1.ª semana posparto, punción no compresible, RCP traumática, PAS &gt;180, hepatopatía avanzada, endocarditis, úlcera péptica activa<br>Si no se puede trombolizar: embolectomía quirúrgica o tratamiento por catéter
         </div></div></div>
-        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Esperar 2–3h post-alteplase, luego iniciar HNF infusión (sin bolo inicial)</div></div></div>
+        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Al terminar la alteplasa, medir KPTT y (re)iniciar la infusión de HNF sin bolo cuando sea &lt;2× el control; ajustar a 1,5–2,5×</div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Soporte hemodinámico</div><div class="step-body">
           <span class="drug">Noradrenalina</span> <span class="dose">0,1–1 mcg/kg/min</span> si hipotensión refractaria<br>
           Cuidado con volemización: el VD dilatado empeora si sobrecarga
@@ -68,8 +68,8 @@
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Anticoagulación inmediata</div><div class="step-body">
-          <span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span> (preferida ambulatoriamente)<br>
-          O <span class="drug">HNF IV</span> infusión si hospitalizacion o inestabilidad (KPTT 50–70)<br>
+          <span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span> (de elección frente a la HNF en la mayoría)<br>
+          O <span class="drug">HNF IV</span> <span class="dose">80 UI/kg en bolo → 18 UI/kg/h</span> (KPTT 1,5–2,5× el control) si hay inestabilidad o reperfusión prevista, depuración de creatinina &lt;30 ml/min u obesidad extrema<br>
           <span class="drug">Rivaroxabán</span> <span class="dose">15 mg c/12h × 21 días → 20 mg/día</span> (NACO alternativo)
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Decisión de internación — score sPESI</div><div class="step-body">
@@ -82,3 +82,4 @@
     </div></div>
   </div>
 </div>
+<p class="src-line">Fuentes: Konstantinides et al., guía ESC de TEP agudo, Eur Heart J 2020;41:543 (tablas 4 y 10) · registro de TEP de alto riesgo, J Am Coll Cardiol 2024;83:35 (mortalidad). Revisión: 2026-12.</p>

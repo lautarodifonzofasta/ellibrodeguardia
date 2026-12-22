@@ -4,7 +4,8 @@
  * Until the audit of 22/12 this sized a continuous 24 h infusion of 3% saline
  * to raise sodium by exactly the 24 h limit (TBW × ΔNa / 513). The guidelines
  * give 3% as 150 ml boluses checked with a sodium after each one, not as a
- * 24 h drip (Spasovski, Eur J Endocrinol 2014; Society for Endocrinology 2022),
+ * 24 h drip (Spasovski, Eur J Endocrinol 2014; Society for Endocrinology 2022):
+ * severe symptoms up to 3 boluses or +5, moderately severe a single bolus,
  * and they warn that the formulas are imprecise. So this now gives:
  *  - the expected rise with each 150 ml bolus, by Adrogué–Madias:
  *      ΔNa per litre = (513 − Na) / (TBW + 1)
@@ -39,7 +40,8 @@ export function compute({ na, peso, act, riesgo }) {
   const lines = [
     `<strong>Agua corporal total:</strong> ${tbw.toFixed(1).replace('.', ',')} L`,
     'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa.',
-    `<strong>Síntomas graves o moderadamente graves:</strong> SF 3% 150 ml IV en 20 min. Medir el Na y repetir hasta 2 veces más; objetivo +5 mEq/L en la primera hora. Suspender si mejoran los síntomas, si sube 10 o si llega a 130.`,
+    `<strong>Síntomas graves</strong> (vómitos, convulsiones, somnolencia profunda o coma): SF 3% 150 ml IV en 20 min, hasta 3 bolos o +5 mEq/L, midiendo el Na. Si mejora, cortar el 3%.`,
+    `<strong>Moderadamente graves</strong> (náuseas, confusión, cefalea): un solo bolo de 150 ml; meta +5 mEq/L en 24 h.`,
     `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}. Por la fórmula, unos ${ceilingMl} ml de SF 3% llegarían a ese límite: es un techo, no una indicación.`,
     '⚠ La fórmula no cuenta las pérdidas ni la diuresis: medir el Na después de cada bolo y luego cada 4–6 h. Si aparece poliuria, el Na puede subir de golpe.',
   ];
