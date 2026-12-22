@@ -11,8 +11,14 @@ test('GCS boundaries', () => {
   assert.equal(interpret(15).severity, 'green');
 });
 
-test('GCS labels match legacy text verbatim', () => {
-  assert.equal(interpret(8).label, 'Coma severo');
-  assert.equal(interpret(12).label, 'Coma moderado');
-  assert.equal(interpret(15).label, 'Normal o leve');
+test('GCS labels use TBI severity bands', () => {
+  assert.equal(interpret(8).label, 'TEC grave (GCS 3–8)');
+  assert.equal(interpret(12).label, 'TEC moderado (GCS 9–12)');
+  assert.equal(interpret(15).label, 'TEC leve o normal (GCS 13–15)');
+});
+
+test('GCS with a non-testable component reports no total', () => {
+  const r = interpret(9, { untestable: ['V'] });
+  assert.equal(r.scoreText, 'NT');
+  assert.equal(r.severity, 'neutral');
 });

@@ -1,0 +1,94 @@
+{
+  "id": "calc-ottawa-tobillo",
+  "title": "Ottawa tobillo y pie",
+  "hidePoints": true,
+  "showInitialResult": true,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "Reglas de Ottawa de tobillo y pie",
+    "text": "Solo si hay dolor en la zona maleolar o en el mediopié. Dar 4 pasos (dos apoyos con cada pie) cuenta aunque renguee."
+  },
+  "groups": [
+    {
+      "id": "ot-aplica",
+      "label": "Primero: ¿se puede usar la regla?",
+      "type": "multi",
+      "options": [
+        {
+          "label": "No se puede examinar bien: intoxicado, golpe en la cabeza, lesiones múltiples dolorosas, sin sensibilidad en las piernas o paraplejía",
+          "points": 1000
+        },
+        {
+          "label": "Lesión de más de 10 días o es una reconsulta",
+          "points": 1001
+        },
+        {
+          "label": "Menor de 5 años",
+          "points": 1002
+        },
+        {
+          "label": "Entre 5 y 17 años",
+          "points": 900
+        }
+      ]
+    },
+    {
+      "id": "ot-zona",
+      "label": "Dónde duele",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Zona maleolar",
+          "points": 501
+        },
+        {
+          "label": "Mediopié",
+          "points": 502
+        }
+      ]
+    },
+    {
+      "id": "ot-tobillo",
+      "label": "Tobillo: dolor óseo a la palpación",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Borde posterior o punta del maléolo lateral (6 cm distales)",
+          "points": 11
+        },
+        {
+          "label": "Borde posterior o punta del maléolo medial (6 cm distales)",
+          "points": 12
+        }
+      ]
+    },
+    {
+      "id": "ot-pie",
+      "label": "Pie: dolor óseo a la palpación",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Base del 5.º metatarsiano",
+          "points": 21
+        },
+        {
+          "label": "Hueso navicular",
+          "points": 22
+        }
+      ]
+    },
+    {
+      "id": "ot-carga",
+      "label": "Carga",
+      "type": "multi",
+      "options": [
+        {
+          "label": "No puede dar 4 pasos, ni al lesionarse ni en la guardia",
+          "points": 30
+        }
+      ]
+    }
+  ]
+}

@@ -35,7 +35,7 @@ El Libro de Guardia es un asistente de guardia: una aplicación web offline para
 | 🧮 Calculadoras | GCS, SOFA, Wells, CURB-65, PSI, HEART, NIHSS, AIR, Alvarado, MASCC y más |
 | 💊 Referencia | Drogas de emergencia con dosis |
 
-98 módulos · 26 calculadoras · 53 fármacos con dosis
+98 módulos · 34 calculadoras · 53 fármacos con dosis
 
 ---
 

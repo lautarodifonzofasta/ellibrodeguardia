@@ -15,15 +15,7 @@
   </ul>
 
   <div class="sec-hd mt-12"><div class="sec-hd-lbl">Criterios de Tokio 2018</div><div class="sec-hd-line"></div></div>
-  <div class="tbl-wrap"><table class="tbl">
-    <thead><tr><th>Grupo</th><th>Criterios</th></tr></thead>
-    <tbody>
-      <tr><td><strong>A · Inflamación sistémica</strong></td><td>Fiebre &gt;38 °C o escalofríos · leucocitos &lt;4.000 o &gt;10.000/mm³, o PCR ≥1 mg/dL</td></tr>
-      <tr><td><strong>B · Colestasis</strong></td><td>Ictericia (bilirrubina total ≥2 mg/dL) · fosfatasa alcalina, GGT, AST o ALT &gt;1,5 veces el límite normal</td></tr>
-      <tr><td><strong>C · Imagen</strong></td><td>Dilatación de la vía biliar · evidencia de la causa (cálculo, estenosis, prótesis)</td></tr>
-    </tbody>
-  </table></div>
-  <p class="mt-8"><span class="tag t-a">Sospecha</span> un criterio de A más uno de B o de C · <span class="tag t-r">Diagnóstico</span> uno de A, uno de B y uno de C.</p>
+  <div data-calculator="calc-tokio-dx"></div>
 
   <div class="sec-hd mt-12"><div class="sec-hd-lbl">Estudios</div><div class="sec-hd-line"></div></div>
   <ul class="bullets">
@@ -36,28 +28,8 @@
 </div></div></div>
 
 <div id="clg-sev" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="sec-hd"><div class="sec-hd-lbl">Grado III · grave: disfunción de al menos un órgano</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li><strong>Cardiovascular:</strong> hipotensión que requiere vasopresores</li>
-    <li><strong>Neurológica:</strong> alteración de la conciencia</li>
-    <li><strong>Respiratoria:</strong> PaO₂/FiO₂ &lt;300</li>
-    <li><strong>Renal:</strong> oliguria o creatinina &gt;2,0 mg/dL</li>
-    <li><strong>Hepática:</strong> RIN &gt;1,5</li>
-    <li><strong>Hematológica:</strong> plaquetas &lt;100.000/mm³</li>
-  </ul>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Grado II · moderada: dos o más</div><div class="sec-hd-line"></div></div>
-  <ul class="bullets">
-    <li>Leucocitos &gt;12.000 o &lt;4.000/mm³</li>
-    <li>Fiebre ≥39 °C</li>
-    <li>Edad ≥75 años</li>
-    <li>Bilirrubina total ≥5 mg/dL</li>
-    <li>Hipoalbuminemia (menos de 0,7 veces el límite inferior normal)</li>
-  </ul>
-
-  <div class="sec-hd mt-12"><div class="sec-hd-lbl">Grado I · leve</div><div class="sec-hd-line"></div></div>
-  <p>No cumple criterios de grado II ni III.</p>
-  <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Reevaluar</span>La gravedad cambia en horas. Volver a clasificar a las 24 h y ante cualquier deterioro.</div></div>
+  <div data-calculator="calc-tokio-grado"></div>
+  <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Reevaluar</span>La gravedad cambia en horas. Reevaluarla con frecuencia según la respuesta al tratamiento inicial y ante cualquier deterioro (Tokio 2018).</div></div>
 </div></div></div>
 
 <div id="clg-tto" class="tab-pane"><div class="card"><div class="card-body">
@@ -74,7 +46,7 @@
     </div></div></div>
     <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Drenaje de la vía biliar</div><div class="step-body">
       <strong>Grave (grado III):</strong> urgente, en cuanto se estabiliza; dentro de las 12 h si hay shock séptico<br>
-      <strong>Moderada (grado II):</strong> precoz, dentro de las 48–72 h<br>
+      <strong>Moderada (grado II):</strong> precoz, dentro de las 48–72 h (ESGE 2019); Tokio 2018 observó menor mortalidad drenando dentro de las 24 h<br>
       <strong>Leve (grado I):</strong> antibióticos; drenar si no mejora en 24 h, o de forma programada para resolver la causa<br>
       La CPRE es la primera opción. Si no se puede o fracasa: drenaje percutáneo transhepático
     </div></div></div>

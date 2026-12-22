@@ -1,0 +1,88 @@
+{
+  "id": "calc-cam",
+  "title": "CAM",
+  "requireAll": true,
+  "hidePoints": true,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "CAM — Confusion Assessment Method",
+    "text": "Puntuar después de una evaluación cognitiva breve (orientación, meses del año al revés, repetir dígitos); sin ella la sensibilidad cae. Delirium probable si hay 1 y 2, más 3 o 4. En la guardia, la guía SIGN 157 recomienda el 4AT."
+  },
+  "groups": [
+    {
+      "id": "cam-1",
+      "code": "1",
+      "label": "1. Inicio agudo y curso fluctuante",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 100
+        }
+      ],
+      "hint": "Sí solo si hay un cambio agudo respecto de su estado basal y además fluctúa en el día. Preguntar a la familia o a enfermería."
+    },
+    {
+      "id": "cam-2",
+      "code": "2",
+      "label": "2. Inatención",
+      "type": "single",
+      "hint": "Se distrae con facilidad o le cuesta seguir lo que se dice.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "cam-3",
+      "code": "3",
+      "label": "3. Pensamiento desorganizado",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ],
+      "hint": "Discurso divagante o irrelevante, ideas ilógicas o poco claras, cambia de tema sin motivo."
+    },
+    {
+      "id": "cam-4",
+      "code": "4",
+      "label": "4. Alteración del nivel de conciencia",
+      "type": "single",
+      "hint": "Cualquier estado distinto de alerta: vigilante, letárgico, estuporoso o en coma.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "",
+    "initialLabel": "Respondé los 4 criterios",
+    "note": ""
+  }
+}

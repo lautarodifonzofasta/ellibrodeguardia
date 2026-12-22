@@ -15,7 +15,9 @@
 //                              then the result shows "result" (initialScore,
 //                              initialLabel, note), muted
 //   "maxScore": n              show the score as "s / n"
-// interpret() may also return severity 'neutral' (no red/amber/green tint), and
+// interpret() may also return severity 'neutral' (no red/amber/green tint),
+// "scoreText" to show in place of the sum (calc-gcs: "NT" when a component is
+// not testable), and
 // "detailHtml" (trusted markup from js/calculators/, e.g. line breaks and bold)
 // instead of the plain-text "detail".
 //
@@ -147,7 +149,9 @@ export function renderScoredCalculator(container, definition, interpret) {
       resultEl.querySelector('.cr-label').textContent = listMissing
         ? `${missing.length === 1 ? 'Falta' : 'Faltan'} ${missing.length} de ${grids.length} ítems`
         : pending.initialLabel ?? '';
-      detailEl.textContent = listMissing ? missing.map(g => g.dataset.code).join(' · ') : pending.note ?? '';
+      // The note is trusted markup from the JSON (it may hold &lt; / &gt;), like the first render.
+      if (listMissing) detailEl.textContent = missing.map(g => g.dataset.code).join(' · ');
+      else detailEl.innerHTML = pending.note ?? '';
       return;
     }
     let score = 0;
@@ -165,7 +169,7 @@ export function renderScoredCalculator(container, definition, interpret) {
     resultEl.className = `calc-result ${SEVERITY_CLASS[r.severity]}`;
     // Decimal comma, like the badges (Wells: "+1,5").
     const shown = String(score).replace('.', ',');
-    if (scoreEl) scoreEl.textContent = definition.maxScore ? `${shown} / ${definition.maxScore}` : shown;
+    if (scoreEl) scoreEl.textContent = r.scoreText ?? (definition.maxScore ? `${shown} / ${definition.maxScore}` : shown);
     resultEl.querySelector('.cr-label').textContent = r.label;
     if (r.detailHtml !== undefined) detailEl.innerHTML = r.detailHtml;
     else detailEl.textContent = r.detail;
