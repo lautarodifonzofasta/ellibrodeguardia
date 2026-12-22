@@ -30,7 +30,7 @@ export function interpret(score, { untestable = [] } = {}) {
   if (score === 0) {
     severity = 'green';
     label = 'Sin déficit en la escala';
-    lines.push(LOW, LYSIS, DAPT);
+    lines.push(LOW, LYSIS, `AIT de alto riesgo o ACV menor no cardioembólico: AAS + clopidogrel dentro de las 24 h, por 21 días (ver ${ACV_LINK}).`);
   } else if (score <= 4) {
     severity = 'amber';
     label = 'ACV leve (1–4)';

@@ -60,7 +60,7 @@ test('Tokyo 2018 diagnosis: suspected A + (B or C), definite A + B + C', () => {
     const inG = id => picked.some(o => groups.find(g => g.id === id).options.includes(o));
     const [a, b, c] = ['tk-a', 'tk-b', 'tk-c'].map(inG);
     const r = run('calc-tokio-dx', picked).label;
-    assert.equal(r, a && b && c ? 'Diagnóstico definitivo de colangitis' : a && (b || c) ? 'Sospecha de colangitis' : 'No cumple criterios');
+    assert.equal(r, a && b && c ? 'Diagnóstico definitivo de colangitis' : a && (b || c) ? 'Sospecha de colangitis' : picked.length ? 'No cumple criterios' : 'Sin criterios marcados');
   }
 });
 

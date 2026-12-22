@@ -68,18 +68,25 @@ test('Burch-Wartofsky: heart-rate band starts at 99; cutoffs 25 and 45', () => {
 
 test('PSI (Fine 1997): class I rule, female adjustment, class cutoffs, hypoxemia override', () => {
   assert.equal(psi({}), null);
-  assert.equal(psi({ 'psi-edad': 50 }).score, 'I');
-  assert.equal(psi({ 'psi-edad': 51 }).score, 51);
-  assert.equal(psi({ 'psi-edad': 51, 'psi-sexo': 'f' }).score, 41);
-  assert.equal(psi({ 'psi-edad': 30, 'psi-geriatrico': true }).score, 'I'); // nursing home is not in step 1
-  const cls = age => psi({ 'psi-edad': age, 'psi-neoplasia': false, 'psi-ic': true }).label;
+  assert.equal(psi({ 'psi-edad': 50, 'psi-revisado': true }).score, 'I');
+  assert.equal(psi({ 'psi-edad': 51, 'psi-revisado': true }).score, 51);
+  assert.equal(psi({ 'psi-edad': 51, 'psi-sexo': 'f', 'psi-revisado': true }).score, 41);
+  assert.equal(psi({ 'psi-edad': 30, 'psi-geriatrico': true, 'psi-revisado': true }).score, 'I'); // nursing home is not in step 1
+  const cls = age => psi({ 'psi-edad': age, 'psi-neoplasia': false, 'psi-ic': true, 'psi-revisado': true }).label;
   assert.equal(cls(60), 'Clase II');   // 70
   assert.equal(cls(61), 'Clase III');  // 71
   assert.equal(cls(80), 'Clase III');  // 90
   assert.equal(cls(81), 'Clase IV');   // 91
   assert.equal(cls(120 - 10), 'Clase IV'); // 120
-  assert.equal(psi({ 'psi-edad': 101, 'psi-pas': true, 'psi-ic': true }).label, 'Clase V'); // 131
-  const h = psi({ 'psi-edad': 30, 'psi-o2': true });
+  assert.equal(psi({ 'psi-edad': 101, 'psi-pas': true, 'psi-ic': true, 'psi-revisado': true }).label, 'Clase V'); // 131
+  const h = psi({ 'psi-edad': 30, 'psi-o2': true, 'psi-revisado': true });
+
+// Age alone used to give "Clase I … Tratamiento ambulatorio".
+test('PSI: no low class until the review is confirmed; a high class shows at once', () => {
+  assert.equal(psi({ 'psi-edad': 30 }).label, 'Confirmá la revisión');
+  assert.equal(psi({ 'psi-edad': 60, 'psi-ic': true }).severity, 'neutral');
+  assert.equal(psi({ 'psi-edad': 101, 'psi-pas': true, 'psi-ic': true }).label, 'Clase V');
+});
   assert.equal(h.score, 'I');
   assert.match(h.lines.join(' '), /internación/);
   const d = def('calc-psi');

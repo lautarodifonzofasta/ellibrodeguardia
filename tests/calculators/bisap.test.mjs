@@ -68,6 +68,8 @@ test('BISAP: no low-risk verdict until urea/BUN and age are entered', () => {
   assert.equal(el['bisap-risk'].textContent, 'Falta urea/BUN', 'two points and a blank field: still pending');
   fill({ age: 200, urea: 40 });
   assert.equal(el['bisap-risk'].textContent, 'Falta edad', 'impossible age counts as missing');
+  fill({ urea: '0.6', age: 50 });
+  assert.match(el['bisap-risk'].textContent, /g\/L/, 'urea in g/L is not read as normal');
   fill({ urea: 40, age: 50 });
   assert.equal(el['bisap-score'].textContent, 0);
   assert.equal(el['bisap-risk'].textContent, 'Bajo riesgo · mortalidad <1%');

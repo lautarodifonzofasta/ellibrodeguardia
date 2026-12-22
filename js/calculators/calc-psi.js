@@ -22,6 +22,18 @@ const CLASSES = [
 
 /** @param {Record<string, any>} v */
 export function compute(v) {
+  const r = classify(v);
+  // A low class with nothing marked may only mean nothing was reviewed yet:
+  // it is shown once the user confirms the review (audit 22/12). A high class
+  // can only rise with more data, so it shows at once.
+  if (r && !v['psi-revisado'] && (r.score === 'I' || /^Clase (II|III)$/.test(r.label))) {
+    return { severity: 'neutral', score: '—', label: 'Confirmá la revisión',
+      lines: [`Con lo cargado da ${r.score === 'I' ? 'clase I' : r.label.toLowerCase()}. Para informar una clase baja, marcá al final «Revisé antecedentes y examen»: lo que no está marcado cuenta como ausente.`] };
+  }
+  return r;
+}
+
+function classify(v) {
   const raw = v['psi-edad'];
   if (raw === undefined || raw < 18 || raw > 110) return null;
   const age = Math.round(raw);

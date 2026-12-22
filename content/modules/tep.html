@@ -44,8 +44,8 @@
 
 <div id="tep-tto" class="tab-pane">
   <div class="tabs" style="margin-bottom:14px">
-    <div class="tab on" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-masivo')">TEP masivo</div>
-    <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Sub-masivo / Leve</div>
+    <div class="tab on" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-masivo')">Alto riesgo</div>
+    <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Riesgo intermedio / bajo</div>
   </div>
   <div id="tep-masivo" class="tab-pane on">
     <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo = paro cardíaco, shock obstructivo (PAS &lt;90 o vasopresores + hipoperfusión), o PAS &lt;90 / caída ≥40 mmHg durante más de 15 min no explicada por arritmia, hipovolemia o sepsis</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta. Empezar <span class="drug">HNF IV</span> con bolo ajustado a peso apenas se sospecha.</div></div>
@@ -53,12 +53,12 @@
       <div class="algo">
         <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Trombolisis sistémica</div><div class="step-body">
           <span class="drug">Alteplase (rtPA)</span> <span class="dose">100 mg IV en 2h</span><br>
-          O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h × 24h</span><br>
+          O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h durante 12–24 h</span> (o 1,5 millones UI en 2 h)<br>
           <strong>Contraindicaciones absolutas (ESC 2019):</strong> ACV hemorrágico o de origen desconocido, ACV isquémico &lt;6 meses, neoplasia del SNC, trauma mayor, cirugía o TEC &lt;3 semanas, diátesis hemorrágica, sangrado activo<br><strong>Relativas:</strong> AIT &lt;6 meses, anticoagulación oral, embarazo o 1.ª semana posparto, punción no compresible, RCP traumática, PAS &gt;180, hepatopatía avanzada, endocarditis, úlcera péptica activa<br>Si no se puede trombolizar: embolectomía quirúrgica o tratamiento por catéter
         </div></div></div>
-        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Al terminar la alteplasa, medir KPTT y (re)iniciar la infusión de HNF sin bolo cuando sea &lt;2× el control; ajustar a 1,5–2,5×</div></div></div>
+        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Con estreptoquinasa: suspender la HNF durante la infusión. Al terminar el trombolítico, medir KPTT y (re)iniciar la infusión de HNF sin bolo cuando sea &lt;2× el control; ajustar a 1,5–2,5×</div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Soporte hemodinámico</div><div class="step-body">
-          <span class="drug">Noradrenalina</span> <span class="dose">0,1–1 mcg/kg/min</span> si hipotensión refractaria<br>
+          <span class="drug">Noradrenalina</span> <span class="dose">0,2–1 mcg/kg/min</span> si hipotensión refractaria<br>
           Cuidado con volemización: el VD dilatado empeora si sobrecarga
         </div></div></div>
       </div>
@@ -77,7 +77,7 @@
           <strong>sPESI ≥1</strong>, disfunción del VD o troponina elevada → internar y estratificar (intermedio-bajo o intermedio-alto)
           <div class="mt-8" data-calculator="calc-spesi"></div>
         </div></div></div>
-        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Duración anticoagulación</div><div class="step-body">Factor provocador transitorio (cirugía, inmovilización): 3 meses<br>Sin factor identificado: 3–6 meses mínimo, discutir indefinida<br>Cáncer: preferir HBPM o NACO, indefinida</div></div></div>
+        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Duración anticoagulación</div><div class="step-body">Factor provocador transitorio (cirugía, inmovilización): 3 meses<br>Sin factor identificado: ≥3 meses y considerar anticoagulación extendida indefinida<br>Cáncer: HBPM los primeros 6 meses (edoxabán o rivaroxabán como alternativa, salvo cáncer digestivo), mientras el cáncer esté activo</div></div></div>
       </div>
     </div></div>
   </div>

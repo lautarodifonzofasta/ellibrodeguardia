@@ -11,7 +11,7 @@
  *      ΔNa per litre = (513 − Na) / (TBW + 1)
  *  - the 24 h limit: +10 (+8 in any 24 h with high risk of osmotic
  *    demyelination: Na ≤105, alcoholism, malnutrition, hypokalaemia, liver
- *    disease), and how much 3% would reach it by the formula, as a ceiling.
+ *    disease). No total volume: SfE 2022 advises against using the formula for it.
  * TBW = weight × 0.6 (man), 0.5 (woman), 0.5 (elderly man), 0.45 (elderly
  * woman), as in hipernatremia.html.
  * Only for hyponatraemia (Na 100–134); out-of-range inputs give no result.
@@ -26,7 +26,7 @@ export function riseFor({ na, tbw, ml }) {
 
 /**
  * @param {{ na?: number, peso?: number, act?: string, riesgo?: boolean }} v
- * @returns {{ severity: string, score: string, label: string, lines: string[], tbw: number, perBolus: number, limit: number, ceilingMl: number } | null}
+ * @returns {{ severity: string, score: string, label: string, lines: string[], tbw: number, perBolus: number, limit: number } | null}
  */
 export function compute({ na, peso, act, riesgo }) {
   const factor = Number(act);
@@ -35,15 +35,14 @@ export function compute({ na, peso, act, riesgo }) {
   const highRisk = riesgo === true || na <= 105;
   const limit = highRisk ? MAX_DELTA_24H_HIGH_RISK : MAX_DELTA_24H;
   const perBolus = riseFor({ na, tbw, ml: BOLUS_ML });
-  const ceilingMl = Math.round((limit / riseFor({ na, tbw, ml: 1000 })) * 1000);
   const r1 = perBolus.toFixed(1).replace('.', ',');
   const lines = [
     `<strong>Agua corporal total:</strong> ${tbw.toFixed(1).replace('.', ',')} L`,
-    'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa.',
-    `<strong>Síntomas graves</strong> (vómitos, convulsiones, somnolencia profunda o coma): SF 3% 150 ml IV en 20 min, hasta 3 bolos o +5 mEq/L, midiendo el Na. Si mejora, cortar el 3%.`,
-    `<strong>Moderadamente graves</strong> (náuseas, confusión, cefalea): un solo bolo de 150 ml; meta +5 mEq/L en 24 h.`,
-    `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}. Por la fórmula, unos ${ceilingMl} ml de SF 3% llegarían a ese límite: es un techo, no una indicación.`,
-    '⚠ La fórmula no cuenta las pérdidas ni la diuresis: medir el Na después de cada bolo y luego cada 4–6 h. Si aparece poliuria, el Na puede subir de golpe.',
+    'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa (salvo hiponatremia aguda, &lt;48 h, con caída &gt;10 mEq/L: un bolo).',
+    `<strong>Síntomas graves</strong> (vómitos, convulsiones, somnolencia profunda o coma): SF 3% 150 ml IV en 20 min; a los 20 min medir el Na mientras pasa el segundo bolo, sin esperar el resultado. Hasta 3 bolos o +5 mEq/L. Si mejora, cortar el 3%.`,
+    `<strong>Moderadamente graves</strong> (náuseas, confusión, cefalea): un solo bolo de SF 3% 150 ml (guía europea; la británica 2022 usa el mismo esquema que en los graves); meta +5 mEq/L en 24 h.`,
+    `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}.`,
+    '⚠ Es una estimación: no calcular el volumen total con la fórmula (no cuenta pérdidas ni diuresis). Manda el Na medido: tras los bolos, si mejoró, a las 6 y 12 h; si sigue el SF 3%, c/4 h. Con poliuria el Na puede subir de golpe.',
   ];
-  return { severity: highRisk ? 'red' : 'amber', score: `+${r1}`, label: `mEq/L por cada bolo de 150 ml (estimado)`, lines, tbw, perBolus, limit, ceilingMl };
+  return { severity: highRisk ? 'red' : 'amber', score: `+${r1}`, label: `mEq/L por cada bolo de 150 ml de SF 3% (estimado)`, lines, tbw, perBolus, limit };
 }

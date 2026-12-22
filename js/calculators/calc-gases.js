@@ -99,8 +99,8 @@ export function compute({ ph, pco2, hco3, po2 }) {
   } else if (pco2 < 35 && bicarb < 22) {
     severity = 'amber';
     kind = 'mixed';
-    label = 'pH normal con PaCO₂ y HCO₃ bajos';
-    lines.push(`HCO₃${est} ${fmt(bicarb)} mEq/L: posible trastorno mixto (acidosis metabólica + alcalosis respiratoria, como en sepsis o salicilatos). Buscar lactato y anión GAP.`);
+    label = 'pH normal con PaCO₂ baja';
+    lines.push(`HCO₃${est} ${fmt(bicarb)} mEq/L: alcalosis respiratoria crónica compensada (embarazo, hepatopatía) o trastorno mixto (acidosis metabólica + alcalosis respiratoria, como en sepsis o salicilatos). Con clínica de sepsis: lactato y anión GAP.`);
   } else {
     severity = 'green';
     kind = 'normal';
@@ -114,7 +114,7 @@ export function compute({ ph, pco2, hco3, po2 }) {
     if (severity === 'green' || severity === 'neutral') severity = 'amber';
   }
   if (measured && Math.abs(hco3 - hh(ph, pco2)) > 5) {
-    lines.push(`El HCO₃ cargado no coincide con el pH y la PaCO₂ (calculado: ${fmt(hh(ph, pco2))}). Revisá los valores, o si la muestra es venosa.`);
+    lines.push(`El HCO₃ cargado no coincide con el pH y la PaCO₂ (calculado: ${fmt(hh(ph, pco2))}). Revisá los valores, o si el HCO₃ es de otra muestra (química).`);
   }
   return { severity, label, lines, kind };
 }

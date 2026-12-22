@@ -5,7 +5,7 @@ const PROB = { '-1': '1–2,5%', 0: '1–2,5%', 1: '5–10%', 2: '11–17%', 3: 
 /** @param {number} score @returns {{severity: 'red'|'amber'|'green', label: string, detail: string}} */
 export function interpret(score) {
   const p = PROB[Math.max(-1, Math.min(5, score))];
-  if (score >= 4) return { severity: 'red', label: `Probabilidad de estreptococo ${p}`, detail: 'Test rápido y antibiótico si es positivo, o tratar empírico sin test (consenso SADI 2012). La IDSA 2012 pide confirmar, sobre todo en adultos.' };
+  if (score >= 4) return { severity: 'red', label: `Probabilidad de estreptococo ${p}`, detail: 'Test rápido y antibiótico si es positivo, o tratar empírico sin test (consenso SADI 2012). La IDSA 2012 pide test antes de tratar; en niños y adolescentes, test rápido negativo → cultivo.' };
   const pedi = 'En niños y adolescentes, si el test rápido es negativo, confirmar con cultivo.';
   if (score === 3) return { severity: 'amber', label: `Probabilidad de estreptococo ${p}`, detail: `Test rápido o cultivo; antibiótico solo si es positivo. Sin test disponible, el consenso SADI 2012 acepta tratar desde 3 criterios. ${pedi}` };
   if (score >= 2) return { severity: 'amber', label: `Probabilidad de estreptococo ${p}`, detail: `Test rápido o cultivo; antibiótico solo si es positivo. ${pedi}` };

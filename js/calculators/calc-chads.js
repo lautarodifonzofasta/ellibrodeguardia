@@ -5,5 +5,5 @@
 export function interpret(score) {
   if (score >= 2) return { severity: 'red', label: 'Anticoagulación recomendada', detail: 'Anticoagulación oral; preferir un anticoagulante directo (NACO) sobre la warfarina, salvo prótesis mecánica o estenosis mitral moderada-grave.' };
   if (score === 1) return { severity: 'amber', label: 'Considerar anticoagulación', detail: 'Decisión individual compartida con el paciente. Corregir los factores de sangrado modificables; un score de sangrado no se usa para negar la anticoagulación.' };
-  return { severity: 'green', label: 'Riesgo bajo', detail: 'El puntaje no indica anticoagular. Reevaluar el riesgo periódicamente. La aspirina no reemplaza a la anticoagulación.' };
+  return { severity: 'green', label: 'Riesgo bajo', detail: 'Solo si no tiene ninguno de los antecedentes de arriba: el puntaje no indica anticoagular. Reevaluar el riesgo periódicamente. La aspirina no reemplaza a la anticoagulación.' };
 }

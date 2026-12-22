@@ -25,7 +25,10 @@ export function calcBISAP() {
   // B — urea/BUN
   const raw = parseFloat(($('bisap-bun-val').value || '').replace(',', '.'));
   const unit = $('bisap-bun-unit').value;
-  const bun = isNaN(raw) || raw < 0 ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
+  // Below 5 mg/dL of urea (2 of BUN) the value is almost surely in g/L, as many
+  // Argentine labs report it: not scored, so it cannot read as normal.
+  const gPerL = !isNaN(raw) && raw >= 0 && raw < (unit === 'urea' ? 5 : 2);
+  const bun = isNaN(raw) || raw < 0 || gPerL ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
   const b = bun !== null && bun > 25;
   if (b) found.push(unit === 'urea' ? 'urea ' + raw + ' mg/dL' : 'BUN ' + raw + ' mg/dL');
 
@@ -54,7 +57,7 @@ export function calcBISAP() {
 
   const score = [b, i, s, a, p].filter(Boolean).length;
   const hi = score >= 3;
-  const missing = [bun === null && 'urea/BUN', isNaN(age) && 'edad'].filter(Boolean);
+  const missing = [bun === null && (gPerL ? 'urea/BUN en mg/dL (¿está en g/L? multiplicá por 100)' : 'urea/BUN'), isNaN(age) && 'edad'].filter(Boolean);
   const pending = !hi && missing.length > 0;
   const lowMort = score <= 1 ? '<1%' : '~2%';
   $('bisap-score').textContent = pending ? '—' : score;

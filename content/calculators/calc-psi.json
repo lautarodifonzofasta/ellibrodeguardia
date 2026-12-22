@@ -144,7 +144,13 @@
       "label": "Derrame pleural",
       "type": "check",
       "points": 10
+    },
+    {
+      "id": "psi-revisado",
+      "label": "Revisé antecedentes, examen físico y el laboratorio disponible: lo que no marqué está ausente",
+      "type": "check",
+      "section": "Antes del resultado"
     }
   ],
-  "placeholder": "Cargá la edad para calcular."
+  "placeholder": "Cargá la edad y revisá antecedentes, examen y laboratorio."
 }

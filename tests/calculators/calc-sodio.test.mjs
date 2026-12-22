@@ -19,7 +19,8 @@ test('rise per 150 ml bolus by Adrogué–Madias', () => {
   assert.ok(Math.abs(r.perBolus - (393 / 43) * 0.15) < 1e-9);
   assert.equal(r.score, '+1,4');
   assert.equal(r.limit, MAX_DELTA_24H);
-  assert.equal(r.ceilingMl, Math.round((10 / (393 / 43)) * 1000));
+  assert.equal(r.ceilingMl, undefined, 'no total volume (SfE 2022)');
+  assert.match(r.label, /SF 3%/);
   assert.ok(Math.abs(riseFor({ na: 120, tbw: 42, ml: 1000 }) - 393 / 43) < 1e-9);
 });
 
@@ -28,7 +29,8 @@ test('no 24 h infusion rate, bolus with sodium checks instead', () => {
   const text = compute({ na: 120, peso: 70, act: '0.6' }).lines.join(' ');
   assert.doesNotMatch(text, /ml\/h/);
   assert.match(text, /150 ml IV en 20 min/);
-  assert.match(text, /techo, no una indicación/);
+  assert.match(text, /no calcular el volumen total/);
+  assert.match(text, /sin esperar el resultado/);
 });
 
 test('high risk (checked, or Na ≤105) lowers the limit to +8', () => {

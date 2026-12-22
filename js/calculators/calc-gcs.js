@@ -7,7 +7,8 @@
 export function interpret(score, ctx = {}) {
   const nt = ctx.untestable || [];
   if (nt.length) return { severity: 'neutral', scoreText: 'NT', label: 'Total no informable', detail: `${nt.join(' y ')} no evaluable: informar por componentes (por ejemplo, E3 VNT M5).` };
-  if (score <= 8) return { severity: 'red', label: 'TEC grave (GCS 3–8)', detail: 'Considerar vía aérea definitiva (ATLS). Registrar por componentes y seguir la tendencia.' };
-  if (score <= 12) return { severity: 'amber', label: 'TEC moderado (GCS 9–12)', detail: 'Vigilancia estrecha. Una caída de 2 puntos o más es una emergencia.' };
-  return { severity: 'green', label: 'TEC leve o normal (GCS 13–15)', detail: 'GCS 15 es normal. Reevaluar si cambia el contexto clínico.' };
+  if (score <= 8) return { severity: 'red', label: 'GCS 3–8 (en TEC: grave)', detail: 'Considerar vía aérea definitiva (ATLS). Registrar por componentes y seguir la tendencia.' };
+  if (score <= 12) return { severity: 'amber', label: 'GCS 9–12 (en TEC: moderado)', detail: 'Vigilancia estrecha. Una caída de 2 puntos o más es una emergencia.' };
+  if (score <= 14) return { severity: 'amber', label: 'GCS 13–14 (en TEC: leve)', detail: 'No es normal: en TEC, GCS <15 a las 2 h indica TC (ver criterios). Reevaluar con frecuencia.' };
+  return { severity: 'green', label: 'GCS 15', detail: 'Normal. Reevaluar si cambia el contexto clínico.' };
 }

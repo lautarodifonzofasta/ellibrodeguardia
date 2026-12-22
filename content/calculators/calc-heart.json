@@ -94,11 +94,11 @@
           "points": 0
         },
         {
-          "label": "&gt;1 a &lt;3× límite normal",
+          "label": "&gt;1 a ≤3× límite normal",
           "points": 1
         },
         {
-          "label": "≥3× límite normal",
+          "label": "&gt;3× límite normal",
           "points": 2
         }
       ]

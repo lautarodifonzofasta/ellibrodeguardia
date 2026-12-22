@@ -2,7 +2,6 @@
   "id": "calc-tokio-grado",
   "title": "Tokio 2018: gravedad",
   "hidePoints": true,
-  "showInitialResult": true,
   "resettable": true,
   "intro": {
     "kind": "b",
@@ -69,5 +68,10 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "initialScore": "",
+    "initialLabel": "Marcá los criterios presentes",
+    "note": "Sin ningún criterio, es grado I solo si ya revisaste presión y vasopresores, conciencia, PaO₂/FiO₂, creatinina o diuresis, RIN, plaquetas, leucocitos, temperatura, edad, bilirrubina y albúmina."
+  }
 }
