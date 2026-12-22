@@ -216,6 +216,6 @@
   "result": {
     "initialScore": "—",
     "initialLabel": "Completá los 15 ítems",
-    "note": "0: sin déficit · 1–4: menor · 5–15: moderado · 16–20: moderado a grave · ≥21: grave"
+    "note": "0: sin déficit · 1–4: leve · 5–15: moderado · 16–20: moderado a grave · ≥21: grave"
   }
 }

@@ -27,7 +27,7 @@
       "id": "news-spo2",
       "label": "SpO₂",
       "type": "single",
-      "hint": "Escala 2 solo en la falla respiratoria hipercápnica (por ejemplo EPOC retenedor) con objetivo 88–92% indicado por un médico. En el resto, escala 1.",
+      "hint": "Escala 2 solo en la falla respiratoria hipercápnica confirmada por gases (ahora o en una internación previa), con objetivo 88–92% indicado por un médico y asentado. En el resto, escala 1.",
       "options": [
         { "label": "Escala 1 · ≥96%", "points": 0 },
         { "label": "Escala 1 · 94–95%", "points": 1 },

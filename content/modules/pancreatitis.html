@@ -46,7 +46,7 @@
     <div class="cl cl-b"><div class="cl-ico">🧮</div><div class="cl-body"><span class="cl-title">BISAP — predicción de mortalidad hospitalaria</span>Usar datos de las primeras 24 h del ingreso. Un punto por criterio.</div></div>
 
     <div class="bisap-row">
-      <label for="bisap-bun-val"><span class="bisap-lt">B</span><span>Urea / BUN elevado<span class="bisap-sub">Urea &gt;53 mg/dL equivale a BUN &gt;25 mg/dL</span></span></label>
+      <label for="bisap-bun-val"><span class="bisap-lt">B</span><span>Urea / BUN elevado<span class="bisap-sub">Urea &gt;53,5 mg/dL equivale a BUN &gt;25 mg/dL</span></span></label>
       <div class="bisap-num">
         <input type="number" id="bisap-bun-val" inputmode="decimal" min="0" placeholder="mg/dL" oninput="calcBISAP()">
         <select id="bisap-bun-unit" onchange="calcBISAP()" aria-label="Unidad">
@@ -85,9 +85,9 @@
     </div>
 
     <div class="bisap-out" id="bisap-out">
-      <div class="bisap-score"><span id="bisap-score">0</span><span style="font-size:.45em;opacity:.6"> / 5</span></div>
-      <div class="bisap-risk" id="bisap-risk">Bajo riesgo · mortalidad &lt;2%</div>
-      <div class="bisap-note" id="bisap-line">BISAP 0/5 — bajo riesgo (mortalidad &lt;2%).</div>
+      <div class="bisap-score"><span id="bisap-score">—</span><span style="font-size:.45em;opacity:.6"> / 5</span></div>
+      <div class="bisap-risk" id="bisap-risk">Falta urea/BUN y edad</div>
+      <div class="bisap-note" id="bisap-line">BISAP incompleto: falta urea/BUN y edad.</div>
       <div class="bisap-btns">
         <button type="button" onclick="copyBISAP(this)">Copiar para la evolución</button>
         <button type="button" onclick="resetBISAP()">Limpiar</button>
@@ -97,8 +97,8 @@
     <div class="tbl-wrap mt-12"><table class="tbl">
       <thead><tr><th>BISAP</th><th>Mortalidad</th><th>Conducta orientativa</th></tr></thead>
       <tbody>
-        <tr><td><strong>0–2</strong></td><td>&lt;2%</td><td>Sala general; reevaluar a las 24–48 h</td></tr>
-        <tr><td><strong>≥3</strong></td><td>&gt;15% (≥20% con 5 puntos)</td><td>Monitoreo estrecho; considerar UTI</td></tr>
+        <tr><td><strong>0–2</strong></td><td>&lt;1% (0–1) · ~2% (2)</td><td>Sala general; reevaluar a las 24–48 h</td></tr>
+        <tr><td><strong>≥3</strong></td><td>5–20% (sube con cada punto)</td><td>Monitoreo estrecho; considerar UTI</td></tr>
       </tbody>
     </table></div>
 

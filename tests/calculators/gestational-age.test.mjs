@@ -19,10 +19,25 @@ test('computes weeks/days from FUM, same as legacy calcEG()', () => {
   assert.equal(r.half, '→ Segunda mitad del embarazo');
 });
 
-test('rejects a future FUM and one further back than a full-term pregnancy', () => {
+test('rejects a future FUM, one past 45 weeks and impossible dates', () => {
   const now = new Date(2026, 5, 15, 12);
-  assert.deepEqual(compute('2026-07-01', now), { error: 'Fecha inválida' }); // future
-  assert.deepEqual(compute('2020-01-01', now), { error: 'Fecha inválida' }); // >294 days
+  assert.deepEqual(compute('2026-07-01', now), { error: 'La FUM no puede ser posterior a hoy' });
+  assert.deepEqual(compute('2020-01-01', now), { error: 'Fecha inválida (más de 45 semanas)' });
+  assert.deepEqual(compute('2026-02-30', now), { error: 'Fecha inválida' }, 'no roll-over to March');
+  assert.deepEqual(compute('2026-13-01', now), { error: 'Fecha inválida' });
+});
+
+// 42+1 used to read "Fecha inválida", which hid the case that needs action.
+test('post-term from 42+0 to 45+0 weeks, with the due date', () => {
+  const now = new Date(2026, 5, 15, 12);
+  const r = compute(daysBefore(now, 42 * 7 + 1), now);
+  assert.equal(r.postTerm, true);
+  assert.deepEqual([r.weeks, r.days], [42, 1]);
+  assert.equal(compute(daysBefore(now, 41 * 7 + 6), now).postTerm, false);
+  assert.equal(compute(daysBefore(now, 315), now).weeks, 45);
+  assert.ok(compute(daysBefore(now, 316), now).error);
+  assert.equal(compute('2026-01-01', now).dueDate, '08/10/2026', 'FUM + 280 days');
+  assert.equal(compute('2027-05-24', new Date(2027, 5, 1)).dueDate, '28/02/2028');
 });
 
 test('empty input asks for FUM instead of computing', () => {

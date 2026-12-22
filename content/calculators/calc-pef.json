@@ -22,5 +22,5 @@
     { "id": "age", "label": "Edad", "unit": "años", "type": "number", "min": 15, "max": 85, "step": 1 },
     { "id": "height", "label": "Talla", "unit": "cm", "type": "number", "min": 120, "max": 220, "step": 1 }
   ],
-  "placeholder": "Cargá el PEF medido y el mejor valor personal, o edad y talla para estimar el predicho."
+  "placeholder": "Cargá el PEF medido (30–900 L/min) y el mejor valor personal (100–900), o sexo, edad (15–85 años) y talla en cm para estimar el predicho."
 }

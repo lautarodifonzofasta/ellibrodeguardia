@@ -39,7 +39,8 @@
           "points": 1,
           "badge": "+1"
         }
-      ]
+      ],
+      "optional": true
     },
     {
       "id": "chads-edad",
@@ -64,8 +65,9 @@
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
+    "initialScore": "—",
+    "initialLabel": "Marcá los antecedentes y elegí la edad",
     "note": "0: el puntaje no indica anticoagular · 1: considerar · ≥2: recomendada"
-  }
+  },
+  "requireAll": true
 }

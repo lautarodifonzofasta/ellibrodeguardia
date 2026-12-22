@@ -5,13 +5,20 @@ import { interpret } from '../../js/calculators/calc-tac-craneo.js';
 
 const definition = JSON.parse(readFileSync(new URL('../../content/calculators/calc-tac-craneo.json', import.meta.url), 'utf8'));
 
-// The author's spec (Regla Canadiense de TAC de cráneo), verbatim: which
-// logic group each criterion belongs to, in evaluation order.
+// The author's spec (Regla Canadiense de TAC de cráneo), with the audit of
+// 22/12: every exclusion of Stiell 2001 (not only the first three), ">30 min"
+// and ">90 cm" as in the paper. Which logic group each criterion belongs to,
+// in evaluation order.
 const SPEC_GROUPS = [
   ['excluye', [
     'Anticoagulado o con trastorno de la coagulación',
     'Convulsión después del trauma',
-    'GCS <13 en cualquier momento',
+    'GCS <13 en la evaluación inicial',
+    'Déficit neurológico focal agudo',
+    'Lesión penetrante o fractura con hundimiento evidente',
+    'Trauma mayor con signos vitales inestables',
+    'Sin trauma claro como evento primario (convulsión o síncope que causó la caída)',
+    'Reconsulta por el mismo trauma, embarazo, o trauma de más de 24 h',
   ]],
   ['pediatrico', [
     'Menor de 16 años',
@@ -24,8 +31,8 @@ const SPEC_GROUPS = [
     'Edad ≥65 años',
   ]],
   ['medio', [
-    'Amnesia retrógrada ≥30 minutos antes del impacto',
-    'Mecanismo peligroso: peatón atropellado, eyección del vehículo o caída de >1 m o 5 escalones',
+    'Amnesia retrógrada de más de 30 minutos antes del impacto',
+    'Mecanismo peligroso: peatón atropellado, eyección del vehículo o caída de más de 90 cm o 5 escalones',
   ]],
 ];
 const ORDER = SPEC_GROUPS.map(([g]) => g);
@@ -33,18 +40,18 @@ const GROUP_OF = new Map(SPEC_GROUPS.flatMap(([g, labels]) => labels.map(l => [l
 
 // Result table from the spec, verbatim ("Rojo/Ámbar/Neutro" → severity).
 const EXPECTED = {
-  excluye: { severity: 'red', label: 'La regla no aplica → TAC indicada', detail: 'Anticoagulación, convulsión post-trauma o GCS <13 excluyen la regla canadiense. Estos pacientes requieren TAC.' },
+  excluye: { severity: 'red', label: 'La regla no aplica', detail: 'Decidí la TAC por criterio clínico, no por esta regla. Con anticoagulación, convulsión, GCS <13, déficit focal o fractura evidente, la TAC está indicada (NICE).' },
   pediatrico: { severity: 'amber', label: 'La regla no aplica en menores de 16 años', detail: 'Usá los criterios PECARN para decidir la TAC en pediatría.' },
   alto: { severity: 'red', label: 'TAC indicada: alto riesgo', detail: 'Riesgo de requerir intervención neuroquirúrgica. TAC de cerebro sin contraste.' },
   medio: { severity: 'amber', label: 'TAC indicada: riesgo medio', detail: 'Riesgo de lesión cerebral visible en la TAC. TAC de cerebro sin contraste.' },
-  ninguno: { severity: 'neutral', label: 'Sin criterios marcados', detail: 'Si realmente no hay ninguno, la regla indica que no requiere TAC. Confirmá que el paciente cumple las condiciones de aplicación.' },
+  ninguno: { severity: 'neutral', label: 'Sin criterios marcados', detail: 'Si no hay ninguno y el paciente cumple la inclusión (GCS 13–15 con pérdida de conciencia, amnesia o desorientación presenciadas), la regla indica que no requiere TAC. Antes de las 2 h con GCS <15: observar y reevaluar.' },
 };
 
 const options = definition.groups.flatMap(g => g.options);
 
 test('JSON: headings, labels and order match the spec verbatim', () => {
   assert.deepEqual(definition.groups.map(g => g.label), [
-    'Primero: ¿se puede usar la regla?',
+    'Primero: ¿se puede usar la regla? (marcá si hay alguna exclusión)',
     'Alto riesgo: intervención neuroquirúrgica',
     'Riesgo medio: lesión visible en TAC',
   ]);
@@ -70,8 +77,8 @@ test('points tiers never overflow into the next group', () => {
   assert.deepEqual(ORDER.map(g => pointsOf(g)[0]), [1000, 100, 10, 1]);
 });
 
-test('every one of the 2^11 combinations shows the first matching group, in spec order', () => {
-  assert.equal(options.length, 11);
+test('every one of the 2^16 combinations shows the first matching group, in spec order', () => {
+  assert.equal(options.length, 16);
   for (let mask = 0; mask < 2 ** options.length; mask++) {
     const marked = options.filter((_, i) => mask & (1 << i));
     const score = marked.reduce((sum, o) => sum + o.points, 0);

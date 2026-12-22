@@ -1,11 +1,10 @@
 // Hash-based router — the one genuinely new capability versus the legacy
 // nav()/navId() (which just swapped innerHTML with no URL/history at all):
 // every view now has a real, deep-linkable, back-button-friendly URL.
-import { renderScoredCalculator, renderInputCalculator } from './calculators/engine.js';
+import { renderScoredCalculator } from './calculators/engine.js';
 import { SCORED_CALCULATORS, FORM_CALCULATORS } from './calculators/index.js';
 import { renderFormCalculator } from './calculators/form-engine.js';
 import { mountAssist } from './assist/view.js';
-import { compute as computeSodio } from './calculators/calc-sodio.js';
 import { renderDrugReference } from './drugs.js';
 import { renderRcp } from './rcp/ui.js';
 import { setActiveSidebarItem } from './sidebar.js';
@@ -123,10 +122,8 @@ async function render(id, container) {
     const def = await fetchJson(`content/calculators/${id}.json`);
     if (def.groups) {
       renderScoredCalculator(container, def, SCORED_CALCULATORS[id]);
-    } else if (FORM_CALCULATORS[id]) {
-      renderFormCalculator(container, def, FORM_CALCULATORS[id]);
     } else {
-      renderInputCalculator(container, def, computeSodio);
+      renderFormCalculator(container, def, FORM_CALCULATORS[id]);
     }
     addViewHeader(container, m);
     return;

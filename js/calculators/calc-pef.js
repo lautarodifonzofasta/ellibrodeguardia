@@ -35,7 +35,9 @@ const ADMIT_ANYWAY = 'Si el PEF al ingreso fue &lt;25%, internar igual (GINA).';
  * @returns {{severity: string, score: string, label: string, lines: string[], percent: number, reference: number, source: 'best'|'predicted'} | null}
  */
 export function compute({ pef, best, sex, age, height, moment }) {
-  if (!(pef > 0)) return null;
+  // Plausible adult ranges: a personal best of 5 L/min used to give "5000%".
+  if (!(pef >= 30 && pef <= 900)) return null;
+  if (best !== undefined && !(best >= 100 && best <= 900)) return null;
   let reference;
   let source;
   if (best > 0) {
@@ -59,7 +61,7 @@ export function compute({ pef, best, sex, age, height, moment }) {
     if (percent > 60) {
       severity = 'green';
       label = 'A la hora: alta posible';
-      lines.push('Con mejoría sostenida y SpO₂ >94% al aire. Dar el plan de alta completo.', ADMIT_ANYWAY);
+      lines.push('Con mejoría sostenida y SpO₂ >94% al aire. Dar el plan de alta completo. Corte de GINA; la BTS pide >75% para el alta.', ADMIT_ANYWAY);
     } else if (percent >= 40) {
       severity = 'amber';
       label = 'A la hora: respuesta incompleta';
@@ -79,6 +81,7 @@ export function compute({ pef, best, sex, age, height, moment }) {
     lines.push(percent < 25
       ? 'Menos de 25% antes de tratar: internación recomendada.'
       : 'PEF ≤50%. Salbutamol + ipratropio + corticoide sin demora.');
+    if (percent < 33) lines.push('Menos de 33%: crisis con riesgo vital según la BTS.');
   }
   lines.push(refLine);
   return { severity, score: `${percent}%`, label, lines, percent, reference, source };

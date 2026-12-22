@@ -35,6 +35,7 @@ import { interpret as cisne } from './calc-cisne.js';
 import { interpret as spesi } from './calc-spesi.js';
 import { interpret as bwps } from './calc-bwps.js';
 import { compute as psi } from './calc-psi.js';
+import { compute as sodio } from './calc-sodio.js';
 import { interpret as scorten } from './calc-scorten.js';
 import { interpret as mcisaac } from './calc-mcisaac.js';
 import { interpret as ottawaTobillo } from './calc-ottawa-tobillo.js';
@@ -81,4 +82,5 @@ export const FORM_CALCULATORS = {
   'calc-pef': pef,
   'calc-gases': gases,
   'calc-psi': psi,
+  'calc-sodio': sodio,
 };
