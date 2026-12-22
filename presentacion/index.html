@@ -27,6 +27,8 @@
 <link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="libro/libro.json" as="fetch" crossorigin>
 <link rel="modulepreload" href="libro.js">
+<link rel="manifest" href="../manifest.json">
+<noscript><style>.para{display:none}</style></noscript>
 <link rel="stylesheet" href="pagina.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -52,6 +54,7 @@
   </div>
   <div class="titulo" id="titulo">
     <h1><span class="t1">Lo que <span>tu guardia</span></span> <span class="t2">necesita<i></i></span></h1>
+    <p class="para">Guía clínica para médicos que hacen guardia</p>
     <div class="ancha">
       <p>Una guía clínica de consulta rápida para médicos que hacen guardia. En tu teléfono, también sin señal.</p>
       <a class="btn" href="../" data-cta="portada">Abrir la app</a>
@@ -67,21 +70,20 @@
 <!-- los señaladores del libro: el índice de lo nuevo -->
 <nav class="indice" aria-labelledby="indice-t">
   <h2 id="indice-t"><b><span data-nuevos>34</span> módulos nuevos.</b> Tocá uno y se abre.</h2>
-  <ul id="senaladores"><li><button type="button" data-i="2" data-id="dengue">Dengue</button></li><li><button type="button" data-i="3" data-id="hantavirus">Hantavirus</button></li><li><button type="button" data-i="4" data-id="sifilis">Sífilis</button></li><li><button type="button" data-i="5" data-id="embarazo-ectopico">Embarazo ectópico</button></li><li><button type="button" data-i="6" data-id="neutropenia-febril">Neutropenia febril</button></li><li><button type="button" data-i="7" data-id="isquemia-mesenterica">Isquemia mesentérica</button></li><li><button type="button" data-i="8" data-id="hipokalemia">Hipokalemia</button></li><li><button type="button" data-i="9" data-id="hipernatremia">Hipernatremia</button></li><li><button type="button" data-i="10" data-id="apendicitis">Apendicitis</button></li><li><button type="button" data-i="11" data-id="diverticulitis">Diverticulitis</button></li><li><button type="button" data-i="12" data-id="colangitis">Colangitis</button></li><li><button type="button" data-i="13" data-id="leptospirosis">Leptospirosis</button></li><li><button type="button" data-i="14" data-id="brucelosis">Brucelosis</button></li><li><button type="button" data-i="15" data-id="triquinosis">Triquinosis</button></li><li><button type="button" data-i="16" data-id="psitacosis">Psitacosis</button></li><li><button type="button" data-i="17" data-id="escabiosis">Sarna y pediculosis</button></li><li><button type="button" data-i="18" data-id="torsion-ovario">Torsión de ovario</button></li><li><button type="button" data-i="19" data-id="urticaria">Urticaria y angioedema</button></li><li><button type="button" data-i="20" data-id="aneurisma-aorta">Aneurisma de aorta abdominal</button></li><li><button type="button" data-i="21" data-id="perforacion-visceral">Úlcera perforada</button></li><li><button type="button" data-i="22" data-id="oclusion-intestinal">Oclusión intestinal</button></li><li><button type="button" data-i="23" data-id="hernia-complicada">Hernia atascada</button></li><li><button type="button" data-i="24" data-id="fha">Fiebre hem. argentina</button></li><li><button type="button" data-i="25" data-id="arbovirosis">Chikungunya y Zika</button></li><li><button type="button" data-i="26" data-id="fiebre-regional">Síndrome febril</button></li><li><button type="button" data-i="27" data-id="dermatologia">Erupción cutánea</button></li><li><button type="button" data-i="28" data-id="farmacodermias">Farmacodermias</button></li><li><button type="button" data-i="29" data-id="prurito">Prurito</button></li><li><button type="button" data-i="30" data-id="calcio">Hipo e hipercalcemia</button></li><li><button type="button" data-i="31" data-id="magnesio-fosforo">Magnesio y fósforo</button></li><li><button type="button" data-i="32" data-id="medio-interno">Ionograma alterado</button></li><li><button type="button" data-i="33" data-id="abdomen-ginecologico">Abdomen ginecológico</button></li><li><button type="button" data-i="34" data-id="abdomen-hemorragico">Hemoperitoneo ginecológico</button></li><li><button type="button" data-i="35" data-id="abdomen-obstetrico">Abdomen en la embarazada</button></li></ul>
+  <ul id="senaladores"><li><button type="button" data-i="2" data-id="dengue">Dengue</button></li><li><button type="button" data-i="3" data-id="hantavirus">Hantavirus</button></li><li><button type="button" data-i="4" data-id="sifilis">Sífilis</button></li><li><button type="button" data-i="5" data-id="embarazo-ectopico">Embarazo ectópico</button></li><li><button type="button" data-i="6" data-id="neutropenia-febril">Neutropenia febril</button></li><li><button type="button" data-i="7" data-id="isquemia-mesenterica">Isquemia mesentérica</button></li><li><button type="button" data-i="8" data-id="hipokalemia">Hipokalemia</button></li><li><button type="button" data-i="9" data-id="hipernatremia">Hipernatremia</button></li><li><button type="button" data-i="10" data-id="apendicitis">Apendicitis</button></li><li><button type="button" data-i="11" data-id="diverticulitis">Diverticulitis</button></li><li><button type="button" data-i="12" data-id="colangitis">Colangitis</button></li><li><button type="button" data-i="13" data-id="leptospirosis">Leptospirosis</button></li><li><button type="button" data-i="14" data-id="brucelosis">Brucelosis</button></li><li><button type="button" data-i="15" data-id="triquinosis">Triquinosis</button></li><li><button type="button" data-i="16" data-id="psitacosis">Psitacosis</button></li><li><button type="button" data-i="17" data-id="escabiosis">Sarna y pediculosis</button></li><li><button type="button" data-i="18" data-id="torsion-ovario">Torsión de ovario</button></li><li><button type="button" data-i="19" data-id="urticaria">Urticaria y angioedema</button></li><li><button type="button" data-i="20" data-id="aneurisma-aorta">Aneurisma de aorta abdominal</button></li><li><button type="button" data-i="21" data-id="perforacion-visceral">Úlcera perforada</button></li><li><button type="button" data-i="22" data-id="oclusion-intestinal">Oclusión intestinal</button></li><li><button type="button" data-i="23" data-id="hernia-complicada">Hernia atascada</button></li><li><button type="button" data-i="24" data-id="fha">Fiebre hem. argentina</button></li><li><button type="button" data-i="25" data-id="arbovirosis">Chikungunya y Zika</button></li><li><button type="button" data-i="26" data-id="fiebre-regional">Síndrome febril inespecífico</button></li><li><button type="button" data-i="27" data-id="dermatologia">Erupción cutánea</button></li><li><button type="button" data-i="28" data-id="farmacodermias">Farmacodermias</button></li><li><button type="button" data-i="29" data-id="prurito">Prurito</button></li><li><button type="button" data-i="30" data-id="calcio">Hipo e hipercalcemia</button></li><li><button type="button" data-i="31" data-id="magnesio-fosforo">Magnesio y fósforo</button></li><li><button type="button" data-i="32" data-id="medio-interno">Ionograma alterado</button></li><li><button type="button" data-i="33" data-id="abdomen-ginecologico">Abdomen ginecológico</button></li><li><button type="button" data-i="34" data-id="abdomen-hemorragico">Hemoperitoneo ginecológico</button></li><li><button type="button" data-i="35" data-id="abdomen-obstetrico">Abdomen en la embarazada</button></li></ul>
 </nav>
 
 <section class="que" data-hora="04:20">
-  <p class="scrub" id="scrub">El paciente ya está adelante tuyo y no hay tiempo de abrir un libro. El Libro de Guardia te lleva del síntoma a la conducta: qué descartar primero, qué pedir, qué indicar y a qué dosis.</p>
+  <p class="scrub" id="scrub">Tenés al paciente adelante y no hay tiempo de abrir un libro. El Libro de Guardia te lleva del síntoma a la conducta: qué descartar primero, qué pedir, qué indicar y a qué dosis.</p>
   <p class="quien">Para médicos y profesionales de la salud que hacen guardia en Argentina.</p>
-  <a class="btn" href="../" data-cta="que">Abrir la app</a>
 </section>
 
 <section class="sec" data-hora="04:40">
   <div class="cont dos">
     <div>
       <p class="hora"><span>04:40</span> Entra una fiebre con plaquetas bajas</p>
-      <h2 class="grande">Escribís el síntoma.</h2>
-      <p class="lead">Este es el buscador de la app. Escribí lo que tiene tu paciente, como lo dirías en el pase.</p>
+      <h2 class="grande">Escribís el síntoma</h2>
+      <p class="lead">Escribí el síntoma en dos o tres palabras, como lo dice el paciente. Es el mismo buscador de la app.</p>
     </div>
     <div class="busca" id="busca">
       <form class="busca-caja" role="search">
@@ -98,13 +100,13 @@
   <div class="cont dos">
     <div>
       <p class="hora"><span>05:20</span> Paro en la cama 4</p>
-      <h2 class="grande">Te lleva el ritmo.</h2>
-      <p class="lead">El Asistente de RCP cronometra los ciclos de dos minutos, avisa cuándo evaluar el ritmo, cuenta las descargas y lleva el reloj de la adrenalina. Sigue AHA 2025.</p>
+      <h2 class="grande">Te lleva el ritmo</h2>
+      <p class="lead">El Asistente de RCP es para el paro del adulto y sigue AHA 2025. Cronometra los ciclos de dos minutos, avisa cuándo evaluar el ritmo, cuenta las descargas y lleva el reloj de la adrenalina.</p>
       <a class="enlace" href="../#rcp-asistente" data-cta="rcp">Abrir el Asistente de RCP</a>
     </div>
     <div class="tel-foto" id="tel-foto">
       <img src="libro/rcp.webp" width="1280" height="2000" loading="lazy" alt="">
-      <video id="rcp-video" muted loop playsinline preload="none" poster="libro/rcp-espera.webp" width="586" height="1268" aria-label="Asistente de RCP en uso: a los dos minutos pide detener las compresiones y evaluar el ritmo"><source src="libro/rcp.mp4" type="video/mp4"></video>
+      <video id="rcp-video" muted loop playsinline preload="none" poster="libro/rcp-espera.webp" width="586" height="1268" aria-label="Asistente de RCP en uso, en el segundo ciclo: a los dos minutos pide detener las compresiones y evaluar el ritmo"><source src="libro/rcp.mp4" type="video/mp4"></video>
     </div>
   </div>
 </section>
@@ -113,8 +115,8 @@
   <div class="cont dos">
     <div>
       <p class="hora"><span>05:40</span> Neumonía en la cama 9</p>
-      <h2 class="grande">Hace la cuenta.</h2>
-      <p class="lead">Esta es la CURB-65 de la app. Tocá los criterios que tiene el paciente. También están Glasgow, NIHSS, NEWS2, Wells y más.</p>
+      <h2 class="grande">Hace la cuenta</h2>
+      <p class="lead">Tocá los criterios que tiene el paciente y sale la CURB-65. En la app también están Glasgow, NIHSS, NEWS2, Wells y más.</p>
     </div>
     <form class="curb" id="curb" data-in>
       <label class="op" for="curb-c"><input type="checkbox" id="curb-c"><span class="caja"></span><span class="tx"><b>C</b>onfusión de nueva aparición</span><span class="mas">+1</span></label>
@@ -123,7 +125,6 @@
       <label class="op" for="curb-b"><input type="checkbox" id="curb-b"><span class="caja"></span><span class="tx"><b>B</b>P: PAS &lt;90 o PAD ≤60 mmHg</span><span class="mas">+1</span></label>
       <label class="op" for="curb-65"><input type="checkbox" id="curb-65"><span class="caja"></span><span class="tx">Edad ≥<b>65</b> años</span><span class="mas">+1</span></label>
       <output class="res" id="curb-res" for="curb-c curb-u curb-r curb-b curb-65" aria-live="polite"><span class="num" id="curb-num">0</span><span><b id="curb-rot">Seleccioná los criterios presentes</b><span id="curb-det">1 punto por cada criterio.</span></span></output>
-      <p class="pie">0–1: ambulatorio · 2: internación en sala · 3–5: UCI</p>
     </form>
   </div>
 </section>
@@ -131,7 +132,7 @@
 <section class="sec mod" data-hora="06:10">
   <div class="cont">
     <p class="hora"><span>06:10</span> Y sigue entrando gente</p>
-    <h2 class="grande">Lo que entre por la puerta.</h2>
+    <h2 class="grande">Lo de siempre y lo raro</h2>
   </div>
   <div class="cinta" id="cinta">
     <ul class="fila" data-v="-1"><li>Dolor torácico</li><li>ACV</li><li>Sepsis</li><li>Anafilaxia</li><li>Shock</li><li>Politrauma</li><li>Síncope</li><li>TEP</li></ul>
@@ -144,31 +145,31 @@
       <li><b data-n="20" data-cifra="calculadoras">20</b><span>calculadoras</span></li>
       <li><b data-n="53" data-cifra="farmacos">53</b><span>fármacos con dosis</span></li>
     </ul>
-    <p class="cifras-pie">En noviembre los módulos eran 64.</p>
+    <p class="cifras-pie">En noviembre de 2026 los módulos eran 64.</p>
   </div>
 </section>
 
 <section class="sec" data-hora="06:25">
   <div class="cont">
     <p class="hora"><span>06:25</span> Una picadura de abeja en el box 2</p>
-    <h2 class="grande">Miralo por dentro.</h2>
+    <h2 class="grande">Miralo por dentro</h2>
     <p class="lead">Tocá un módulo. Es el contenido de la app, tal cual lo vas a leer en la guardia.</p>
     <div class="acord" id="acord">
       <div class="mdl" data-mod="anafilaxia">
         <h3><button type="button" class="mdl-btn" id="mdl-b-anafilaxia" aria-expanded="false" aria-controls="mdl-p-anafilaxia"><span>Anafilaxia</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
         <div class="mdl-panel" id="mdl-p-anafilaxia" role="region" aria-labelledby="mdl-b-anafilaxia"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#anafilaxia" data-cta="modulo-anafilaxia">Abrir Anafilaxia en la app</a></div></div></div>
       </div>
+      <div class="mdl" data-mod="neutropenia-febril">
+        <h3><button type="button" class="mdl-btn" id="mdl-b-neutropenia-febril" aria-expanded="false" aria-controls="mdl-p-neutropenia-febril"><span>Neutropenia febril</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
+        <div class="mdl-panel" id="mdl-p-neutropenia-febril" role="region" aria-labelledby="mdl-b-neutropenia-febril"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#neutropenia-febril" data-cta="modulo-neutropenia-febril">Abrir Neutropenia febril en la app</a></div></div></div>
+      </div>
+      <div class="mdl" data-mod="embarazo-ectopico">
+        <h3><button type="button" class="mdl-btn" id="mdl-b-embarazo-ectopico" aria-expanded="false" aria-controls="mdl-p-embarazo-ectopico"><span>Embarazo ectópico</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
+        <div class="mdl-panel" id="mdl-p-embarazo-ectopico" role="region" aria-labelledby="mdl-b-embarazo-ectopico"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#embarazo-ectopico" data-cta="modulo-embarazo-ectopico">Abrir Embarazo ectópico en la app</a></div></div></div>
+      </div>
       <div class="mdl" data-mod="dengue">
         <h3><button type="button" class="mdl-btn" id="mdl-b-dengue" aria-expanded="false" aria-controls="mdl-p-dengue"><span>Dengue</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
         <div class="mdl-panel" id="mdl-p-dengue" role="region" aria-labelledby="mdl-b-dengue"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#dengue" data-cta="modulo-dengue">Abrir Dengue en la app</a></div></div></div>
-      </div>
-      <div class="mdl" data-mod="hiperkalemia">
-        <h3><button type="button" class="mdl-btn" id="mdl-b-hiperkalemia" aria-expanded="false" aria-controls="mdl-p-hiperkalemia"><span>Hiperkalemia</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
-        <div class="mdl-panel" id="mdl-p-hiperkalemia" role="region" aria-labelledby="mdl-b-hiperkalemia"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#hiperkalemia" data-cta="modulo-hiperkalemia">Abrir Hiperkalemia en la app</a></div></div></div>
-      </div>
-      <div class="mdl" data-mod="convulsiones">
-        <h3><button type="button" class="mdl-btn" id="mdl-b-convulsiones" aria-expanded="false" aria-controls="mdl-p-convulsiones"><span>Convulsiones / Status</span><i class="mdl-mas" aria-hidden="true"></i></button></h3>
-        <div class="mdl-panel" id="mdl-p-convulsiones" role="region" aria-labelledby="mdl-b-convulsiones"><div class="mdl-in"><div class="vista"><div class="vista-in"></div><a class="vista-mas" href="../#convulsiones" data-cta="modulo-convulsiones">Abrir Convulsiones / Status en la app</a></div></div></div>
       </div>
     </div>
   </div>
@@ -178,8 +179,9 @@
   <div class="cont dos">
     <div>
       <p class="hora"><span>06:50</span> Interconsulta en el subsuelo</p>
-      <h2 class="grande">En el subsuelo también.</h2>
-      <p class="lead">Una vez que la abriste, queda guardada en el teléfono. Funciona sin señal y sin wifi.</p>
+      <h2 class="grande">En el subsuelo también</h2>
+      <p class="lead">Instalala y abrila una vez con señal: queda guardada en el teléfono. Desde ahí funciona sin señal y sin wifi.</p>
+      <a class="enlace" href="#instalar">Cómo instalarla</a>
     </div>
     <div class="asc" id="asc" aria-hidden="true">
       <div class="asc-arriba">
@@ -198,7 +200,7 @@
 <section class="sec guias" data-hora="07:30">
   <div class="cont">
     <p class="hora"><span>07:30</span> ¿Y esto de dónde sale?</p>
-    <h2 class="grande">La biblioteca, en un libro.</h2>
+    <h2 class="grande">La biblioteca, en un libro</h2>
     <p class="lead">Los módulos se arman sobre guías argentinas e internacionales. Estas son algunas.</p>
     <div class="biblio" id="biblio">
       <ul class="estante">
@@ -210,9 +212,9 @@
       </ul>
       <ul class="estante">
         <li class="libro n" style="--h:88%"><b>ACOG</b><em>Ginecología</em></li>
-        <li class="libro r" style="--h:84%;--w:1.1"><b>ESGE 2026</b><em>HDA</em></li>
+        <li class="libro r largo" style="--h:97%;--w:1.1"><b>ESGE 2026</b><em>Úlcera sangrante</em></li>
         <li class="libro h" style="--h:93%"><b>OPS</b><em>Arbovirosis</em></li>
-        <li class="libro g" style="--h:97%;--w:1.15"><b>IAP 2025</b><em>Pancreatitis</em></li>
+        <li class="libro g" style="--h:88%;--w:1.1"><b>IAP 2025</b><em>Pancreatitis</em></li>
         <li class="libro v" style="--h:91%"><b>Min. Salud</b><em>Dengue</em></li>
       </ul>
     </div>
@@ -230,9 +232,9 @@
   </div></div>
   <div class="cont fin">
     <p class="hora"><span>08:00</span> Termina la guardia</p>
-    <h2 class="grande">Llevalo a tu próxima guardia.</h2>
+    <h2 class="grande">Llevalo a tu próxima guardia</h2>
     <a class="btn" href="../" data-cta="cierre">Abrir la app</a>
-    <p class="instalar"><strong>Para instalarla,</strong> abrila en Safari o en Chrome. En iPhone: Compartir y «Agregar a inicio». En Android: menú ⋮ e «Instalar app».</p>
+    <p class="instalar" id="instalar"><strong>Para instalarla,</strong> tocá «Abrir la app» desde Safari o Chrome, no adentro de Instagram. Con la app abierta: en iPhone, Compartir y «Agregar a inicio»; en Android, menú ⋮ y «Agregar a la pantalla principal».</p>
     <footer class="pie"><span>El Libro de Guardia · Di Fonzo L.</span><a href="https://instagram.com/ellibro.deguardia" rel="noopener">@ellibro.deguardia</a></footer>
   </div>
 </section>

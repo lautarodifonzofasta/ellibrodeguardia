@@ -102,12 +102,17 @@ def hacer_rcp(E, A, F):
     a = E.foto(lambda S: noche(E, S, 1.0, c(S)[0], [hoja(E.negra, E.D[2], 0, 0, .3, S)]), W1, H1, A.tomas); revelado(E, a, W1, H1, os.path.join(A.salida, 'rcp.webp'), 80, .5, .02); return dict(w=W1, h=H1, m=afin(c(1)[1], -195, 422, .3))
 
 
+def largos(d, L0=172.0):
+    """Señaladores salidos del todo: en el reel asoman un poco menos y la página les tapa la última letra."""
+    v, t = d; n = v.shape[1] // 9; q = v.reshape(len(v), n, 9, 8); ln = np.abs(q[:, :, -1:, 0] - q[:, :, :1, 0]); q[..., 0] = q[:, :, :1, 0] + (q[..., 0] - q[:, :, :1, 0]) * (L0 / ln); q[..., 6] = np.linspace(0, 1, 9); return v, t
+
+
 def hacer_manana(E, A, F):
     """De día y abierto en la última hoja, en blanco: el texto lo escribe la página."""
     W1, H1, k = 2400, 1500, 1.36; c = lambda S: camara(S, W1, H1, k, (HX, 0, 0), 89.95, 0, 2.5, 2600, 0, -10, 2)
     def st(S):
         u = np.ones(S); pr = [B.perfil(u, 14, 1.4, .8)] * 2; ts = u * 18.6
-        return dia(E, S, c(S)[0], [dict(f=E.mTapa, d=E.lisa, plana=0, perfil=pr), hoja(E.lisa, E.lisa, 0, 0, .3, S)], E.senaladores(ts, pr))
+        return dia(E, S, c(S)[0], [dict(f=E.mTapa, d=E.lisa, plana=0, perfil=pr), hoja(E.lisa, E.lisa, 0, 0, .3, S)], largos(E.senaladores(ts, pr)))
     a = E.foto(st, W1, H1, A.tomas); revelado(E, a, W1, H1, os.path.join(A.salida, 'manana.webp'), 82, .5)
     x, z = B.perfil(np.array(1.0), 14, 1.4, .8); return dict(w=W1, h=H1, izq=afin(c(1)[1], float(x[-1]), 422, float(z[-6])), der=afin(c(1)[1], -195, 422, .3))
 
@@ -148,7 +153,8 @@ if __name__ == '__main__':
     ap.add_argument('--tomas', type=int, default=224); ap.add_argument('--calidad', type=int, default=84); ap.add_argument('--solo', default='noche,rcp,manana,tarjeta,mano'); A = ap.parse_args(); os.makedirs(A.salida, exist_ok=True)
     E = Horno(A.build, A.pantallas, A.textos); F, S = E.names, A.tomas; solo = A.solo.split(',')
     lugar = {k: g(E, A, F) for k, g in (('rcp', hacer_rcp), ('manana', hacer_manana), ('tarjeta', hacer_tarjeta), ('mano', hacer_mano)) if k in solo}
-    if lugar: json.dump(lugar, open(os.path.join(A.salida, 'fotos.json'), 'w')); print(lugar)
+    if lugar:
+        f = os.path.join(A.salida, 'fotos.json'); antes = json.load(open(f)) if os.path.exists(f) else {}; json.dump({**antes, **lugar}, open(f, 'w')); print(lugar)
     if 'noche' not in solo: sys.exit()
     cam = lambda S: camara(S, W, H, K, (HX, 0, 0), EL, AZ, ROLL, KD, SX, SY, 4)[0]; M = camara(1, W, H, K, (HX, 0, 0), EL, AZ, ROLL, KD, SX, SY, 4)[1]
     der, izq = mascara(contorno_px(M, 1), W, H), mascara(contorno_px(M, -1), W, H)

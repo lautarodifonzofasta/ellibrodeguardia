@@ -26,7 +26,7 @@ const caja = (x, t, izq, base, px, alto = 1, f = '$px "Bebas Neue"') => { ancho(
 const primera = () => Promise.all([d.fonts.load('100px "Bebas Neue"'), d.fonts.load('600 30px Barlow'), sabe]).then(() => hoja(x => {
   x.fillStyle = TINTA; x.font = '600 33px Barlow'; x.fillText('El Libro ', 22, 66); const a = x.measureText('El Libro ').width; x.fillStyle = ROJO; x.fillText('de Guardia', 22 + a, 66);
   x.fillStyle = TINTA; caja(x, String(cifras.modulos), 17, 470, 356, 1.18); caja(x, 'MÓDULOS', 20, 590, 350, 1.12); caja(x, 'CLÍNICOS', 20, 706, 350, 1.04);
-  x.font = '600 25px Barlow'; x.fillText(`${cifras.calculadoras} calculadoras`, 22, 764); x.fillText(`${cifras.farmacos} fármacos con dosis`, 22, 798);
+  x.font = '600 26px Barlow'; x.fillText('App de consulta para', 22, 764); x.fillText('médicos de guardia', 22, 797);
 }));
 const ultima = () => Promise.all([json('libro/mano.json'), d.fonts.load('100px "Bebas Neue"'), sabe]).then(([m]) => hoja(x => {
   x.fillStyle = ROJO; x.font = '106px "Bebas Neue"'; x.textAlign = 'right'; x.fillText(String(cifras.modulos + 1), 371, 86); x.fillStyle = x.strokeStyle = TINTA; x.lineJoin = 'round';
@@ -54,7 +54,7 @@ async function abrirLibro() {
   await libro.listo(); ubicar(); escena.classList.add('lista'); libro.suena(true); listo = true;
 
   const atiende = () => { if (libro.pos || libro.enVuelo) return; atender.hidden = true; libro.pasa(1); mide('presentacion_atender'); };
-  api = atiende; if (pedido) atiende(); lienzo.addEventListener('pointerup', () => setTimeout(() => { if (libro.abierto) atender.hidden = true; }));
+  api = atiende; if (pedido) atiende(); if (pedida) { atiende(); libro.irA(pedida); } lienzo.addEventListener('pointerup', () => setTimeout(() => { if (libro.abierto) atender.hidden = true; }));
   const toca = () => { libro.tocado = true; };
   ant.addEventListener('click', () => { toca(); libro.pasa(-1); }); sig.addEventListener('click', () => { toca(); libro.pasa(1); });
   sen.forEach(b => b.addEventListener('click', () => {
@@ -69,6 +69,7 @@ async function abrirLibro() {
   if (!quieto) setInterval(() => { if (libro.tocado || !solas || !libro.pos || libro.enVuelo || d.hidden || escena.getBoundingClientRect().bottom < 260) return; solas--; libro.pasa(1, 900); }, 2300);
 }
 let api = null; atender.addEventListener('click', () => { navigator.vibrate?.(12); if (api) api(); else if (fallo) location.href = $('.abrir').href; else pedido = true; });
+let pedida = 0; sen.forEach(b => b.addEventListener('click', () => { if (fallo) location.href = `${$('.abrir').href}#${b.dataset.id}`; else if (!api) pedida = +b.dataset.i; }));          // si el libro no se puede dibujar, el señalador lleva al módulo; si todavía está cargando, espera
 let meta = null; const nombre = id => meta?.[id]?.title ?? sen.find(b => b.dataset.id === id)?.textContent ?? id;
 
 /* ───── lo que se lee de la app ───── */
@@ -79,7 +80,7 @@ const app = (async () => {
   buscador(S, S.buildSearchIndex(m, mot), m);
 })().catch(() => { $('#busca .busca-caja').hidden = $('#sug').hidden = true; });
 const sabe = Promise.race([app, new Promise(r => setTimeout(r, 2500))]);       // para dibujar las páginas espera las cifras, pero no mucho
-abrirLibro().catch(e => { fallo = true; console.warn('libro:', e.message); if (pedido) location.href = $('.abrir').href; });
+abrirLibro().catch(e => { fallo = true; console.warn('libro:', e.message); if (pedida || pedido) location.href = $('.abrir').href + (pedida ? '#' + sen.find(b => +b.dataset.i === pedida).dataset.id : ''); });
 
 /* ───── el buscador de la app ───── */
 function buscador(S, indice, m) {
@@ -92,9 +93,9 @@ function buscador(S, indice, m) {
   };
   const escribe = t => { clearInterval(escribiendo); if (quieto) { q.value = t; pinta(); return; } let i = 0; q.value = ''; escribiendo = setInterval(() => { q.value = t.slice(0, ++i); if (i % 3 === 0 || i === t.length) pinta(); if (i === t.length) clearInterval(escribiendo); }, 38); };
   q.addEventListener('input', () => { clearInterval(escribiendo); clearTimeout(reloj); reloj = setTimeout(pinta, 60); }); q.addEventListener('focus', () => clearInterval(escribiendo));
-  q.addEventListener('change', () => { if (q.value) mide('presentacion_buscar', { termino: q.value.slice(0, 40) }); });
+  q.addEventListener('change', () => { if (q.value) mide('presentacion_buscar'); });          // solo que se usó: lo que se escribe puede traer datos de un paciente y no sale del teléfono
   q.form.addEventListener('submit', e => { e.preventDefault(); q.blur(); }); borrar.addEventListener('click', () => { q.value = ''; pinta(); q.focus(); });
-  $$('#sug button').forEach(b => b.addEventListener('click', () => { escribe(b.textContent); mide('presentacion_buscar', { termino: b.textContent }); }));
+  $$('#sug button').forEach(b => b.addEventListener('click', () => { escribe(b.textContent); mide('presentacion_sugerida', { cual: b.textContent }); }));
   let hecho = false; new IntersectionObserver(([e], o) => { if (e.isIntersecting && !hecho) { hecho = true; o.disconnect(); if (!q.value && d.activeElement !== q) escribe('fiebre y plaquetas bajas'); } }, { threshold: .9 }).observe($('.busca-caja'));
 }
 
@@ -103,13 +104,16 @@ const HREF = $('.abrir').getAttribute('href');
 async function traer(mdl) {
   const id = mdl.dataset.mod, dentro = $('.vista-in', mdl); if (mdl.dataset.listo) return; mdl.dataset.listo = 1;
   try {
-    const caja = d.createElement('div'); caja.innerHTML = await texto(`${APP}content/modules/${id}.html`); $$('script,style,.src-line,[data-calculator]', caja).forEach(e => e.remove());
+    const caja = d.createElement('div'); caja.innerHTML = await texto(`${APP}content/modules/${id}.html`); $$('script,style', caja).forEach(e => e.remove());
+    $$('[data-calculator]', caja).forEach(e => { const a = d.createElement('a'); a.className = 'calc-app'; a.href = `${HREF}#${id}`; a.textContent = 'Esta calculadora se toca en la app'; e.replaceWith(a); });          // acá no corre el motor de calculadoras: la única que se toca en la página es la CURB-65
     $$('[id]', caja).forEach(e => { e.id = 'pv-' + e.id; });
     $$('[onclick]', caja).forEach(e => {
       const f = e.getAttribute('onclick'), t = f.match(/switchTab\(this,\s*'([^']+)',\s*'([^']+)'/), n = f.match(/navId\('([^']+)'/); e.removeAttribute('onclick');
       if (t) { e.dataset.tabGrp = t[1]; e.dataset.pane = 'pv-' + t[2]; e.setAttribute('role', 'button'); e.tabIndex = 0; } else if (n) { const a = d.createElement('a'); a.className = 'xref'; a.href = HREF + '#' + n[1]; a.innerHTML = e.innerHTML; e.replaceWith(a); }
     });
-    $$('a[href^="#"]', caja).forEach(a => { a.href = HREF + a.getAttribute('href'); }); dentro.replaceChildren(...caja.childNodes);
+    $$('a[href^="#"]', caja).forEach(a => { a.href = HREF + a.getAttribute('href'); });
+    const f = $('.src-line', caja); if (f) { const c = d.createElement('details'); c.className = 'fuentes'; c.innerHTML = '<summary>Fuentes</summary>'; f.remove(); f.textContent = f.textContent.replace(/^\s*Fuentes:\s*(.)/, (_, x) => x.toUpperCase()); c.append(f); dentro.after(c); }          // el recuadro muestra el principio del módulo: las fuentes van afuera, a un toque
+    dentro.replaceChildren(...caja.childNodes);
   } catch { delete mdl.dataset.listo; }
   larga(mdl);
 }
@@ -123,12 +127,13 @@ $$('.mdl').forEach(mdl => {
 });
 { const p = $('.mdl'); traer(p).then(() => { p.classList.add('desplegado'); $('.mdl-btn', p).setAttribute('aria-expanded', true); larga(p); }); }
 
-/* ───── CURB-65: la misma lógica que js/calculators/calc-curb65.js ───── */
+/* ───── CURB-65: cuenta la página, la conducta la dice la app (js/calculators/calc-curb65.js) ───── */
 {
-  const f = $('#curb'), cajas = $$('input', f), n = $('#curb-num'), res = $('#curb-res');
-  f.addEventListener('change', () => {
-    const k = cajas.filter(c => c.checked).length, r = !k ? ['', 'Seleccioná los criterios presentes', '1 punto por cada criterio.'] : k >= 3 ? ['rojo', 'Neumonía grave', 'Internación en UTI/AR. Mortalidad >20%.'] : k === 2 ? ['ambar', 'Neumonía moderada', 'Internación en sala general.'] : ['verde', 'Neumonía leve', 'Tratamiento ambulatorio posible.'];
-    n.textContent = k; res.dataset.sev = r[0]; $('#curb-rot').textContent = r[1]; $('#curb-det').textContent = r[2]; n.classList.remove('salta'); void n.offsetWidth; n.classList.add('salta'); mide('presentacion_curb65', { puntaje: k });
+  const f = $('#curb'), cajas = $$('input', f), n = $('#curb-num'), res = $('#curb-res'), color = { red: 'rojo', amber: 'ambar', green: 'verde' };
+  const regla = import(new URL(APP + 'js/calculators/calc-curb65.js', d.baseURI)).then(m => m.interpret, () => () => ({ label: 'La conducta está en la app', detail: '' }));
+  f.addEventListener('change', async () => {
+    const interpreta = await regla, k = cajas.filter(c => c.checked).length, r = k ? interpreta(k) : { label: 'Seleccioná los criterios presentes', detail: '1 punto por cada criterio.' };
+    n.textContent = k; res.dataset.sev = color[r.severity] ?? ''; $('#curb-rot').textContent = r.label; $('#curb-det').textContent = r.detail; n.classList.remove('salta'); void n.offsetWidth; n.classList.add('salta'); mide('presentacion_curb65', { puntaje: k });
   });
   f.addEventListener('submit', e => e.preventDefault());
 }

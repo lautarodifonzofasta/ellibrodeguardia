@@ -21,10 +21,13 @@ Usan el motor de `tools/reel-el-libro` (ver su `LEEME.md` para compilarlo).
 
 - `hornear.py`: el escritorio de noche (tres fondos por tamaño, en luz lineal), el teléfono de RCP, la mañana del cierre, la imagen para compartir (`tarjeta.jpg`) y la frase escrita a mano. `--solo noche,rcp,manana,tarjeta,mano` hace una parte. Si cambia la cámara, copiar la matriz `M` de `libro/libro.json` en el script de `index.html` y las matrices de `libro/fotos.json` en el SVG del cierre y en `pagina.js`.
 - `portada.mjs`: la foto que se ve antes de que cargue el libro. Correrlo después de `hornear.py`.
-- `rcp.mjs`: filma el Asistente de RCP de verdad, desde el minuto 1:53 hasta que pide evaluar el ritmo.
+- `rcp.mjs`: filma el Asistente de RCP de verdad. Es el segundo ciclo, desde 1:53 hasta que pide evaluar el ritmo; el primer control no espera dos minutos.
 
 ## Para tener en cuenta
 
 - Sin WebGL2, sin JavaScript o con «reducir movimiento» la página se ve igual, quieta.
 - El teléfono se atiende solo cuando alguien baja sin tocarlo; después hojea cuatro páginas y se detiene.
+- Lo que se escribe en el buscador no sale del teléfono: a Analytics va solo que se usó. Puede traer el nombre de un paciente. Hay un test que lo cuida.
+- Urticaria e Isquemia mesentérica están fotografiadas desde las pestañas para abajo: el recuadro rojo de cada una tiene una frase más tajante que la guía. Cuando se corrijan en `content/modules/`, sacarles la foto como al resto.
+- Los cuatro módulos que se abren muestran sus fuentes. Anafilaxia va primero porque Lautaro lo considera el fuerte de la app; tiene una corrección pendiente en Tratamiento, y cuando se corrija en `content/modules/` se ve sola en la página.
 - `<html data-app="../">` dice dónde está la app, por si la página se muda de carpeta.

@@ -26,7 +26,10 @@ test('numbers match the home page of the app', () => {
   for (const [i, name] of ['modulos', 'calculadoras', 'farmacos'].entries()) {
     const shown = all(new RegExp(`data-cifra="${name}">(\\d+)<`, 'g')).map(Number);
     assert.ok(shown.length, name);
-    assert.deepEqual([...new Set(shown)], [home[i]], `presentacion/index.html: ${name}`);
+    // The modules figure is also drawn in the closing photo, so it must match. The other
+    // two are replaced on load with the app's: the HTML only must not promise more.
+    if (name === 'modulos') assert.deepEqual([...new Set(shown)], [home[i]], `presentacion/index.html: ${name}`);
+    else for (const n of shown) assert.ok(n <= home[i], `presentacion/index.html: ${name}`);
   }
   assert.equal(Number(page.match(/id="hoja99">(\d+)</)[1]), home[0] + 1, 'la última hoja es la que sigue al último módulo');
 });
@@ -56,6 +59,29 @@ test('the suggested searches find something', () => {
   // The results written in the HTML are the ones the first suggestion gives
   const written = all(/href="\.\.\/#([^"]+)"/g, page.match(/id="hallado"[\s\S]*?<\/ul>/)[0]);
   assert.deepEqual(written, search(index, 'fiebre y plaquetas bajas', { kinds: ['mod'] }).slice(0, 3).map(r => r.id));
+});
+
+test('what is typed in the search box is never sent to analytics', () => {
+  for (const call of all(/mide\('presentacion_buscar'([^)]*)\)/g, script)) assert.equal(call, '', 'could carry patient data');
+  assert.doesNotMatch(script, /mide\([^;]*q\.value/);
+});
+
+test('the modules that open on the page show their sources', () => {
+  for (const id of all(/data-mod="([^"]+)"/g)) assert.match(text(`content/modules/${id}.html`), /class="src-line"/, id);
+  assert.match(script, /className = 'fuentes'/);
+});
+
+test('the CURB-65 on the page asks what the app asks and takes its answer from it', () => {
+  const plain = t => normalize(t.replace(/<[^>]+>/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<'));
+  const asked = all(/<span class="tx">(.*?)<\/span><span class="mas">/g).map(plain);
+  assert.deepEqual(asked, json('content/calculators/calc-curb65.json').groups[0].options.map(o => plain(o.label)));
+  assert.match(script, /import\(new URL\(APP \+ 'js\/calculators\/calc-curb65\.js'/);
+  assert.doesNotMatch(script + page, /Neumonía grave|Mortalidad/, 'la conducta no se copia a mano');
+});
+
+test('installing from the page installs the app', () => {
+  assert.match(page, /<link rel="manifest" href="\.\.\/manifest\.json">/);
+  assert.equal(json('manifest.json').start_url, './');
 });
 
 test('the files the page asks for exist', () => {
