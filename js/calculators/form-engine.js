@@ -1,7 +1,7 @@
 // Generic renderer for free-input calculators: number/select fields in, one
 // verdict out. Driven by content/calculators/<id>.json ("form": true) plus a
 // pure compute(values) from js/calculators/, registered in FORM_CALCULATORS
-// (index.js). calc-sodio predates this and keeps its own renderer in engine.js.
+// (index.js).
 //
 // Definition:
 //   "inputs": [{ "id", "label", "type": "number" | "select" | "check", "unit"?,
