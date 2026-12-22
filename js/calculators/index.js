@@ -43,6 +43,7 @@ import { interpret as tokioDx } from './calc-tokio-dx.js';
 import { interpret as tokioGrado } from './calc-tokio-grado.js';
 import { interpret as rose } from './calc-rose.js';
 import { interpret as cam } from './calc-cam.js';
+import { compute as sodio } from './calc-sodio.js';
 
 export const SCORED_CALCULATORS = {
   'calc-gcs': gcs,
@@ -81,4 +82,5 @@ export const FORM_CALCULATORS = {
   'calc-pef': pef,
   'calc-gases': gases,
   'calc-psi': psi,
+  'calc-sodio': sodio,
 };

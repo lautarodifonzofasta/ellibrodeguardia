@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Score de Blatchford — riesgo en hemorragia digestiva alta",
-    "text": "Score 0–1: alta con endoscopía ambulatoria (ESGE, ACG). 2 o más: internar."
+    "text": "Score 0–1: alta con endoscopía ambulatoria si no hay comorbilidad grave (ESGE 2021, ACG 2021; NICE solo con 0). 2 o más: internar. Se calcula con la urea: si tenés BUN, urea = BUN × 2,14."
   },
   "groups": [
     {
@@ -13,22 +13,50 @@
       "label": "Urea en sangre (mg/dl)",
       "type": "single",
       "options": [
-        { "label": "<39 (<6,5 mmol/L)", "points": 0 },
-        { "label": "39–47", "points": 2 },
-        { "label": "48–59", "points": 3 },
-        { "label": "60–149", "points": 4 },
-        { "label": "≥150 (≥25 mmol/L)", "points": 6 }
-      ]
+        {
+          "label": "<39 (<6,5 mmol/L)",
+          "points": 0
+        },
+        {
+          "label": "39–47",
+          "points": 2
+        },
+        {
+          "label": "48–59",
+          "points": 3
+        },
+        {
+          "label": "60–149",
+          "points": 4
+        },
+        {
+          "label": "≥150 (≥25 mmol/L)",
+          "points": 6
+        }
+      ],
+      "hint": "Urea, no BUN. Con BUN: multiplicá por 2,14 (BUN 20 = urea 43)."
     },
     {
       "id": "hb",
       "label": "Hemoglobina (g/dl)",
       "type": "single",
       "options": [
-        { "label": "Hombre ≥13 · Mujer ≥12", "points": 0 },
-        { "label": "Hombre 12–12,9 · Mujer 10–11,9", "points": 1 },
-        { "label": "Hombre 10–11,9", "points": 3 },
-        { "label": "<10 (ambos sexos)", "points": 6 }
+        {
+          "label": "Hombre ≥13 · Mujer ≥12",
+          "points": 0
+        },
+        {
+          "label": "Hombre 12–12,9 · Mujer 10–11,9",
+          "points": 1
+        },
+        {
+          "label": "Hombre 10–11,9",
+          "points": 3
+        },
+        {
+          "label": "<10 (ambos sexos)",
+          "points": 6
+        }
       ]
     },
     {
@@ -36,28 +64,62 @@
       "label": "PAS (mmHg)",
       "type": "single",
       "options": [
-        { "label": "≥110", "points": 0 },
-        { "label": "100–109", "points": 1 },
-        { "label": "90–99", "points": 2 },
-        { "label": "<90", "points": 3 }
+        {
+          "label": "≥110",
+          "points": 0
+        },
+        {
+          "label": "100–109",
+          "points": 1
+        },
+        {
+          "label": "90–99",
+          "points": 2
+        },
+        {
+          "label": "<90",
+          "points": 3
+        }
       ]
     },
     {
       "id": "blatchford-extra",
-      "label": null,
+      "label": "Otros marcadores (marcá los presentes)",
       "type": "multi",
       "options": [
-        { "label": "FC ≥100 lpm", "points": 1, "badge": "+1" },
-        { "label": "Melena al ingreso", "points": 1, "badge": "+1" },
-        { "label": "Síncope", "points": 2, "badge": "+2" },
-        { "label": "Hepatopatía conocida", "points": 2, "badge": "+2" },
-        { "label": "Insuficiencia cardíaca", "points": 2, "badge": "+2" }
-      ]
+        {
+          "label": "FC ≥100 lpm",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Melena al ingreso",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Síncope",
+          "points": 2,
+          "badge": "+2"
+        },
+        {
+          "label": "Hepatopatía (antecedente o evidencia clínica/laboratorio)",
+          "points": 2,
+          "badge": "+2"
+        },
+        {
+          "label": "Insuficiencia cardíaca (antecedente o evidencia clínica)",
+          "points": 2,
+          "badge": "+2"
+        }
+      ],
+      "optional": true
     }
   ],
   "result": {
-    "initialScore": 0,
+    "initialScore": "—",
     "initialLabel": "Completá urea, hemoglobina y PAS",
-    "note": "0–1: alta · 2–6: internar · ≥7: alto riesgo"
-  }
+    "note": "0–1: alta · 2 o más: internar"
+  },
+  "requireAll": true
 }

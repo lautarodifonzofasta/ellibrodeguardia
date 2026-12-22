@@ -1,21 +1,47 @@
 /**
- * Sodium correction — free-input calculator, ported from legacy-index.html's
- * runCalcSodio() (line ~1404), plus a safety cap the legacy version lacked:
- * the target is limited to MAX_DELTA_24H above the current value, because the
- * result is given as a 24 h infusion and a larger rise risks osmotic
- * demyelination. `capped` tells the UI the requested target was reduced.
- * @param {{ actual: number, target: number, weightKg: number, sexFactor: number }} input
- * @returns {{ act: number, deficit: number, volumeMl: number, rateMlPerHour: number, targetUsed: number, capped: boolean } | null}
+ * 3% saline in hyponatraemia — form calculator (FORM_CALCULATORS).
+ *
+ * Until the audit of 22/12 this sized a continuous 24 h infusion of 3% saline
+ * to raise sodium by exactly the 24 h limit (TBW × ΔNa / 513). The guidelines
+ * give 3% as 150 ml boluses checked with a sodium after each one, not as a
+ * 24 h drip (Spasovski, Eur J Endocrinol 2014; Society for Endocrinology 2022),
+ * and they warn that the formulas are imprecise. So this now gives:
+ *  - the expected rise with each 150 ml bolus, by Adrogué–Madias:
+ *      ΔNa per litre = (513 − Na) / (TBW + 1)
+ *  - the 24 h limit: +10 (+8 in any 24 h with high risk of osmotic
+ *    demyelination: Na ≤105, alcoholism, malnutrition, hypokalaemia, liver
+ *    disease), and how much 3% would reach it by the formula, as a ceiling.
+ * TBW = weight × 0.6 (man), 0.5 (woman), 0.5 (elderly man), 0.45 (elderly
+ * woman), as in hipernatremia.html.
+ * Only for hyponatraemia (Na 100–134); out-of-range inputs give no result.
  */
 export const MAX_DELTA_24H = 10;
+export const MAX_DELTA_24H_HIGH_RISK = 8;
+export const BOLUS_ML = 150;
 
-export function compute({ actual, target, weightKg, sexFactor }) {
-  if ([actual, target, weightKg, sexFactor].some(n => typeof n !== 'number' || Number.isNaN(n))) return null;
-  if (target <= actual) return null; // nothing to correct upwards
-  const targetUsed = Math.min(target, actual + MAX_DELTA_24H);
-  const act = weightKg * sexFactor;
-  const deficit = act * (targetUsed - actual);
-  const volumeMl = Math.round((deficit / 513) * 1000);
-  const rateMlPerHour = Math.round(volumeMl / 24);
-  return { act, deficit: Math.round(deficit), volumeMl, rateMlPerHour, targetUsed, capped: targetUsed < target };
+export function riseFor({ na, tbw, ml }) {
+  return ((513 - na) / (tbw + 1)) * (ml / 1000);
+}
+
+/**
+ * @param {{ na?: number, peso?: number, act?: string, riesgo?: boolean }} v
+ * @returns {{ severity: string, score: string, label: string, lines: string[], tbw: number, perBolus: number, limit: number, ceilingMl: number } | null}
+ */
+export function compute({ na, peso, act, riesgo }) {
+  const factor = Number(act);
+  if (!(na >= 100 && na <= 134) || !(peso >= 30 && peso <= 200) || ![0.6, 0.5, 0.45].includes(factor)) return null;
+  const tbw = peso * factor;
+  const highRisk = riesgo === true || na <= 105;
+  const limit = highRisk ? MAX_DELTA_24H_HIGH_RISK : MAX_DELTA_24H;
+  const perBolus = riseFor({ na, tbw, ml: BOLUS_ML });
+  const ceilingMl = Math.round((limit / riseFor({ na, tbw, ml: 1000 })) * 1000);
+  const r1 = perBolus.toFixed(1).replace('.', ',');
+  const lines = [
+    `<strong>Agua corporal total:</strong> ${tbw.toFixed(1).replace('.', ',')} L`,
+    'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa.',
+    `<strong>Síntomas graves o moderadamente graves:</strong> SF 3% 150 ml IV en 20 min. Medir el Na y repetir hasta 2 veces más; objetivo +5 mEq/L en la primera hora. Suspender si mejoran los síntomas, si sube 10 o si llega a 130.`,
+    `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}. Por la fórmula, unos ${ceilingMl} ml de SF 3% llegarían a ese límite: es un techo, no una indicación.`,
+    '⚠ La fórmula no cuenta las pérdidas ni la diuresis: medir el Na después de cada bolo y luego cada 4–6 h. Si aparece poliuria, el Na puede subir de golpe.',
+  ];
+  return { severity: highRisk ? 'red' : 'amber', score: `+${r1}`, label: `mEq/L por cada bolo de 150 ml (estimado)`, lines, tbw, perBolus, limit, ceilingMl };
 }
