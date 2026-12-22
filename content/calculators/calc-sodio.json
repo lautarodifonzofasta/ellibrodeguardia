@@ -1,20 +1,24 @@
 {
   "id": "calc-sodio",
-  "title": "Corrección de sodio",
+  "title": "Hiponatremia: SF 3%",
+  "form": true,
   "intro": {
     "kind": "b",
     "icon": "ℹ️",
-    "title": "Corrección de sodio — máx +10 mEq/L en 24 h (+8 si alto riesgo de desmielinización)",
-    "text": "La calculadora limita el objetivo a +10 mEq/L sobre el valor actual. Sintomática grave (convulsiones, coma): bolo de 150 ml de SF 3% en 20 min, ver módulo Hiponatremia."
+    "title": "SF 3% en la hiponatremia — cuánto sube cada bolo",
+    "text": "Estima con la fórmula de Adrogué–Madias cuánto sube el sodio con cada bolo de 150 ml y el límite de 24 h. La fórmula es imprecisa: manda el Na medido. Indicación y pasos en el módulo Hiponatremia."
   },
   "inputs": [
-    { "id": "na-actual", "label": "Na⁺ actual (mEq/L)", "type": "number", "default": 120, "min": 100, "max": 145 },
-    { "id": "na-obj", "label": "Na⁺ objetivo (mEq/L)", "type": "number", "default": 130, "min": 100, "max": 145 },
-    { "id": "na-peso", "label": "Peso (kg)", "type": "number", "default": 70, "min": 30, "max": 200 },
-    { "id": "na-sexo", "label": "Sexo", "type": "select", "options": [
-      { "label": "Hombre", "value": 0.6 },
-      { "label": "Mujer", "value": 0.5 }
-    ], "default": 0.6 }
+    { "id": "na", "label": "Na⁺ actual", "unit": "mEq/L", "type": "number", "min": 100, "max": 134, "step": 1, "placeholder": "118" },
+    { "id": "peso", "label": "Peso", "unit": "kg", "type": "number", "min": 30, "max": 200, "step": 1, "placeholder": "70" },
+    { "id": "act", "label": "Paciente", "type": "select", "default": "", "options": [
+      { "label": "Elegí", "value": "" },
+      { "label": "Hombre (ACT 0,6)", "value": "0.6" },
+      { "label": "Mujer (ACT 0,5)", "value": "0.5" },
+      { "label": "Hombre mayor (ACT 0,5)", "value": "0.5" },
+      { "label": "Mujer mayor (ACT 0,45)", "value": "0.45" }
+    ] },
+    { "id": "riesgo", "label": "Alto riesgo de desmielinización: alcoholismo, desnutrición, hipopotasemia o hepatopatía (Na ≤105 cuenta solo)", "type": "check" }
   ],
-  "placeholder": "Completá los campos para calcular."
+  "placeholder": "Cargá el Na⁺ (100–134 mEq/L), el peso (30–200 kg) y el tipo de paciente."
 }

@@ -2,9 +2,12 @@
 //  BISAP — Pancreatitis aguda (Wu et al., Gut 2008)
 //  Funciones globales: calcBISAP, copyBISAP, resetBISAP
 // ══════════════════════════════════════════════
-// The author's script, unchanged except that the three functions are exported
-// and registered as globals by js/legacy-bridge.js (content/modules/
-// pancreatitis.html calls them from inline handlers, like its siblings).
+// The author's script; the three functions are exported and registered as
+// globals by js/legacy-bridge.js (content/modules/pancreatitis.html calls them
+// from inline handlers, like its siblings).
+// Mortality per Wu 2008: <1% with 0–1 points, ~2% with 2, 5–20% with 3 or more
+// (rising with each point). Low risk is only stated once urea/BUN and age are
+// entered: blank fields used to count as normal and read "bajo riesgo".
 
 const UREA_PER_BUN = 2.14; // urea (mg/dL) = BUN (mg/dL) × 2,14
 
@@ -22,7 +25,7 @@ export function calcBISAP() {
   // B — urea/BUN
   const raw = parseFloat(($('bisap-bun-val').value || '').replace(',', '.'));
   const unit = $('bisap-bun-unit').value;
-  const bun = isNaN(raw) ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
+  const bun = isNaN(raw) || raw < 0 ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
   const b = bun !== null && bun > 25;
   if (b) found.push(unit === 'urea' ? 'urea ' + raw + ' mg/dL' : 'BUN ' + raw + ' mg/dL');
 
@@ -37,7 +40,8 @@ export function calcBISAP() {
   if (s) found.push('SIRS ' + sirsN + '/4');
 
   // A — edad
-  const age = parseInt($('bisap-age').value, 10);
+  const ageRaw = parseInt($('bisap-age').value, 10);
+  const age = ageRaw >= 0 && ageRaw <= 120 ? ageRaw : NaN;
   const a = !isNaN(age) && age > 60;
   if (a) found.push('edad ' + age);
 
@@ -50,18 +54,23 @@ export function calcBISAP() {
 
   const score = [b, i, s, a, p].filter(Boolean).length;
   const hi = score >= 3;
-  $('bisap-score').textContent = score;
+  const missing = [bun === null && 'urea/BUN', isNaN(age) && 'edad'].filter(Boolean);
+  const pending = !hi && missing.length > 0;
+  const lowMort = score <= 1 ? '<1%' : '~2%';
+  $('bisap-score').textContent = pending ? '—' : score;
   $('bisap-risk').textContent = hi
-    ? 'Alto riesgo · mortalidad >15%'
-    : 'Bajo riesgo · mortalidad <2%';
+    ? 'Alto riesgo · mortalidad 5–20% (sube con cada punto)'
+    : pending ? 'Falta ' + missing.join(' y ') : 'Bajo riesgo · mortalidad ' + lowMort;
   const out = $('bisap-out');
   out.classList.toggle('hi', hi);
-  out.classList.toggle('lo', !hi && score >= 0);
+  out.classList.toggle('lo', !hi && !pending);
 
   const detail = found.length ? ' (' + found.join(', ') + ')' : '';
-  $('bisap-line').textContent = 'BISAP ' + score + '/5' + detail + ' — ' +
-    (hi ? 'alto riesgo de mortalidad hospitalaria (>15%).'
-        : 'bajo riesgo (mortalidad <2%).');
+  $('bisap-line').textContent = pending
+    ? 'BISAP incompleto: falta ' + missing.join(' y ') + '.'
+    : 'BISAP ' + score + '/5' + detail + ' — ' +
+      (hi ? 'alto riesgo de mortalidad hospitalaria (5–20%).'
+          : 'bajo riesgo (mortalidad ' + lowMort + ').');
 }
 
 export function copyBISAP(btn) {

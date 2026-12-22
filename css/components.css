@@ -370,6 +370,14 @@
 .view > .calc-card > .card-body { padding: 0; }
 /* Free-input calculator (sodio) */
 .calc-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+/* Yes/no items inside a free-input calculator (calc-psi): a .calc-opt with a
+   hidden native checkbox, so keyboard and screen readers work as usual. */
+.calc-wide { grid-column: 1 / -1; }
+.calc-inputs > .sec-hd { margin-bottom: -4px; }
+.calc-check { position: relative; }
+.calc-check input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.calc-check:focus-within { outline: 2px solid var(--acc); outline-offset: 2px; }
+.calc-check.sel .calc-opt-chk::after { width: 8px; height: 8px; border-radius: 2px; }
 .calc-input-row { display: flex; flex-direction: column; gap: 6px; }
 .calc-input-row label { font-size: 12px; font-weight: 600; color: var(--text2); letter-spacing: .02em; }
 .calc-input-row input, .calc-input-row select {
