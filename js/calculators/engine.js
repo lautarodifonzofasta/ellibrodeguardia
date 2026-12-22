@@ -15,7 +15,12 @@
 //                              then the result shows "result" (initialScore,
 //                              initialLabel, note), muted
 //   "maxScore": n              show the score as "s / n"
-// interpret() may also return severity 'neutral' (no red/amber/green tint), and
+//   group "optional": true     a multi-choice checklist that may stay empty
+//                              (calc-blatchford's other markers): it never
+//                              holds back the verdict under "requireAll"
+// interpret() may also return severity 'neutral' (no red/amber/green tint),
+// "scoreText" to show in place of the sum (calc-gcs: "NT" when a component is
+// not testable), and
 // "detailHtml" (trusted markup from js/calculators/, e.g. line breaks and bold)
 // instead of the plain-text "detail".
 //
@@ -75,8 +80,9 @@ function groupHtml(group, groupIndex, hidePoints, lockable) {
   const hint = group.hint ? `<div class="calc-hint">${group.hint}</div>` : '';
   const lockNote = lockable ? `<div class="calc-lock-note" data-lock-for="${escapeAttr(gid)}" hidden></div>` : '';
   const code = group.code ? ` data-code="${escapeAttr(group.code)}"` : '';
+  const optional = group.optional ? ' data-optional' : '';
   const options = group.options.map((o, i) => optionHtml(gid, group.type, o, i, hidePoints)).join('');
-  return `${heading}${hint}${lockNote}<div class="calc-grid" data-group="${escapeAttr(gid)}" data-group-type="${group.type}"${code}>${options}</div>`;
+  return `${heading}${hint}${lockNote}<div class="calc-grid" data-group="${escapeAttr(gid)}" data-group-type="${group.type}"${code}${optional}>${options}</div>`;
 }
 
 function resultHtml(result = {}, hidePoints, requireAll) {
@@ -137,17 +143,24 @@ export function renderScoredCalculator(container, definition, interpret) {
   function recompute() {
     const scoreEl = resultEl.querySelector('.cr-score');
     const detailEl = resultEl.querySelector('.cr-detail');
-    const missing = grids.filter(g => !g.querySelector('.calc-opt.sel'));
-    if (definition.requireAll && missing.length) {
+    const required = grids.filter(g => !g.hasAttribute('data-optional'));
+    const missing = required.filter(g => !g.querySelector('.calc-opt.sel'));
+    // Nothing marked (first render, after "Borrar respuestas" or after
+    // unmarking everything) looks the same as before the first tap, unless
+    // the calculator shows its "nothing marked" result on purpose.
+    const nothing = !container.querySelector('.calc-opt.sel') && !definition.showInitialResult;
+    if ((definition.requireAll && missing.length) || nothing) {
       const pending = definition.result || {};
-      resultEl.className = 'calc-result is-pending';
+      resultEl.className = definition.requireAll ? 'calc-result is-pending' : 'calc-result';
       if (scoreEl) scoreEl.textContent = pending.initialScore ?? '';
       // Coded items, once the exam has started: say which ones are left.
-      const listMissing = grids.every(g => g.dataset.code) && missing.length < grids.length;
+      const listMissing = required.every(g => g.dataset.code) && missing.length < required.length;
       resultEl.querySelector('.cr-label').textContent = listMissing
-        ? `${missing.length === 1 ? 'Falta' : 'Faltan'} ${missing.length} de ${grids.length} ítems`
+        ? `${missing.length === 1 ? 'Falta' : 'Faltan'} ${missing.length} de ${required.length} ítems`
         : pending.initialLabel ?? '';
-      detailEl.textContent = listMissing ? missing.map(g => g.dataset.code).join(' · ') : pending.note ?? '';
+      // The note is trusted markup from the JSON (it may hold &lt; / &gt;), like the first render.
+      if (listMissing) detailEl.textContent = missing.map(g => g.dataset.code).join(' · ');
+      else detailEl.innerHTML = pending.note ?? '';
       return;
     }
     let score = 0;
@@ -163,7 +176,9 @@ export function renderScoredCalculator(container, definition, interpret) {
     });
     const r = interpret(score, { untestable, points });
     resultEl.className = `calc-result ${SEVERITY_CLASS[r.severity]}`;
-    if (scoreEl) scoreEl.textContent = definition.maxScore ? `${score} / ${definition.maxScore}` : score;
+    // Decimal comma, like the badges (Wells: "+1,5").
+    const shown = String(score).replace('.', ',');
+    if (scoreEl) scoreEl.textContent = r.scoreText ?? (definition.maxScore ? `${shown} / ${definition.maxScore}` : shown);
     resultEl.querySelector('.cr-label').textContent = r.label;
     if (r.detailHtml !== undefined) detailEl.innerHTML = r.detailHtml;
     else detailEl.textContent = r.detail;
@@ -266,52 +281,4 @@ export function renderScoredCalculator(container, definition, interpret) {
   });
 
   if (definition.showInitialResult) recompute();
-}
-
-/**
- * Renders a free-input calculator (currently only calc-sodio) into
- * `container`. `compute(input)` is js/calculators/calc-sodio.js's compute().
- */
-export function renderInputCalculator(container, definition, compute) {
-  const inputsHtml = definition.inputs.map(inp => {
-    if (inp.type === 'select') {
-      const options = inp.options.map(o => `<option value="${escapeAttr(o.value)}"${o.value === inp.default ? ' selected' : ''}>${o.label}</option>`).join('');
-      return `<div class="calc-input-row"><label>${inp.label}</label><select id="${inp.id}">${options}</select></div>`;
-    }
-    return `<div class="calc-input-row"><label>${inp.label}</label><input type="${inp.type}" id="${inp.id}" value="${inp.default}" min="${inp.min}" max="${inp.max}"></div>`;
-  }).join('');
-
-  container.innerHTML =
-    calloutHtml(definition.intro) +
-    `<div class="card calc-card"><div class="card-body">` +
-    `<div class="calc-inputs">${inputsHtml}</div>` +
-    `<div data-sodio-out style="margin-top:14px;padding:12px;background:var(--bg3);border-radius:10px;border:1px solid var(--border);font-size:13px;color:var(--text2);line-height:1.8">${definition.placeholder}</div>` +
-    `</div></div>`;
-
-  const out = container.querySelector('[data-sodio-out]');
-  const ids = definition.inputs.map(i => i.id);
-
-  function recompute() {
-    const values = {};
-    for (const id of ids) values[id] = parseFloat(container.querySelector(`#${id}`).value);
-    const r = compute({ actual: values['na-actual'], target: values['na-obj'], weightKg: values['na-peso'], sexFactor: values['na-sexo'] });
-    if (!r) {
-      // Incomplete input, or a target at/below the current value: show the
-      // placeholder instead of leaving a stale result on screen.
-      out.innerHTML = definition.placeholder;
-      return;
-    }
-    out.innerHTML =
-      (r.capped
-        ? `<span style="color:var(--red)"><strong>Objetivo limitado a ${r.targetUsed} mEq/L:</strong> no corregir más de +10 mEq/L en 24 h.</span><br>`
-        : '') +
-      `<strong>ACT estimada:</strong> ${r.act.toFixed(1)} L<br>` +
-      `<strong>Déficit de Na⁺:</strong> ${r.deficit} mEq<br>` +
-      `<strong>Volumen SF 3%:</strong> ${r.volumeMl} ml totales<br>` +
-      `<strong>Velocidad:</strong> ${r.rateMlPerHour} ml/h × 24h<br>` +
-      `<span style="color:var(--red)">⚠ Controlar Na⁺ cada 4–6h. No superar +10 mEq/L en 24h (+8 si alcoholismo, desnutrición, hipopotasemia o hepatopatía).</span>`;
-  }
-
-  container.addEventListener('input', recompute);
-  container.addEventListener('change', recompute);
 }

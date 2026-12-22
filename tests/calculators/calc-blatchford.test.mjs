@@ -25,3 +25,11 @@ test('Blatchford bands: 0–1 discharge, 2–6 admit, 7 or more high risk', () =
   assert.equal(interpret(6).severity, 'amber');
   assert.equal(interpret(7).severity, 'red');
 });
+
+// One tap used to show "alta" before Hb and SBP were entered.
+test('Blatchford waits for urea, Hb and SBP; the other markers may stay empty', () => {
+  assert.equal(definition.requireAll, true);
+  const optional = definition.groups.filter(g => g.optional).map(g => g.id);
+  assert.deepEqual(optional, ['blatchford-extra']);
+  assert.equal(definition.result.initialScore, '—');
+});

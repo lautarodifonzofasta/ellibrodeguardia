@@ -21,6 +21,7 @@ import { interpret as news2 } from './calc-news2.js';
 import { interpret as oakland } from './calc-oakland.js';
 import { compute as pef } from './calc-pef.js';
 import { compute as gases } from './calc-gases.js';
+import { compute as sodio } from './calc-sodio.js';
 
 export const SCORED_CALCULATORS = {
   'calc-gcs': gcs,
@@ -44,4 +45,5 @@ export const SCORED_CALCULATORS = {
 export const FORM_CALCULATORS = {
   'calc-pef': pef,
   'calc-gases': gases,
+  'calc-sodio': sodio,
 };
