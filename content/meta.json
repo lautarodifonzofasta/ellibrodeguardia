@@ -805,12 +805,12 @@
     "keywords": ["Glasgow-Blatchford", "Blatchford", "riesgo de hemorragia digestiva", "HDA", "score de hemorragia digestiva alta"]
   },
   "calc-sodio": {
-    "title": "Corrección de sodio",
-    "category": "💊 Referencia",
+    "title": "Hiponatremia: SF 3%",
+    "category": "🧮 Calculadoras",
     "icon": "🧮",
     "badge": "calc",
     "type": "calculator",
-    "keywords": ["corrección de sodio", "sodio", "déficit de agua libre", "Adrogué-Madias", "hipernatremia"]
+    "keywords": ["corrección de sodio", "sodio", "hiponatremia", "SF 3%", "solución hipertónica", "Adrogué-Madias"]
   },
   "drogas": {
     "title": "Drogas de emergencia",
