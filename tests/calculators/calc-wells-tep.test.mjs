@@ -20,13 +20,13 @@ test('Wells-TEP boundaries (source uses s>6 and s>=2 — easy to get off by one)
 // The engine adds up `points`, not the `badge` text. These three items were
 // once stored as 1 while their badge said 1.5, which silently lowered the score.
 test('Wells-TEP items carry the published weights', () => {
-  assert.equal(points('Signos o síntomas de TVP'), 3);
-  assert.equal(points('Diagnóstico alternativo'), 3);
+  assert.equal(points('Signos clínicos de TVP'), 3);
+  assert.equal(points('TEP tan o más probable'), 3);
   assert.equal(points('FC >100'), 1.5);
-  assert.equal(points('Inmovilización o cirugía'), 1.5);
+  assert.equal(points('Inmovilización ≥3 días'), 1.5);
   assert.equal(points('TEP o TVP previo'), 1.5);
   assert.equal(points('Hemoptisis'), 1);
-  assert.equal(points('Cáncer activo'), 1);
+  assert.equal(points('Cáncer en tratamiento'), 1);
   assert.equal(options.reduce((sum, o) => sum + o.points, 0), 12.5);
 });
 
@@ -37,7 +37,7 @@ test('every Wells-TEP badge matches the points it stands for', () => {
 });
 
 test('DVT signs + tachycardia + previous VTE + haemoptysis is high probability', () => {
-  const score = points('Signos o síntomas de TVP') + points('FC >100') + points('TEP o TVP previo') + points('Hemoptisis');
+  const score = points('Signos clínicos de TVP') + points('FC >100') + points('TEP o TVP previo') + points('Hemoptisis');
   assert.equal(score, 7);
   assert.equal(interpret(score).severity, 'red');
 });

@@ -1,0 +1,110 @@
+{
+  "id": "calc-mcisaac",
+  "title": "McIsaac",
+  "requireAll": true,
+  "maxScore": 5,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "McIsaac (Centor modificado) — faringitis por estreptococo del grupo A",
+    "text": "Desde los 3 años, con dolor de garganta. En menores de 3 años no se buscan estreptococos."
+  },
+  "groups": [
+    {
+      "id": "mi-temp",
+      "code": "temperatura",
+      "label": "Temperatura &gt;38 °C (medida o referida)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "mi-tos",
+      "code": "tos",
+      "label": "Ausencia de tos",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "mi-amig",
+      "code": "amígdalas",
+      "label": "Amígdalas tumefactas o con exudado",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "mi-adeno",
+      "code": "adenopatías",
+      "label": "Adenopatía cervical anterior dolorosa",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "mi-edad",
+      "code": "edad",
+      "label": "Edad",
+      "type": "single",
+      "options": [
+        {
+          "label": "3–14 años",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "15–44 años",
+          "points": 0
+        },
+        {
+          "label": "≥45 años",
+          "points": -1,
+          "badge": "-1"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Respondé los 5 ítems",
+    "note": "≤1 sin test ni antibiótico · 2–3 test rápido o cultivo · ≥4 test (o empírico si no hay test)"
+  }
+}

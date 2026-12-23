@@ -67,7 +67,8 @@ function calcEG() {
   const fum = document.getElementById('fum-input');
   const resultEl = document.getElementById('eg-result');
   const trimEl = document.getElementById('eg-trimestre');
-  if (!fum || !fum.value || !resultEl) return;
+  if (!fum || !resultEl) return;
+  // A cleared or half-typed date must not leave the last patient's result.
   const r = computeGestationalAge(fum.value);
   if (r.error) {
     resultEl.textContent = r.error;
@@ -75,7 +76,11 @@ function calcEG() {
     return;
   }
   resultEl.textContent = `${r.weeks} sem + ${r.days} días`;
-  if (trimEl) trimEl.textContent = `${r.trimester} · ${r.half}`;
+  if (trimEl) {
+    trimEl.textContent = r.postTerm
+      ? `Postérmino (≥42 semanas) · FPP ${r.dueDate}`
+      : `${r.trimester} · ${r.half} · FPP ${r.dueDate}`;
+  }
 }
 const AA_ZONES = ['hcd','epi','hci','fd','meso','fi','fid','hipo','fii'];
 function showAAZone(id) {

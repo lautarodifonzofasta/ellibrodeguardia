@@ -1,0 +1,140 @@
+{
+  "id": "calc-scorten",
+  "title": "SCORTEN",
+  "requireAll": true,
+  "maxScore": 7,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "SCORTEN — pronóstico en Stevens-Johnson / NET",
+    "text": "Calcular en las primeras 24 h y de nuevo al día 3."
+  },
+  "groups": [
+    {
+      "id": "sc-edad",
+      "code": "edad",
+      "label": "Edad ≥40 años",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-cancer",
+      "code": "cáncer",
+      "label": "Neoplasia maligna asociada (incluye hematológica)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-fc",
+      "code": "FC",
+      "label": "FC ≥120/min",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-desp",
+      "code": "despegamiento",
+      "label": "Despegamiento inicial &gt;10% de la superficie corporal",
+      "type": "single",
+      "hint": "Se cuenta la piel despegada y la que se despega al frotar, no el eritema.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-urea",
+      "code": "urea",
+      "label": "Urea &gt;10 mmol/l (&gt;60 mg/dl; BUN &gt;28 mg/dl)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-glu",
+      "code": "glucemia",
+      "label": "Glucemia &gt;14 mmol/l (&gt;252 mg/dl)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "sc-bic",
+      "code": "bicarbonato",
+      "label": "Bicarbonato &lt;20 mEq/l",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Respondé los 7 ítems",
+    "note": "Mortalidad observada: 0–1 3,2% · 2 12,1% · 3 35,3% · 4 58,3% · ≥5 90%"
+  }
+}

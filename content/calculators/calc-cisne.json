@@ -1,0 +1,126 @@
+{
+  "id": "calc-cisne",
+  "title": "CISNE",
+  "requireAll": true,
+  "maxScore": 8,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "CISNE — tumor sólido, paciente estable",
+    "text": "Solo en tumor sólido con quimioterapia de intensidad leve a moderada, paciente estable y sin otra razón para internarse. Sirve para no dar de alta a un MASCC ≥21 que en realidad tiene riesgo."
+  },
+  "groups": [
+    {
+      "id": "cisne-ecog",
+      "code": "ECOG",
+      "label": "Estado funcional ECOG ≥2",
+      "type": "single",
+      "hint": "ECOG 2: se vale por sí mismo pero no puede trabajar; levantado más de la mitad del día.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 2,
+          "badge": "+2"
+        }
+      ]
+    },
+    {
+      "id": "cisne-glu",
+      "code": "glucemia",
+      "label": "Hiperglucemia de estrés",
+      "type": "single",
+      "hint": "Glucemia inicial ≥121 mg/dl, o ≥250 mg/dl en diabéticos o con corticoides.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 2,
+          "badge": "+2"
+        }
+      ]
+    },
+    {
+      "id": "cisne-epoc",
+      "code": "EPOC",
+      "label": "EPOC en tratamiento (corticoides, broncodilatadores u O₂)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "cisne-cv",
+      "code": "enfermedad cardiovascular",
+      "label": "Enfermedad cardiovascular crónica",
+      "type": "single",
+      "hint": "Insuficiencia cardíaca, miocardiopatía, cardiopatía hipertensiva, arritmias, valvulopatía, cor pulmonale. No cuenta la HTA sin cardiopatía ni un episodio aislado previo de FA.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "cisne-muc",
+      "code": "mucositis",
+      "label": "Mucositis grado ≥2 (NCI)",
+      "type": "single",
+      "hint": "Úlceras o pseudomembranas en parches, o dolor moderado que obliga a cambiar la dieta.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "cisne-mono",
+      "code": "monocitos",
+      "label": "Monocitos &lt;200/mm³",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Respondé los 6 ítems",
+    "note": "0 bajo · 1–2 intermedio · ≥3 alto"
+  }
+}

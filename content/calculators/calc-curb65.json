@@ -5,25 +5,102 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "CURB-65 — Neumonía adquirida en la comunidad",
-    "text": "1 punto por cada criterio. Score ≥3: neumonía grave, UCI."
+    "text": "1 punto por cada criterio. Para decidir la internación, ATS/IDSA 2019 prefiere el PSI; la UCI se decide con sus criterios mayores y menores."
   },
   "groups": [
     {
-      "id": "curb65",
-      "label": null,
-      "type": "multi",
+      "id": "curb-c",
+      "label": "<strong>C</strong>onfusión de nueva aparición (desorientación en persona, lugar o tiempo)",
+      "type": "single",
       "options": [
-        { "label": "<strong>C</strong>onfusión de nueva aparición", "points": 1, "badge": "+1" },
-        { "label": "<strong>U</strong>rea >44 mg/dl (BUN >19 mg/dl)", "points": 1, "badge": "+1" },
-        { "label": "<strong>R</strong>espiración: FR ≥30 rpm", "points": 1, "badge": "+1" },
-        { "label": "<strong>B</strong>P: PAS <90 o PAD ≤60 mmHg", "points": 1, "badge": "+1" },
-        { "label": "Edad ≥<strong>65</strong> años", "points": 1, "badge": "+1" }
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "curb-u",
+      "label": "<strong>U</strong>rea &gt;42 mg/dl (&gt;7 mmol/l; BUN ≥20 mg/dl)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "No medida (queda CRB-65)",
+          "points": 0,
+          "untestable": true,
+          "badge": "—"
+        }
+      ]
+    },
+    {
+      "id": "curb-r",
+      "label": "<strong>R</strong>espiración: FR ≥30 rpm",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "curb-b",
+      "label": "<strong>B</strong>P: PAS <90 o PAD ≤60 mmHg",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
+      ]
+    },
+    {
+      "id": "curb-65",
+      "label": "Edad ≥<strong>65</strong> años",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1,
+          "badge": "+1"
+        }
       ]
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
-    "note": "0–1: ambulatorio · 2: internación sala · 3–5: UCI"
-  }
+    "initialScore": "—",
+    "initialLabel": "Respondé los 5 ítems",
+    "note": "0–1: ambulatorio · 2: internación breve o ambulatorio supervisado · 3–5: internación, evaluar UCI"
+  },
+  "requireAll": true,
+  "maxScore": 5,
+  "resettable": true
 }

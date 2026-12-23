@@ -6,7 +6,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Glasgow Coma Scale (GCS)",
-    "text": "Evalúa nivel de consciencia. GCS ≤8 → vía aérea comprometida → considerar IOT."
+    "text": "Puntuar cada componente con el estímulo adecuado (presión en el lecho ungueal, el trapecio o la escotadura supraorbitaria). Si un componente no se puede evaluar (intubado, ojos cerrados por edema), marcar NT: no se informa el total."
   },
   "groups": [
     {
@@ -14,36 +14,117 @@
       "label": "Apertura ocular (E)",
       "type": "single",
       "options": [
-        { "label": "Espontánea", "points": 4, "badge": "E4" },
-        { "label": "A la voz", "points": 3, "badge": "E3" },
-        { "label": "Al dolor", "points": 2, "badge": "E2" },
-        { "label": "Sin respuesta", "points": 1, "badge": "E1" }
-      ]
+        {
+          "label": "Espontánea",
+          "points": 4,
+          "badge": "E4"
+        },
+        {
+          "label": "Al sonido",
+          "points": 3,
+          "badge": "E3"
+        },
+        {
+          "label": "A la presión",
+          "points": 2,
+          "badge": "E2"
+        },
+        {
+          "label": "Ninguna",
+          "points": 1,
+          "badge": "E1"
+        },
+        {
+          "label": "No evaluable",
+          "points": 0,
+          "untestable": true,
+          "badge": "NT"
+        }
+      ],
+      "code": "E"
     },
     {
       "id": "gcs-V",
       "label": "Respuesta verbal (V)",
       "type": "single",
       "options": [
-        { "label": "Orientado", "points": 5, "badge": "V5" },
-        { "label": "Confuso", "points": 4, "badge": "V4" },
-        { "label": "Palabras inapropiadas", "points": 3, "badge": "V3" },
-        { "label": "Sonidos incomprensibles", "points": 2, "badge": "V2" },
-        { "label": "Sin respuesta", "points": 1, "badge": "V1" }
-      ]
+        {
+          "label": "Orientado",
+          "points": 5,
+          "badge": "V5"
+        },
+        {
+          "label": "Confuso",
+          "points": 4,
+          "badge": "V4"
+        },
+        {
+          "label": "Palabras",
+          "points": 3,
+          "badge": "V3"
+        },
+        {
+          "label": "Sonidos",
+          "points": 2,
+          "badge": "V2"
+        },
+        {
+          "label": "Ninguna",
+          "points": 1,
+          "badge": "V1"
+        },
+        {
+          "label": "No evaluable (intubado)",
+          "points": 0,
+          "untestable": true,
+          "badge": "NT"
+        }
+      ],
+      "code": "V"
     },
     {
       "id": "gcs-M",
       "label": "Respuesta motora (M)",
       "type": "single",
       "options": [
-        { "label": "Obedece órdenes", "points": 6, "badge": "M6" },
-        { "label": "Localiza el dolor", "points": 5, "badge": "M5" },
-        { "label": "Retirada al dolor", "points": 4, "badge": "M4" },
-        { "label": "Decorticación (flexión anormal)", "points": 3, "badge": "M3" },
-        { "label": "Descerebración (extensión)", "points": 2, "badge": "M2" },
-        { "label": "Sin respuesta", "points": 1, "badge": "M1" }
-      ]
+        {
+          "label": "Obedece órdenes",
+          "points": 6,
+          "badge": "M6"
+        },
+        {
+          "label": "Localiza (lleva la mano por encima de la clavícula hacia el estímulo)",
+          "points": 5,
+          "badge": "M5"
+        },
+        {
+          "label": "Flexión normal (retira)",
+          "points": 4,
+          "badge": "M4"
+        },
+        {
+          "label": "Flexión anormal (lenta, estereotipada)",
+          "points": 3,
+          "badge": "M3"
+        },
+        {
+          "label": "Extensión",
+          "points": 2,
+          "badge": "M2"
+        },
+        {
+          "label": "Ninguna",
+          "points": 1,
+          "badge": "M1"
+        },
+        {
+          "label": "No evaluable",
+          "points": 0,
+          "untestable": true,
+          "badge": "NT"
+        }
+      ],
+      "code": "M"
     }
   ],
   "result": {

@@ -12,6 +12,7 @@
 const UREA_PER_BUN = 2.14; // urea (mg/dL) = BUN (mg/dL) × 2,14
 
 function $(id) { return document.getElementById(id); }
+const listOf = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1] : a.join('');
 
 function setPt(id, on) {
   const el = $(id);
@@ -25,7 +26,10 @@ export function calcBISAP() {
   // B — urea/BUN
   const raw = parseFloat(($('bisap-bun-val').value || '').replace(',', '.'));
   const unit = $('bisap-bun-unit').value;
-  const bun = isNaN(raw) || raw < 0 ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
+  // Below 5 mg/dL of urea (2 of BUN) the value is almost surely in g/L, as many
+  // Argentine labs report it: not scored, so it cannot read as normal.
+  const gPerL = !isNaN(raw) && raw >= 0 && raw < (unit === 'urea' ? 5 : 2);
+  const bun = isNaN(raw) || raw < 0 || gPerL ? null : (unit === 'urea' ? raw / UREA_PER_BUN : raw);
   const b = bun !== null && bun > 25;
   if (b) found.push(unit === 'urea' ? 'urea ' + raw + ' mg/dL' : 'BUN ' + raw + ' mg/dL');
 
@@ -54,20 +58,21 @@ export function calcBISAP() {
 
   const score = [b, i, s, a, p].filter(Boolean).length;
   const hi = score >= 3;
-  const missing = [bun === null && 'urea/BUN', isNaN(age) && 'edad'].filter(Boolean);
+  const reviewed = !$('bisap-rev') || $('bisap-rev').checked;
+  const missing = [bun === null && (gPerL ? 'urea/BUN en mg/dL (¿está en g/L? multiplicá por 100)' : 'urea/BUN'), isNaN(age) && 'edad', !reviewed && 'revisar sensorio, SIRS y derrame'].filter(Boolean);
   const pending = !hi && missing.length > 0;
   const lowMort = score <= 1 ? '<1%' : '~2%';
   $('bisap-score').textContent = pending ? '—' : score;
   $('bisap-risk').textContent = hi
     ? 'Alto riesgo · mortalidad 5–20% (sube con cada punto)'
-    : pending ? 'Falta ' + missing.join(' y ') : 'Bajo riesgo · mortalidad ' + lowMort;
+    : pending ? 'Falta ' + listOf(missing) : 'Bajo riesgo · mortalidad ' + lowMort;
   const out = $('bisap-out');
   out.classList.toggle('hi', hi);
   out.classList.toggle('lo', !hi && !pending);
 
   const detail = found.length ? ' (' + found.join(', ') + ')' : '';
   $('bisap-line').textContent = pending
-    ? 'BISAP incompleto: falta ' + missing.join(' y ') + '.'
+    ? 'BISAP incompleto: falta ' + listOf(missing) + '.'
     : 'BISAP ' + score + '/5' + detail + ' — ' +
       (hi ? 'alto riesgo de mortalidad hospitalaria (5–20%).'
           : 'bajo riesgo (mortalidad ' + lowMort + ').');
@@ -97,6 +102,7 @@ export function resetBISAP() {
   $('bisap-age').value = '';
   $('bisap-i').checked = false;
   $('bisap-p').checked = false;
+  if ($('bisap-rev')) $('bisap-rev').checked = false;
   document.querySelectorAll('.bisap-sirs-c').forEach(c => { c.checked = false; });
   calcBISAP();
 }

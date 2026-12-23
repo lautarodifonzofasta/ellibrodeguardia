@@ -1,0 +1,156 @@
+{
+  "id": "calc-psi",
+  "title": "PSI / PORT",
+  "form": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "PSI/PORT — Pneumonia Severity Index",
+    "text": "Más complejo que CURB-65 pero más validado para el alta precoz. Por convención (en la derivación no se distinguían datos faltantes de normales), un laboratorio no pedido se toma como normal. No define el nivel de cuidado: UCI según criterios ATS/IDSA."
+  },
+  "inputs": [
+    {
+      "id": "psi-edad",
+      "label": "Edad",
+      "unit": "años",
+      "type": "number",
+      "min": 18,
+      "max": 110,
+      "step": 1
+    },
+    {
+      "id": "psi-sexo",
+      "label": "Sexo",
+      "type": "select",
+      "default": "m",
+      "options": [
+        {
+          "value": "m",
+          "label": "Hombre"
+        },
+        {
+          "value": "f",
+          "label": "Mujer"
+        }
+      ]
+    },
+    {
+      "id": "psi-geriatrico",
+      "label": "Vive en un hogar geriátrico",
+      "type": "check",
+      "section": "Antecedentes",
+      "points": 10
+    },
+    {
+      "id": "psi-neoplasia",
+      "label": "Neoplasia activa o diagnosticada en el último año (excepto carcinoma basocelular o espinocelular de piel)",
+      "type": "check",
+      "points": 30
+    },
+    {
+      "id": "psi-hepato",
+      "label": "Hepatopatía crónica (cirrosis u otra, p. ej. hepatitis crónica activa)",
+      "type": "check",
+      "points": 20
+    },
+    {
+      "id": "psi-ic",
+      "label": "Insuficiencia cardíaca (disfunción sistólica o diastólica documentada)",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-acv",
+      "label": "ACV o AIT (clínico, o ACV en TC/RM)",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-renal",
+      "label": "Enfermedad renal crónica o urea/creatinina alteradas documentadas",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-sensorio",
+      "label": "Desorientación no crónica (persona, lugar o tiempo), estupor o coma",
+      "type": "check",
+      "section": "Examen físico",
+      "points": 20
+    },
+    {
+      "id": "psi-fr",
+      "label": "FR ≥30 rpm",
+      "type": "check",
+      "points": 20
+    },
+    {
+      "id": "psi-pas",
+      "label": "PAS &lt;90 mmHg",
+      "type": "check",
+      "points": 20
+    },
+    {
+      "id": "psi-temp",
+      "label": "T° &lt;35 °C o ≥40 °C",
+      "type": "check",
+      "points": 15
+    },
+    {
+      "id": "psi-fc",
+      "label": "FC ≥125 lpm",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-ph",
+      "label": "pH arterial &lt;7,35",
+      "type": "check",
+      "section": "Laboratorio e imagen",
+      "points": 30
+    },
+    {
+      "id": "psi-bun",
+      "label": "BUN ≥30 mg/dl (urea ≥64 mg/dl = 0,64 g/L)",
+      "type": "check",
+      "points": 20
+    },
+    {
+      "id": "psi-na",
+      "label": "Na &lt;130 mEq/L",
+      "type": "check",
+      "points": 20
+    },
+    {
+      "id": "psi-glu",
+      "label": "Glucemia ≥250 mg/dl",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-hto",
+      "label": "Hematocrito &lt;30%",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-o2",
+      "label": "PaO₂ &lt;60 mmHg, SatO₂ &lt;90% o IOT antes de la internación",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-derrame",
+      "label": "Derrame pleural",
+      "type": "check",
+      "points": 10
+    },
+    {
+      "id": "psi-revisado",
+      "label": "Revisé antecedentes, examen físico y el laboratorio disponible: lo que no marqué está ausente",
+      "type": "check",
+      "section": "Antes del resultado"
+    }
+  ],
+  "placeholder": "Cargá la edad y revisá antecedentes, examen y laboratorio."
+}

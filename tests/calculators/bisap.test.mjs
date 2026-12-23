@@ -17,7 +17,7 @@ function fakeElement(props = {}) {
   };
 }
 
-const IDS = ['bisap-score', 'bisap-bun-val', 'bisap-i', 'bisap-sirs-count', 'bisap-age', 'bisap-p',
+const IDS = ['bisap-rev', 'bisap-score', 'bisap-bun-val', 'bisap-i', 'bisap-sirs-count', 'bisap-age', 'bisap-p',
   'bisap-pt-b', 'bisap-pt-i', 'bisap-pt-s', 'bisap-pt-a', 'bisap-pt-p', 'bisap-out', 'bisap-risk', 'bisap-line'];
 let el, sirs, copied;
 const realNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
@@ -43,7 +43,8 @@ afterEach(() => {
   if (realNavigator) Object.defineProperty(globalThis, 'navigator', realNavigator);
 });
 
-const fill = ({ urea = '', unit = 'urea', mental = false, sirsN = 0, age = '', effusion = false } = {}) => {
+const fill = ({ urea = '', unit = 'urea', mental = false, sirsN = 0, age = '', effusion = false, rev = true } = {}) => {
+  el['bisap-rev'].checked = rev;
   el['bisap-bun-val'].value = String(urea);
   el['bisap-bun-unit'].value = unit;
   el['bisap-i'].checked = mental;
@@ -68,6 +69,10 @@ test('BISAP: no low-risk verdict until urea/BUN and age are entered', () => {
   assert.equal(el['bisap-risk'].textContent, 'Falta urea/BUN', 'two points and a blank field: still pending');
   fill({ age: 200, urea: 40 });
   assert.equal(el['bisap-risk'].textContent, 'Falta edad', 'impossible age counts as missing');
+  fill({ urea: '0.6', age: 50 });
+  assert.match(el['bisap-risk'].textContent, /g\/L/, 'urea in g/L is not read as normal');
+  fill({ urea: 40, age: 50, rev: false });
+  assert.equal(el['bisap-risk'].textContent, 'Falta revisar sensorio, SIRS y derrame', 'unticked boxes are not read as absent until reviewed');
   fill({ urea: 40, age: 50 });
   assert.equal(el['bisap-score'].textContent, 0);
   assert.equal(el['bisap-risk'].textContent, 'Bajo riesgo · mortalidad <1%');
@@ -129,7 +134,8 @@ test('BISAP: Limpiar clears every field and recalculates', () => {
   assert.equal(el['bisap-age'].value, '');
   assert.ok(!el['bisap-i'].checked && !el['bisap-p'].checked && sirs.every(c => !c.checked));
   assert.deepEqual(points(), []);
-  assert.equal(el['bisap-line'].textContent, 'BISAP incompleto: falta urea/BUN y edad.');
+  assert.equal(el['bisap-rev'].checked, false);
+  assert.equal(el['bisap-line'].textContent, 'BISAP incompleto: falta urea/BUN, edad y revisar sensorio, SIRS y derrame.');
 });
 
 test('BISAP: Copiar copies the line and confirms on the button for 1.5 s', async () => {

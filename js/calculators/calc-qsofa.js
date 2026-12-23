@@ -6,7 +6,7 @@
 /** @typedef {{severity: 'red'|'amber', label: string, detail: string, detailHtml: string}} Interpretation */
 
 const POSITIVE = [
-  'La mortalidad intrahospitalaria es 3 a 14 veces mayor que con qSOFA &lt; 2.',
+  'Fuera de la UCI y con infección sospechada, la mortalidad intrahospitalaria es 3 a 14 veces mayor que con qSOFA &lt; 2.',
   'Buscar disfunción orgánica: <strong>SOFA y lactato</strong>.',
   'Si hay hipoperfusión, iniciar los 3 pilares sin esperar resultados: fluidos, ATB en la 1.ª hora y control del foco.',
 ];

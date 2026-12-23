@@ -707,7 +707,7 @@
     "icon": "🦠",
     "badge": "calc",
     "type": "calculator",
-    "keywords": ["SOFA", "qSOFA", "disfunción orgánica"]
+    "keywords": ["SOFA", "disfunción orgánica", "Sepsis-3"]
   },
   "calc-wells-tep": {
     "title": "Wells TEP",
@@ -734,12 +734,12 @@
     "keywords": ["HEART", "riesgo de dolor torácico"]
   },
   "calc-chads": {
-    "title": "CHA₂DS₂-VASc",
+    "title": "CHA₂DS₂-VA",
     "category": "🧮 Calculadoras",
     "icon": "🩺",
     "badge": "calc",
     "type": "calculator",
-    "keywords": ["CHA2DS2-VASc", "CHADS", "anticoagular FA", "fibrilación auricular"]
+    "keywords": ["CHA2DS2-VA", "CHA2DS2-VASc", "CHADS", "anticoagular FA", "fibrilación auricular"]
   },
   "calc-nihss": {
     "title": "NIHSS",
@@ -790,7 +790,7 @@
   },
   "calc-wells-tvp": {
     "title": "Wells TVP",
-    "category": "💊 Referencia",
+    "category": "🧮 Calculadoras",
     "icon": "🧮",
     "badge": "calc",
     "type": "calculator",
@@ -798,7 +798,7 @@
   },
   "calc-blatchford": {
     "title": "Score Blatchford",
-    "category": "💊 Referencia",
+    "category": "🧮 Calculadoras",
     "icon": "🧮",
     "badge": "calc",
     "type": "calculator",

@@ -1,5 +1,5 @@
 
-<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP masivo = emergencia con mortalidad >50%</span>Inestabilidad hemodinámica → trombolisis sistémica sin esperar TC.</div></div>
+<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo (ex «masivo»): mortalidad intrahospitalaria ~20%, más de 40% con colapso o paro</span>Inestable con eco que muestra sobrecarga del VD y TC no disponible de inmediato → reperfusión sin esperar la TC. Sin dilatación del VD, buscar otra causa del shock.</div></div>
 
 <div class="tabs">
   <div class="tab on" data-tab-grp="tep" onclick="switchTab(this,'tep','tep-flags')">🚩 Sospecha</div>
@@ -31,26 +31,7 @@
 <div id="tep-algo" class="tab-pane">
   <div class="card"><div class="card-header"><div class="card-ico ico-blue">📊</div><div class="card-header-text"><div class="card-title">Score de Wells para TEP</div></div></div>
   <div class="card-body">
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Criterio</th><th>Puntos</th></tr></thead>
-      <tbody>
-        <tr><td>Signos/síntomas de TVP</td><td class="tbl-dose">+3</td></tr>
-        <tr><td>Diagnóstico alternativo menos probable que TEP</td><td class="tbl-dose">+3</td></tr>
-        <tr><td>FC &gt;100 lpm</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>Inmovilización o cirugía en últimas 4 semanas</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>TEP o TVP previo</td><td class="tbl-dose">+1,5</td></tr>
-        <tr><td>Hemoptisis</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Cáncer activo (tratamiento en últimos 6 meses)</td><td class="tbl-dose">+1</td></tr>
-      </tbody>
-    </table></div>
-    <div class="tbl-wrap mt-8"><table class="tbl">
-      <thead><tr><th>Score</th><th>Probabilidad</th><th>Prevalencia TEP</th><th>Conducta</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag t-g">≤1</span></td><td>Baja</td><td>~10%</td><td>D-dímero → si neg: descarta</td></tr>
-        <tr><td><span class="tag t-a">2–6</span></td><td>Moderada</td><td>~30%</td><td>D-dímero → si pos: TC-AP</td></tr>
-        <tr><td><span class="tag t-r">&gt;6</span></td><td>Alta</td><td>~65%</td><td>TC-AP directamente</td></tr>
-      </tbody>
-    </table></div>
+    <div data-calculator="calc-wells-tep"></div>
     <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><strong>D-dímero</strong> solo útil si probabilidad baja/moderada. Alto D-dímero sin TC <em>no confirma</em> TEP. En &gt;50 años: usar umbral ajustado = edad × 10 mcg/L.</div></div>
     <div class="sec-hd mt-12"><div class="sec-hd-lbl">ECG en TEP</div><div class="sec-hd-line"></div></div>
     <ul class="bullets">
@@ -63,21 +44,21 @@
 
 <div id="tep-tto" class="tab-pane">
   <div class="tabs" style="margin-bottom:14px">
-    <div class="tab on" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-masivo')">TEP masivo</div>
-    <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Sub-masivo / Leve</div>
+    <div class="tab on" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-masivo')">Alto riesgo</div>
+    <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Riesgo intermedio / bajo</div>
   </div>
   <div id="tep-masivo" class="tab-pane on">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP masivo = hipotensión (PAS &lt;90 o caída &gt;40 mmHg) + criterios de TEP</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta</div></div>
+    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo = paro cardíaco, shock obstructivo (PAS &lt;90 o vasopresores + hipoperfusión), o PAS &lt;90 / caída ≥40 mmHg durante más de 15 min no explicada por arritmia, hipovolemia o sepsis</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta. Empezar <span class="drug">HNF IV</span> con bolo ajustado a peso apenas se sospecha.</div></div>
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Trombolisis sistémica</div><div class="step-body">
           <span class="drug">Alteplase (rtPA)</span> <span class="dose">100 mg IV en 2h</span><br>
-          O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h × 24h</span><br>
-          <strong>Contraindicaciones absolutas:</strong> ACV hemorrágico previo, ACV isquémico &lt;3m, neoplasia intracraneal, cirugía mayor &lt;3 semanas, hemorragia activa
+          O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h durante 12–24 h</span> (o 1,5 millones UI en 2 h)<br>
+          <strong>Contraindicaciones absolutas (ESC 2019):</strong> ACV hemorrágico o de origen desconocido, ACV isquémico &lt;6 meses, neoplasia del SNC, trauma mayor, cirugía o TEC &lt;3 semanas, diátesis hemorrágica, sangrado activo<br><strong>Relativas:</strong> AIT &lt;6 meses, anticoagulación oral, embarazo o 1.ª semana posparto, punción no compresible, RCP traumática, PAS &gt;180, hepatopatía avanzada, endocarditis, úlcera péptica activa<br>Si no se puede trombolizar: embolectomía quirúrgica o tratamiento por catéter
         </div></div></div>
-        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Esperar 2–3h post-alteplase, luego iniciar HNF infusión (sin bolo inicial)</div></div></div>
+        <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Con estreptoquinasa: suspender la HNF durante la infusión. Al terminar el trombolítico, medir KPTT y (re)iniciar la infusión de HNF sin bolo cuando sea &lt;2× el control; ajustar a 1,5–2,5×</div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Soporte hemodinámico</div><div class="step-body">
-          <span class="drug">Noradrenalina</span> <span class="dose">0,1–1 mcg/kg/min</span> si hipotensión refractaria<br>
+          <span class="drug">Noradrenalina</span> <span class="dose">0,2–1 mcg/kg/min</span> si hipotensión refractaria<br>
           Cuidado con volemización: el VD dilatado empeora si sobrecarga
         </div></div></div>
       </div>
@@ -87,16 +68,18 @@
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Anticoagulación inmediata</div><div class="step-body">
-          <span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span> (preferida ambulatoriamente)<br>
-          O <span class="drug">HNF IV</span> infusión si hospitalizacion o inestabilidad (KPTT 50–70)<br>
+          <span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span> (de elección frente a la HNF en la mayoría)<br>
+          O <span class="drug">HNF IV</span> <span class="dose">80 UI/kg en bolo → 18 UI/kg/h</span> (KPTT 1,5–2,5× el control) si hay inestabilidad o reperfusión prevista, depuración de creatinina &lt;30 ml/min u obesidad extrema<br>
           <span class="drug">Rivaroxabán</span> <span class="dose">15 mg c/12h × 21 días → 20 mg/día</span> (NACO alternativo)
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Decisión de internación — score sPESI</div><div class="step-body">
-          <strong>sPESI = 0</strong> + troponina y BNP normales + eco sin disfunción VD → considerar alta precoz<br>
-          <strong>sPESI ≥1</strong> o disfunción VD → internar 48–72h mínimo
+          <strong>sPESI = 0</strong>, sin disfunción del VD (eco o TC) y con troponina normal → candidato a alta precoz si no hay comorbilidad grave y están asegurados el seguimiento y la anticoagulación<br>
+          <strong>sPESI ≥1</strong>, disfunción del VD o troponina elevada → internar y estratificar (intermedio-bajo o intermedio-alto)
+          <div class="mt-8" data-calculator="calc-spesi"></div>
         </div></div></div>
-        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Duración anticoagulación</div><div class="step-body">Factor provocador transitorio (cirugía, inmovilización): 3 meses<br>Sin factor identificado: 3–6 meses mínimo, discutir indefinida<br>Cáncer: preferir HBPM o NACO, indefinida</div></div></div>
+        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Duración anticoagulación</div><div class="step-body">Factor provocador transitorio (cirugía, inmovilización): 3 meses<br>Sin factor identificado: ≥3 meses y considerar anticoagulación extendida indefinida<br>Cáncer: HBPM, apixabán, edoxabán o rivaroxabán (con cáncer digestivo o genitourinario no resecado, preferir HBPM o apixabán), ≥6 meses y mientras el cáncer esté activo</div></div></div>
       </div>
     </div></div>
   </div>
 </div>
+<p class="src-line">Fuentes: Konstantinides et al., guía ESC de TEP agudo, Eur Heart J 2020;41:543 (tablas 4 y 10) · registro de TEP de alto riesgo, J Am Coll Cardiol 2024;83:35 (mortalidad). Revisión: 2026-12.</p>

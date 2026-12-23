@@ -74,7 +74,7 @@ test('the modules that open on the page show their sources', () => {
 test('the CURB-65 on the page asks what the app asks and takes its answer from it', () => {
   const plain = t => normalize(t.replace(/<[^>]+>/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<'));
   const asked = all(/<span class="tx">(.*?)<\/span><span class="mas">/g).map(plain);
-  assert.deepEqual(asked, json('content/calculators/calc-curb65.json').groups[0].options.map(o => plain(o.label)));
+  assert.deepEqual(asked, json('content/calculators/calc-curb65.json').groups.map(g => plain(g.label)));
   assert.match(script, /import\(new URL\(APP \+ 'js\/calculators\/calc-curb65\.js'/);
   assert.doesNotMatch(script + page, /Neumonía grave|Mortalidad/, 'la conducta no se copia a mano');
 });

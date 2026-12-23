@@ -1,0 +1,211 @@
+{
+  "id": "calc-bwps",
+  "title": "Burch-Wartofsky",
+  "requireAll": true,
+  "maxScore": 140,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "Burch-Wartofsky — tormenta tiroidea",
+    "text": "Requiere tirotoxicosis bioquímica (TSH suprimida, salvo causa central): el nivel de T4/T3 no distingue tormenta de tirotoxicosis no complicada. Una opción por fila. Si no se puede separar una enfermedad intercurrente de la tirotoxicosis, se asigna el puntaje más alto."
+  },
+  "groups": [
+    {
+      "id": "bw-temp",
+      "code": "temperatura",
+      "label": "Temperatura",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;37,2 °C",
+          "points": 0
+        },
+        {
+          "label": "37,2–37,7 °C",
+          "points": 5,
+          "badge": "+5"
+        },
+        {
+          "label": "37,8–38,3 °C",
+          "points": 10,
+          "badge": "+10"
+        },
+        {
+          "label": "38,4–38,8 °C",
+          "points": 15,
+          "badge": "+15"
+        },
+        {
+          "label": "38,9–39,4 °C",
+          "points": 20,
+          "badge": "+20"
+        },
+        {
+          "label": "39,5–39,9 °C",
+          "points": 25,
+          "badge": "+25"
+        },
+        {
+          "label": "≥40 °C",
+          "points": 30,
+          "badge": "+30"
+        }
+      ]
+    },
+    {
+      "id": "bw-fc",
+      "code": "frecuencia cardíaca",
+      "label": "Frecuencia cardíaca",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;99 lpm",
+          "points": 0
+        },
+        {
+          "label": "99–109 lpm",
+          "points": 5,
+          "badge": "+5"
+        },
+        {
+          "label": "110–119 lpm",
+          "points": 10,
+          "badge": "+10"
+        },
+        {
+          "label": "120–129 lpm",
+          "points": 15,
+          "badge": "+15"
+        },
+        {
+          "label": "130–139 lpm",
+          "points": 20,
+          "badge": "+20"
+        },
+        {
+          "label": "≥140 lpm",
+          "points": 25,
+          "badge": "+25"
+        }
+      ],
+      "hint": "Banda original 99–109 (Burch y Wartofsky 1993). La guía ATA 2016 imprime 100–109 y MDCalc 90–109."
+    },
+    {
+      "id": "bw-snc",
+      "code": "sistema nervioso",
+      "label": "Sistema nervioso central",
+      "type": "single",
+      "options": [
+        {
+          "label": "Sin alteración",
+          "points": 0
+        },
+        {
+          "label": "Leve: agitación",
+          "points": 10,
+          "badge": "+10"
+        },
+        {
+          "label": "Moderada: delirium, psicosis, letargo extremo",
+          "points": 20,
+          "badge": "+20"
+        },
+        {
+          "label": "Grave: convulsiones o coma",
+          "points": 30,
+          "badge": "+30"
+        }
+      ]
+    },
+    {
+      "id": "bw-gi",
+      "code": "digestivo",
+      "label": "Digestivo y hepático",
+      "type": "single",
+      "options": [
+        {
+          "label": "Sin alteración",
+          "points": 0
+        },
+        {
+          "label": "Moderada: diarrea, náuseas, vómitos o dolor abdominal",
+          "points": 10,
+          "badge": "+10"
+        },
+        {
+          "label": "Grave: ictericia sin otra causa",
+          "points": 20,
+          "badge": "+20"
+        }
+      ]
+    },
+    {
+      "id": "bw-ic",
+      "code": "insuficiencia cardíaca",
+      "label": "Insuficiencia cardíaca",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Leve: edema de miembros inferiores",
+          "points": 5,
+          "badge": "+5"
+        },
+        {
+          "label": "Moderada: rales bibasales",
+          "points": 10,
+          "badge": "+10"
+        },
+        {
+          "label": "Grave: edema agudo de pulmón",
+          "points": 15,
+          "badge": "+15"
+        }
+      ]
+    },
+    {
+      "id": "bw-fa",
+      "code": "fibrilación auricular",
+      "label": "Fibrilación auricular",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 10,
+          "badge": "+10"
+        }
+      ]
+    },
+    {
+      "id": "bw-desenc",
+      "code": "desencadenante",
+      "label": "Desencadenante identificado",
+      "type": "single",
+      "hint": "Ej.: infección, cirugía, yodo, suspensión de antitiroideos, parto, trauma.",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 10,
+          "badge": "+10"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Elegí una opción en cada fila",
+    "note": "≥45 altamente sugestivo · 25–44 sugiere tormenta inminente · &lt;25 poco probable"
+  }
+}

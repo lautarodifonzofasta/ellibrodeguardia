@@ -1,0 +1,144 @@
+{
+  "id": "calc-rose",
+  "title": "ROSE",
+  "requireAll": true,
+  "maxScore": 7,
+  "resettable": true,
+  "hidePoints": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "ROSE — riesgo de evento grave o muerte al mes tras un síncope",
+    "text": "Alto riesgo con un solo criterio. No se usa solo: la ESC 2018 indica que los puntajes no superan al buen juicio clínico."
+  },
+  "groups": [
+    {
+      "id": "rs-bnp",
+      "code": "BNP",
+      "label": "BNP ≥300 pg/ml (BNP, no NT-proBNP)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        },
+        {
+          "label": "No medido",
+          "points": 0,
+          "untestable": true
+        }
+      ]
+    },
+    {
+      "id": "rs-bradi",
+      "code": "bradicardia",
+      "label": "Bradicardia ≤50 lpm en la guardia o antes de llegar",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "rs-tr",
+      "code": "tacto rectal",
+      "label": "Sangre oculta en el tacto rectal (si se sospecha hemorragia digestiva)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ],
+      "hint": "Hacer el tacto solo si se sospecha hemorragia digestiva; si no se sospecha, marcar No."
+    },
+    {
+      "id": "rs-hb",
+      "code": "hemoglobina",
+      "label": "Hb ≤9 g/dl",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        },
+        {
+          "label": "No medida",
+          "points": 0,
+          "untestable": true
+        }
+      ]
+    },
+    {
+      "id": "rs-dt",
+      "code": "dolor torácico",
+      "label": "Dolor torácico asociado al síncope",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "rs-q",
+      "code": "onda Q",
+      "label": "ECG con onda Q (no en DIII)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "rs-sat",
+      "code": "saturación",
+      "label": "SatO₂ ≤94% al aire ambiente",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 0
+        },
+        {
+          "label": "Sí",
+          "points": 1
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Respondé los 7 ítems",
+    "note": "Un criterio alcanza para alto riesgo"
+  }
+}

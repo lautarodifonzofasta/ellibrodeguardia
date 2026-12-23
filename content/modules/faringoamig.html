@@ -7,41 +7,27 @@
   <div class="card"><div class="card-body">
     <div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">El 80-90% son virales — el objetivo es identificar el 10% que necesita ATB</span>Principales bacterias: S. pyogenes (EBHGA). Complicaciones si no tratado: fiebre reumática, absceso periamigdalino.</div></div>
     <div class="sec-hd mt-12"><div class="sec-hd-lbl">Score de McIsaac (modificación de Centor)</div><div class="sec-hd-line"></div></div>
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Criterio</th><th>Puntos</th></tr></thead>
-      <tbody>
-        <tr><td>T° &gt;38°C</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Ausencia de tos</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Exudado o inflamación amigdalina</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Adenopatía cervical anterior dolorosa</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Edad 3–14 años</td><td class="tbl-dose">+1</td></tr>
-        <tr><td>Edad ≥45 años</td><td class="tbl-dose">-1</td></tr>
-      </tbody>
-    </table></div>
-    <div class="tbl-wrap mt-8"><table class="tbl">
-      <thead><tr><th>Score</th><th>Probabilidad EBHGA</th><th>Conducta</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag t-g">≤0</span></td><td>~2%</td><td>No ATB, no cultivo</td></tr>
-        <tr><td><span class="tag t-g">1</span></td><td>~5%</td><td>No ATB, no cultivo</td></tr>
-        <tr><td><span class="tag t-a">2–3</span></td><td>~15–32%</td><td>Cultivo / RADT, tratar si positivo</td></tr>
-        <tr><td><span class="tag t-r">4–5</span></td><td>~52%</td><td>Tratar empíricamente (o cultivo)</td></tr>
-      </tbody>
-    </table></div>
+    <div data-calculator="calc-mcisaac"></div>
   </div></div>
 </div>
 <div id="far-tto" class="tab-pane">
   <div class="card"><div class="card-body">
     <div class="algo">
-      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Antibiótico si McIsaac ≥4 o cultivo/RADT positivo</div><div class="step-body">
-        <span class="drug">Amoxicilina</span> <span class="dose">500 mg c/8h VO × 10 días</span> — <strong>primera elección</strong><br>
-        O <span class="drug">Amoxicilina</span> <span class="dose">1g c/12h VO × 10 días</span><br>
-        <em>Si alergia a penicilina:</em> <span class="drug">Azitromicina</span> <span class="dose">500 mg/día × 5 días</span> O <span class="drug">Claritromicina</span> <span class="dose">500 mg c/12h × 10 días</span>
+      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Antibiótico si test rápido o cultivo positivo. Consenso SADI 2012: con McIsaac 4–5 se puede testear o tratar empírico; sin test disponible, antibiótico solo con ≥3 criterios. IDSA 2012 exige confirmación; en niños y adolescentes, test rápido negativo → cultivo</div><div class="step-body">
+        <span class="drug">Penicilina V</span> <span class="dose">adultos 500 mg c/12h o 250 mg c/6h VO × 10 días</span> · <span class="dose">niños 250 mg c/8–12h</span> (IDSA; SADI: ≥27 kg 750.000 UI c/12h) — <strong>primera elección</strong><br>
+        O <span class="drug">Amoxicilina</span> niños <span class="dose">50 mg/kg/día (máx. 1 g/día) en 1 o 2 tomas VO × 10 días</span> · adultos <span class="dose">1 g/día o 500 mg c/12h</span><br>
+        O <span class="drug">Penicilina G benzatínica</span> <span class="dose">1.200.000 UI IM dosis única</span> (≥27 kg; <span class="dose">600.000 UI</span> si &lt;27 kg) — si no va a cumplir el tratamiento oral<br>
+        <em>Alergia a penicilina no inmediata:</em> <span class="drug">Cefalexina</span> <span class="dose">20 mg/kg c/12h (máx. 500 mg por dosis; adultos 500 mg c/12h) × 10 días</span><br>
+        <em>Alergia inmediata (anafilaxia, urticaria o angioedema, broncoespasmo):</em> <span class="drug">Azitromicina</span> <span class="dose">12 mg/kg/día (máx. 500 mg; adultos 500 mg/día) × 5 días</span> O <span class="drug">Claritromicina</span> <span class="dose">7,5 mg/kg c/12h (máx. 250 mg por dosis; adultos 250 mg c/12h) × 10 días</span> O <span class="drug">Clindamicina</span> <span class="dose">7 mg/kg c/8h (máx. 300 mg por dosis; adultos 300 mg c/8h) × 10 días</span>. La resistencia a macrólidos varía según la región
       </div></div></div>
       <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Analgesia / antitérmicos</div><div class="step-body">
-        <span class="drug">Ibuprofeno</span> <span class="dose">400 mg c/8h</span> (superior al paracetamol en odinofagia)<br>
-        <span class="drug">Dexametasona</span> <span class="dose">10 mg IM dosis única</span> — reduce dolor en primeras 24h (opcional)
+        <span class="drug">Ibuprofeno</span> <span class="dose">400 mg c/8h</span> (niños 10 mg/kg c/8h, máx. 400 mg por dosis) o <span class="drug">Paracetamol</span> <span class="dose">500–1000 mg c/6–8h, máx. 4 g/día (3 g/día con hepatopatía o alcoholismo)</span> (niños 15 mg/kg c/6h, máx. 60 mg/kg/día): ambos alivian la odinofagia, sin evidencia de que uno supere al otro (SADI 2012)<br>
+        Evitar la aspirina en niños (síndrome de Reye)<br>
+        <strong>Corticoides:</strong> no se recomiendan de rutina (IDSA 2012; el consenso SADI 2012 no da una recomendación firme)
       </div></div></div>
-      <div class="step"><div class="step-n">!</div><div class="step-c"><div class="step-title">Sospecha de mononucleosis</div><div class="step-body">Adenopatías cervicales masivas + exudado bilateral + esplenomegalia + joven → NO dar amoxicilina (rash en 90%). Pedir serología VEB / Monospot.</div></div></div>
+      <div class="step"><div class="step-n">!</div><div class="step-c"><div class="step-title">Sospecha de mononucleosis</div><div class="step-body">Adenopatías cervicales masivas + exudado bilateral + esplenomegalia + joven → Evitar aminopenicilinas (rash ~30% con amoxicilina en series recientes, 80–100% en las antiguas). Pedir serología VEB / Monospot.</div></div></div>
     </div>
   </div></div>
 </div>
+<p class="src-line">Fuentes: Shulman et al., guía IDSA de faringitis estreptocócica, Clin Infect Dis 2012;55:e86 · Lopardo et al., consenso SADI/SAP/SAM/SADEBAC de infecciones respiratorias, Medicina (B Aires) 2012;72:484 · McIsaac et al., CMAJ 1998;158:75 y CMAJ 2000;163:811 · Chovel-Sella et al., Pediatrics 2013;131:e1424 (rash por amoxicilina en mononucleosis). Revisión: 2026-12.</p>
+

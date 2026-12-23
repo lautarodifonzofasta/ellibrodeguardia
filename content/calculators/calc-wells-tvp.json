@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Wells TVP — probabilidad pre-test de trombosis venosa profunda",
-    "text": ""
+    "text": "Modelo de dos niveles (Wells 2003): ≤1 TVP improbable, ≥2 TVP probable."
   },
   "groups": [
     {
@@ -13,22 +13,62 @@
       "label": null,
       "type": "multi",
       "options": [
-        { "label": "Cáncer activo", "points": 1, "badge": "+1" },
-        { "label": "Parálisis o inmovilización reciente de MMII", "points": 1, "badge": "+1" },
-        { "label": "Cirugía mayor o reposo en cama >3 días (últimas 12 semanas)", "points": 1, "badge": "+1" },
-        { "label": "Dolor localizado en trayecto venoso profundo", "points": 1, "badge": "+1" },
-        { "label": "Edema de todo el miembro inferior", "points": 1, "badge": "+1" },
-        { "label": "Pantorrilla >3 cm respecto de la contralateral (10 cm bajo la tuberosidad tibial)", "points": 1, "badge": "+1" },
-        { "label": "Edema con fóvea solo en miembro sintomático", "points": 1, "badge": "+1" },
-        { "label": "Venas superficiales colaterales (no varicosas)", "points": 1, "badge": "+1" },
-        { "label": "TVP previa documentada", "points": 1, "badge": "+1" },
-        { "label": "Diagnóstico alternativo tan o más probable", "points": -2, "badge": "−2" }
+        {
+          "label": "Cáncer activo (tratamiento en curso, en los últimos 6 meses o paliativo)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Parálisis, paresia o yeso reciente en miembros inferiores",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Reposo en cama ≥3 días, o cirugía mayor con anestesia general o regional en las últimas 12 semanas",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Dolor localizado en el trayecto venoso profundo",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Edema de todo el miembro inferior",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Pantorrilla ≥3 cm más grande que la contralateral (10 cm bajo la tuberosidad tibial)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Edema con fóvea solo en el miembro sintomático",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Venas superficiales colaterales (no varicosas)",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "TVP previa documentada",
+          "points": 1,
+          "badge": "+1"
+        },
+        {
+          "label": "Diagnóstico alternativo tan o más probable que TVP",
+          "points": -2,
+          "badge": "-2"
+        }
       ]
     }
   ],
   "result": {
-    "initialScore": 0,
-    "initialLabel": "Seleccioná los criterios presentes",
-    "note": "≤1: improbable → D-dímero · ≥2: probable → eco Doppler · ≥3: probabilidad alta"
+    "initialScore": "—",
+    "initialLabel": "Marcá los criterios presentes (ninguno = 0 puntos)",
+    "note": "≤1 improbable → D-dímero · ≥2 probable → eco Doppler"
   }
 }

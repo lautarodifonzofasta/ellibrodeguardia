@@ -1,0 +1,147 @@
+{
+  "id": "calc-mascc",
+  "title": "MASCC",
+  "requireAll": true,
+  "maxScore": 26,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "MASCC — riesgo en neutropenia febril",
+    "text": "Se calcula al presentarse el episodio, sin demorar la primera dosis de antibiótico (dentro de la primera hora). En leucemia aguda en inducción o trasplante de progenitores (autólogo o alogénico) no hay manejo ambulatorio aunque el MASCC sea ≥21; en neoplasias hematológicas rinde peor."
+  },
+  "groups": [
+    {
+      "id": "mascc-carga",
+      "code": "carga de enfermedad",
+      "label": "Carga de enfermedad",
+      "type": "single",
+      "options": [
+        {
+          "label": "Sin síntomas o síntomas leves",
+          "points": 5,
+          "badge": "+5"
+        },
+        {
+          "label": "Síntomas moderados",
+          "points": 3,
+          "badge": "+3"
+        },
+        {
+          "label": "Síntomas graves o moribundo",
+          "points": 0
+        }
+      ],
+      "hint": "Estado general atribuible al episodio de neutropenia febril. Se elige una sola opción."
+    },
+    {
+      "id": "mascc-pas",
+      "code": "hipotensión",
+      "label": "Hipotensión (PAS ≤90 mmHg)",
+      "type": "single",
+      "options": [
+        {
+          "label": "No (PAS &gt;90)",
+          "points": 5,
+          "badge": "+5"
+        },
+        {
+          "label": "Sí (PAS ≤90)",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": "mascc-epoc",
+      "code": "EPOC",
+      "label": "EPOC",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 4,
+          "badge": "+4"
+        },
+        {
+          "label": "Sí",
+          "points": 0
+        }
+      ],
+      "hint": "Bronquitis crónica activa, enfisema, caída del VEF o necesidad de O₂, corticoides o broncodilatadores al momento del episodio."
+    },
+    {
+      "id": "mascc-tumor",
+      "code": "tipo de tumor",
+      "label": "Tipo de tumor",
+      "type": "single",
+      "options": [
+        {
+          "label": "Tumor sólido, o hematológico sin infección fúngica previa",
+          "points": 4,
+          "badge": "+4"
+        },
+        {
+          "label": "Hematológico con infección fúngica previa",
+          "points": 0
+        }
+      ],
+      "hint": "Infección fúngica previa: documentada, o sospechada y tratada empíricamente."
+    },
+    {
+      "id": "mascc-deshid",
+      "code": "deshidratación",
+      "label": "Deshidratación que requiere hidratación parenteral",
+      "type": "single",
+      "options": [
+        {
+          "label": "No",
+          "points": 3,
+          "badge": "+3"
+        },
+        {
+          "label": "Sí",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": "mascc-amb",
+      "code": "dónde empezó la fiebre",
+      "label": "Dónde empezó la fiebre",
+      "type": "single",
+      "options": [
+        {
+          "label": "Ambulatorio",
+          "points": 3,
+          "badge": "+3"
+        },
+        {
+          "label": "Internado",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "id": "mascc-edad",
+      "code": "edad",
+      "label": "Edad",
+      "type": "single",
+      "options": [
+        {
+          "label": "&lt;60 años",
+          "points": 2,
+          "badge": "+2"
+        },
+        {
+          "label": "≥60 años",
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "—",
+    "initialLabel": "Respondé los 7 ítems",
+    "note": "≥21 bajo riesgo · &lt;21 alto riesgo"
+  }
+}

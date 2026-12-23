@@ -34,43 +34,18 @@
 </div>
 <div id="apx-score" class="tab-pane">
 <div class="card"><div class="card-body">
-<p>Los puntajes ordenan el riesgo y deciden a quién pedirle imagen. No reemplazan el examen repetido. WSES 2020 prefiere el <strong>AIR</strong> en adultos; el Alvarado es poco específico y sirve sobre todo para alejar el diagnóstico.</p>
+<p>Los puntajes ordenan el riesgo y deciden a quién pedirle imagen. No reemplazan el examen repetido. WSES 2020 recomienda el <strong>AIR</strong> (o el AAS) en adultos; el Alvarado es poco específico y sirve sobre todo para alejar el diagnóstico.</p>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">AIR (Appendicitis Inflammatory Response)</div><div class="sec-hd-line"></div></div>
-<div class="tbl-wrap mt-8"><table class="tbl">
-  <thead><tr><th>Ítem</th><th>Puntos</th></tr></thead>
-  <tbody>
-    <tr><td>Vómitos</td><td>1</td></tr>
-    <tr><td>Dolor en fosa ilíaca derecha</td><td>1</td></tr>
-    <tr><td>Rebote o defensa: leve / moderado / intenso</td><td>1 / 2 / 3</td></tr>
-    <tr><td>Temperatura ≥38,5 °C</td><td>1</td></tr>
-    <tr><td>Neutrófilos 70–84% / ≥85%</td><td>1 / 2</td></tr>
-    <tr><td>Leucocitos 10.000–14.900 / ≥15.000 por mm³</td><td>1 / 2</td></tr>
-    <tr><td>PCR 10–49 mg/L / ≥50 mg/L</td><td>1 / 2</td></tr>
-  </tbody>
-</table></div>
-<p class="mt-8"><span class="tag t-g">0–4 bajo</span> <span class="tag t-a">5–8 intermedio</span> <span class="tag t-r">9–12 alto</span></p>
+<div class="mt-8" data-calculator="calc-air"></div>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">Alvarado</div><div class="sec-hd-line"></div></div>
-<div class="tbl-wrap mt-8"><table class="tbl">
-  <thead><tr><th>Ítem</th><th>Puntos</th></tr></thead>
-  <tbody>
-    <tr><td>Migración del dolor a FID</td><td>1</td></tr>
-    <tr><td>Anorexia</td><td>1</td></tr>
-    <tr><td>Náuseas o vómitos</td><td>1</td></tr>
-    <tr><td>Dolor a la palpación en FID</td><td>2</td></tr>
-    <tr><td>Rebote</td><td>1</td></tr>
-    <tr><td>Temperatura ≥37,3 °C</td><td>1</td></tr>
-    <tr><td>Leucocitos &gt;10.000 por mm³</td><td>2</td></tr>
-    <tr><td>Neutrófilos &gt;75%</td><td>1</td></tr>
-  </tbody>
-</table></div>
-<p class="mt-8"><span class="tag t-g">0–4 bajo</span> <span class="tag t-a">5–6 intermedio</span> <span class="tag t-r">7–10 alto</span></p>
+<div class="mt-8" data-calculator="calc-alvarado"></div>
 <div class="sec-hd mt-12"><div class="sec-hd-lbl">Qué hacer con el resultado</div><div class="sec-hd-line"></div></div>
 <div class="tbl-wrap mt-8"><table class="tbl">
   <thead><tr><th>Riesgo</th><th>Conducta</th></tr></thead>
   <tbody>
-    <tr><td><span class="tag t-g">Bajo</span></td><td>Sin imagen de rutina. Alta con pautas y <strong>reevaluación en 12–24 h</strong>, o buscar otro diagnóstico. Si es anciano, embarazada o inmunosuprimido, el puntaje no alcanza: imagen</td></tr>
-    <tr><td><span class="tag t-a">Intermedio</span></td><td><strong>Imagen</strong>: ecografía y, si no define, TC. Sin imagen disponible: observación con examen y laboratorio repetidos a las 6–12 h</td></tr>
-    <tr><td><span class="tag t-r">Alto</span></td><td>Cirugía. En menores de 40 años con AIR 9–12 o Alvarado 9–10 se puede operar sin TC (WSES 2020); en mayores de 40, TC igual</td></tr>
+    <tr><td><span class="tag t-g">Bajo</span></td><td>Sin imagen de rutina. Alta con pautas si el estado general está conservado y <strong>control dentro de las 24 h</strong>, o buscar otro diagnóstico. En embarazadas, ancianos o inmunosuprimidos los puntajes rinden peor: imagen</td></tr>
+    <tr><td><span class="tag t-a">Intermedio</span></td><td><strong>Imagen</strong>: ecografía y, si no define, TC. Sin imagen disponible: observación internado, con examen y nuevo puntaje cada 4–6 h</td></tr>
+    <tr><td><span class="tag t-r">Alto</span></td><td>Evaluación por cirugía. En menores de 40 años con AIR 9–12 <strong>y</strong> Alvarado 9–10 (y AAS ≥16) se puede evitar la TC antes de la laparoscopía (WSES 2020, sugerencia débil); en mayores de 40, imagen antes de operar</td></tr>
   </tbody>
 </table></div>
 </div></div>
@@ -162,6 +137,6 @@
   <li><strong>Volver antes si</strong>: el dolor aumenta o se localiza abajo a la derecha, fiebre, vómitos repetidos, dolor al caminar o al toser, abdomen duro</li>
 </ul>
 <div class="cl cl-b mt-8"><div class="cl-ico">📝</div><div class="cl-body"><span class="cl-title">Dejar asentado</span>Horas de evolución · puntaje · resultado de BHCG · qué mostró la imagen (y si el apéndice se vio o no) · hora de la consulta con cirugía · cuándo y dónde se controla.</div></div>
-<p class="src-line">Fuentes: Di Saverio et al., WSES Jerusalem guidelines 2020, World J Emerg Surg 15:27 · Andersson y Andersson, World J Surg 2008;32:1843 (puntaje AIR) · Alvarado, Ann Emerg Med 1986;15:557 · SADI 2018, Infecciones intraabdominales: puesta al día y recomendaciones, Medicina (B Aires) 78:417 · Sartelli et al., WSES 2017, guías de infecciones intraabdominales, World J Emerg Surg 12:29. Revisión: 2026-12.</p>
+<p class="src-line">Fuentes: Di Saverio et al., WSES Jerusalem guidelines 2020, World J Emerg Surg 15:27 · Andersson y Andersson, World J Surg 2008;32:1843 (puntaje AIR) · Andersson et al., World J Surg 2021;45:2081 · Alvarado, Ann Emerg Med 1986;15:557 · SADI 2018, Infecciones intraabdominales: puesta al día y recomendaciones, Medicina (B Aires) 78:417 · Sartelli et al., WSES 2017, guías de infecciones intraabdominales, World J Emerg Surg 12:29. Revisión: 2026-12.</p>
 </div></div>
 </div>

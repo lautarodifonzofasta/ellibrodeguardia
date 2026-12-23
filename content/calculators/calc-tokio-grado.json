@@ -1,0 +1,89 @@
+{
+  "id": "calc-tokio-grado",
+  "title": "Tokio 2018: gravedad",
+  "hidePoints": true,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "Gravedad de la colangitis — Tokio 2018",
+    "text": "Reevaluar la gravedad con frecuencia según la respuesta al tratamiento inicial y ante cualquier deterioro."
+  },
+  "groups": [
+    {
+      "id": "tg-3",
+      "label": "Disfunción de órgano (grado III)",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Cardiovascular: hipotensión que requiere dopamina ≥5 µg/kg/min o cualquier dosis de noradrenalina",
+          "points": 100
+        },
+        {
+          "label": "Neurológica: alteración de la conciencia",
+          "points": 100
+        },
+        {
+          "label": "Respiratoria: PaO₂/FiO₂ &lt;300",
+          "points": 100
+        },
+        {
+          "label": "Renal: oliguria o creatinina &gt;2,0 mg/dl",
+          "points": 100
+        },
+        {
+          "label": "Hepática: RIN &gt;1,5",
+          "points": 100
+        },
+        {
+          "label": "Hematológica: plaquetas &lt;100.000/mm³",
+          "points": 100
+        }
+      ]
+    },
+    {
+      "id": "tg-2",
+      "label": "Criterios de grado II (hacen falta dos)",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Leucocitos &gt;12.000 o &lt;4.000/mm³",
+          "points": 1
+        },
+        {
+          "label": "Fiebre ≥39 °C",
+          "points": 1
+        },
+        {
+          "label": "Edad ≥75 años",
+          "points": 1
+        },
+        {
+          "label": "Bilirrubina total ≥5 mg/dl",
+          "points": 1
+        },
+        {
+          "label": "Hipoalbuminemia: &lt;0,7 veces el límite inferior normal",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "tg-rev",
+      "label": "Si no hay ninguno",
+      "type": "multi",
+      "optional": true,
+      "options": [
+        {
+          "label": "Revisé todos los criterios de grado II y III: ninguno presente",
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "result": {
+    "initialScore": "",
+    "initialLabel": "Marcá los criterios presentes",
+    "note": "Sin ningún criterio, es grado I solo si ya revisaste presión y vasopresores, conciencia, PaO₂/FiO₂, creatinina o diuresis, RIN, plaquetas, leucocitos, temperatura, edad, bilirrubina y albúmina."
+  }
+}

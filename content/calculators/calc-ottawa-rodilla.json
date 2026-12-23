@@ -1,0 +1,65 @@
+{
+  "id": "calc-ottawa-rodilla",
+  "title": "Ottawa rodilla",
+  "hidePoints": true,
+  "showInitialResult": true,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "Regla de Ottawa de rodilla",
+    "text": "Trauma agudo de rodilla, solo lesiones óseas (no heridas aisladas de piel). Dar 4 pasos cuenta aunque renguee."
+  },
+  "groups": [
+    {
+      "id": "or-aplica",
+      "label": "Primero: ¿se puede usar la regla?",
+      "type": "multi",
+      "options": [
+        {
+          "label": "No se puede examinar bien: alteración de la conciencia, intoxicado, lesiones múltiples, paraplejía",
+          "points": 1000
+        },
+        {
+          "label": "Lesión de más de 7 días o es una reconsulta",
+          "points": 1001
+        },
+        {
+          "label": "Menor de 5 años",
+          "points": 1002
+        },
+        {
+          "label": "Entre 5 y 17 años",
+          "points": 900
+        }
+      ]
+    },
+    {
+      "id": "or-crit",
+      "label": "Radiografía si hay alguno",
+      "type": "multi",
+      "options": [
+        {
+          "label": "55 años o más",
+          "points": 1
+        },
+        {
+          "label": "Dolor aislado en la rótula (sin otro dolor óseo en la rodilla)",
+          "points": 2
+        },
+        {
+          "label": "Dolor en la cabeza del peroné",
+          "points": 3
+        },
+        {
+          "label": "No flexiona a 90°",
+          "points": 4
+        },
+        {
+          "label": "No puede dar 4 pasos, ni al lesionarse ni en la guardia",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

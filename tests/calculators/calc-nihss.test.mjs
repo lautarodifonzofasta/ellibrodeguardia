@@ -74,7 +74,7 @@ test('NIHSS coma (1a = 3) fixes 1b=2, 1c=2, 7=0, 8=2, 9=3 and nothing else', () 
 
 test('NIHSS severity bands: 0 · 1–4 · 5–15 · 16–20 · ≥21', () => {
   assert.deepEqual([interpret(0).severity, interpret(0).label], ['green', 'Sin déficit en la escala']);
-  for (const s of [1, 4]) assert.deepEqual([interpret(s).severity, interpret(s).label], ['amber', 'ACV menor'], `score ${s}`);
+  for (const s of [1, 4]) assert.deepEqual([interpret(s).severity, interpret(s).label], ['amber', 'ACV leve (1–4)'], `score ${s}`);
   for (const s of [5, 15]) assert.deepEqual([interpret(s).severity, interpret(s).label], ['red', 'ACV moderado'], `score ${s}`);
   for (const s of [16, 20]) assert.deepEqual([interpret(s).severity, interpret(s).label], ['red', 'ACV moderado a grave'], `score ${s}`);
   for (const s of [21, 42]) assert.deepEqual([interpret(s).severity, interpret(s).label], ['red', 'ACV grave'], `score ${s}`);
@@ -84,8 +84,9 @@ test('NIHSS clinical lines switch at ≤3, ≥6 and >25, as in the ACV module', 
   assert.match(interpret(3).detail, /clopidogrel/);
   assert.doesNotMatch(interpret(4).detail, /clopidogrel/);
   assert.match(interpret(4).detail, /discapacitante/);
-  assert.doesNotMatch(interpret(5).detail, /gran vaso/);
-  assert.match(interpret(6).detail, /gran vaso/);
+  assert.match(interpret(5).detail, /no se descarta/, '5: a large-vessel occlusion is less likely, not ruled out');
+  assert.match(interpret(6).detail, /pensar oclusión de gran vaso/);
+  assert.doesNotMatch(interpret(5).detail, /pensar oclusión/);
   assert.doesNotMatch(interpret(25).detail, /hemorrágica/);
   assert.match(interpret(26).detail, /hemorrágica/);
   for (let s = 0; s <= 42; s++) assert.doesNotMatch(interpret(s).detail, /<|&gt;/, `score ${s}: markup in plain detail`);

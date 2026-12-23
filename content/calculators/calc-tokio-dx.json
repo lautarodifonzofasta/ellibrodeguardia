@@ -1,0 +1,60 @@
+{
+  "id": "calc-tokio-dx",
+  "title": "Tokio 2018: diagnóstico",
+  "hidePoints": true,
+  "showInitialResult": true,
+  "resettable": true,
+  "intro": {
+    "kind": "b",
+    "icon": "ℹ️",
+    "title": "Criterios diagnósticos de Tokio 2018 — colangitis aguda",
+    "text": "Marcá lo que tiene el paciente."
+  },
+  "groups": [
+    {
+      "id": "tk-a",
+      "label": "A · Inflamación sistémica",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Fiebre &gt;38 °C o escalofríos con temblor",
+          "points": 100
+        },
+        {
+          "label": "Leucocitos &lt;4.000 o &gt;10.000/mm³, o PCR ≥1 mg/dl",
+          "points": 100
+        }
+      ]
+    },
+    {
+      "id": "tk-b",
+      "label": "B · Colestasis",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Ictericia: bilirrubina total ≥2 mg/dl",
+          "points": 10
+        },
+        {
+          "label": "Fosfatasa alcalina, GGT, AST o ALT &gt;1,5 veces el límite normal",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "tk-c",
+      "label": "C · Imagen",
+      "type": "multi",
+      "options": [
+        {
+          "label": "Dilatación de la vía biliar",
+          "points": 1
+        },
+        {
+          "label": "Evidencia de la causa: cálculo, estenosis, prótesis",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}
