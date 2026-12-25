@@ -17,13 +17,13 @@
     {
       "name": "Diazepam (Valium)",
       "indication": "Status epiléptico, abstinencia alcohólica",
-      "dose": "0,15–0,2 mg/kg IV · IM: 10 mg · Rectal: 10–20 mg",
+      "dose": "0,15–0,2 mg/kg IV lento (máx 10 mg por dosis, 5 mg/min) · IM: 10 mg · Rectal: 10–20 mg",
       "caution": "Depresión respiratoria"
     },
     {
       "name": "Midazolam (Dormicum)",
       "indication": "Sedación, status epiléptico, agitación",
-      "dose": "IM: 0,2 mg/kg · IV: 1–2,5 mg titulado · Status: 10 mg IM",
+      "dose": "Status del adulto: 10 mg IM, también en mayores · Agitación: 5–10 mg IM · Sedación: 1–2,5 mg IV en 2 min, titular · Para sedar o calmar desde los 60 años: 2–3 mg IM o 0,5–1 mg IV",
       "caution": "Hipotensión, depresión respiratoria"
     },
     {
@@ -47,7 +47,7 @@
     {
       "name": "Alteplase (Actilyse)",
       "indication": "ACV isquémico, TEP masivo, IAM",
-      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg) · TEP: 100 mg en 2h",
+      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg), 10% en bolo y el resto en 60 min · TEP: 10 mg en bolo + 90 mg en 2 h (&lt;65 kg: total máx 1,5 mg/kg); en paro, 50 mg en bolo",
       "caution": "Hemorragia. Contraindicaciones absolutas."
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Haloperidol (Haldol)",
       "indication": "Agitación, psicosis",
-      "dose": "5 mg IM (repetir c/30 min, máx 20 mg/día)",
+      "dose": "5 mg IM, repetir recién a la hora (máx 20 mg/día) · Adulto mayor: 0,5–1 mg IM (máx 5 mg/día)",
       "caution": "QT largo, síntomas extrapiramidales"
     }
   ]

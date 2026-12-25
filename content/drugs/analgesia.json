@@ -29,7 +29,7 @@
     {
       "name": "Ketorolac (Toradol)",
       "indication": "Dolor agudo, cólico, odontalgias",
-      "dose": "30 mg IV/IM · 10 mg VO c/6h (máx 5 días)",
+      "dose": "10 mg IV/IM; después, 10–30 mg c/8h (máx 90 mg/día, 2 días) · 10 mg VO c/6h (máx 5 días) · No en mayores de 65, embarazo, asma, deshi&shy;dratación, anticoa&shy;gulados ni con otro AINE",
       "caution": "IR, úlcera, sangrado. No &gt;5 días."
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "Paracetamol (Tafirol)",
       "indication": "Dolor/fiebre, embarazo",
-      "dose": "1g VO/IV c/6h (máx 4g/día · 2g/día en hepatópata)",
+      "dose": "1g VO/IV c/6h (máx 4g/día · 2g/día en hepatópata) · Menos de 50 kg: 15 mg/kg c/6h",
       "caution": "Hepatotoxicidad en sobredosis o alcohol crónico"
     },
     {
@@ -59,7 +59,7 @@
     {
       "name": "Lidocaína (Xylocaína)",
       "indication": "Anestesia local, antiarrítmico",
-      "dose": "Infiltración: 1–2% s/adrenalina · Arritmia: 1–1,5 mg/kg IV",
+      "dose": "Infiltración: 1–2% s/adrenalina, máx 4,5 mg/kg y nunca más de 300 mg (desde 67 kg: 30 ml al 1% o 15 al 2%; con 50 kg: 22 ml al 1% u 11 al 2%) · Arritmia: 1–1,5 mg/kg IV",
       "caution": "Convulsiones y cardiotoxicidad si sobredosis"
     },
     {
