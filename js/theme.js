@@ -2,6 +2,8 @@
 // persists the choice in localStorage (the original always reset to dark
 // data-theme="dark" on reload, matching neither the saved choice nor the OS
 // preference) and falls back to prefers-color-scheme on first visit.
+import { pintarFranja } from './franja.js';
+
 const STORAGE_KEY = 'elg-theme';
 
 export function initTheme(themeBtn) {
@@ -19,6 +21,7 @@ export function initTheme(themeBtn) {
 function applyTheme(theme, themeBtn) {
   document.documentElement.dataset.theme = theme;
   themeBtn.textContent = theme === 'dark' ? '🌙' : '☀️';
+  pintarFranja();
 }
 
 function safeGet() {

@@ -14,8 +14,10 @@
   // Before the first paint: the saved theme (so the intro and the app don't
   // flash dark first) and whether to skip the intro: deep links (#modulo)
   // and reloads within the same session go straight in. See js/splash.js.
+  // Also marks the app opened from its icon on an iPhone (css/tokens.css).
   (function () {
     var d = document.documentElement;
+    if (navigator.standalone) d.classList.add('instalada');
     try {
       var t = localStorage.getItem('elg-theme');
       if (t === 'light' || t === 'dark') d.dataset.theme = t;
@@ -41,7 +43,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="El Libro">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<!-- Until js/franja.js sets them to the color of the screen being shown -->
 <meta name="theme-color" content="#181c24" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
 <link rel="manifest" href="manifest.json">
@@ -55,6 +58,9 @@
 <link rel="stylesheet" href="css/splash.css">
 </head>
 <body>
+<!-- Color of the strip behind the clock on an installed iPhone: js/franja.js -->
+<div id="franja" aria-hidden="true"></div>
+
 <!-- INTRO (splash): animated by js/splash.js, styles in css/splash.css.
      The book is the logo, traced from the original animation. -->
 <div id="splash" aria-hidden="true">

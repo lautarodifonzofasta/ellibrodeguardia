@@ -11,6 +11,7 @@ import { setActiveSidebarItem } from './sidebar.js';
 import { mountHome } from './home.js';
 import { resolveRedirect } from './redirects.js';
 import { fitTables } from './tablas.js';
+import { pintarFranja } from './franja.js';
 
 const NOT_FOUND_HTML = `<div class="view active"><div style="padding:40px;text-align:center;color:var(--text3)"><div style="font-size:32px;margin-bottom:12px">🔧</div><div style="font-size:15px;font-weight:600;margin-bottom:6px">Módulo en construcción</div><div style="font-size:13px">Disponible en la próxima actualización.</div></div></div>`;
 
@@ -77,6 +78,7 @@ async function navigate(id) {
   updateBreadcrumb(id);
   // The home has its own ground (bordó gradient) under a transparent topbar.
   document.getElementById('shell')?.classList.toggle('is-home', id === 'home');
+  pintarFranja();
   if (sidebarEl) setActiveSidebarItem(sidebarEl, id);
 
   const wrapper = document.createElement('div');
