@@ -10,7 +10,7 @@
     {
       "name": "Ceftriaxona (Rocefín)",
       "indication": "Gram-, neumococo, meningococo, N. gonorrhoeae",
-      "dose": "1–2 g c/24h IV"
+      "dose": "1–2 g c/24h IV · Meningitis: 2 g c/12h"
     },
     {
       "name": "Ampicilina-sulbactam (Unasyn)",
@@ -30,7 +30,7 @@
     {
       "name": "Vancomicina",
       "indication": "MRSA, Gram+ resistentes",
-      "dose": "15–20 mg/kg c/8–12h IV (monitorear nivel)"
+      "dose": "15–20 mg/kg c/8–12h IV (máx 2 g por dosis), a no más de 10 mg/min (1 g en 100 min), nunca en bolo (monitorear nivel)"
     },
     {
       "name": "Metronidazol (Flagyl)",

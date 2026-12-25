@@ -17,13 +17,13 @@
     {
       "name": "Amiodarona (Ancoron)",
       "indication": "FA, TV con pulso, FV",
-      "dose": "TV/FV: 300 mg bolo · FA: 150 mg IV en 10 min → infusión",
+      "dose": "Paro (FV o TV sin pulso): 300 mg en bolo · TV con pulso o FA: 150 mg IV en 10 min → infusión 1 mg/min por 6 h · FA con WPW: no dar",
       "caution": "QT largo, bradicardia, hepatotoxicidad"
     },
     {
       "name": "Atropina",
       "indication": "Bradicardia sintomática, intox. organofosfatos",
-      "dose": "1 mg IV c/3–5 min (máx 3 mg)",
+      "dose": "Bradi&shy;cardia: 1 mg IV c/3–5 min (máx 3 mg) · Organo&shy;fosforados: 2 mg IV y duplicar c/5 min hasta pulmones limpios, sin máximo",
       "caution": "Glaucoma, HPB, taquicardia"
     },
     {
@@ -77,19 +77,19 @@
     {
       "name": "Digoxina (Lanicor)",
       "indication": "FA con IC/disfunción sistólica",
-      "dose": "Carga 0,5 mg IV → 0,25 mg c/6h × 2",
+      "dose": "Carga IV, 8–12 mcg/kg en total: la mitad, y después un cuarto c/6–8h × 2 (70 kg: 0,4 → 0,2 → 0,2 mg), nunca más de 1 mg en total. Cada parte en 10–20 min, reevaluando antes · Adulto mayor, bajo peso o riñón afectado: 8 mcg/kg o menos · No cargar si tomó digoxina en las últimas 2 semanas ni en la FA con WPW",
       "caution": "IR, hipopotasemia, intoxicación digitálica"
     },
     {
       "name": "Heparina no fraccionada",
       "indication": "IAM, TEP, anticoagulación urgente",
-      "dose": "IAM: 60–70 UI/kg bolo · Infusión 12–15 UI/kg/h",
+      "dose": "IAM, con o sin trombo&shy;lítico: 60 UI/kg bolo (máx 4.000 UI) → infusión 12 UI/kg/h (máx 1.000 UI/h) · Angio&shy;plastia primaria: ver Dolor torácico · TEP: 80 UI/kg bolo → 18 UI/kg/h, sin esos máximos",
       "caution": "Sangrado, trombocitopenia (HIT)"
     },
     {
       "name": "Enoxaparina (Clexane)",
       "indication": "SCA, TEP, TVP",
-      "dose": "1 mg/kg SC c/12h · SCA: 0,5 mg/kg IV bolo",
+      "dose": "1 mg/kg SC c/12h (ClCr &lt;30: una vez por día) · Angio&shy;plastia primaria: 0,5 mg/kg IV · Con trombo&shy;lítico: ver Dolor torácico",
       "caution": "IR → ajustar dosis o usar HNF"
     },
     {

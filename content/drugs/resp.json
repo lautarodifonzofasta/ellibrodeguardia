@@ -11,7 +11,7 @@
     {
       "name": "Salbutamol (Ventolin)",
       "indication": "Asma, EPOC",
-      "dose": "Nebuliz: 2,5–5 mg c/20 min · Inhaler: 4–8 puff · IV: 0,5 mcg/kg/min",
+      "dose": "Nebuliz: 2,5–5 mg c/20 min · Inhaler: 4–8 puff · IV: excepcional, 250 mcg muy lento, con monitor",
       "caution": "Taquicardia, hipopotasemia"
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Sulfato de Magnesio",
       "indication": "Asma refractaria, Torsades, eclampsia",
-      "dose": "Asma: 2g IV en 20 min · Eclampsia: 4g en 20 min → 1–2 g/h",
+      "dose": "Asma: 2g IV en 20 min · Eclampsia: 4g en 20 min → 1 g/h (2 g/h solo con riñón normal; falla renal u oliguria: máx 20 g en 48 h). Suspender si pierde el reflejo rotuliano u orina menos de 100 ml en 4 h",
       "caution": "Hipotensión, bloqueo NM (si muy elevado)"
     },
     {

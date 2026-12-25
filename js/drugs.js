@@ -32,7 +32,8 @@ export function renderDrugReference(container, indexData, categories) {
   container.innerHTML =
     calloutHtml(indexData.intro) +
     `<div class="tabs" style="flex-wrap:wrap">${tabs}</div>` +
-    panes;
+    panes +
+    (indexData.sources ? `<p class="src-line">${indexData.sources}</p>` : '');
 
   container.addEventListener('click', e => {
     const tab = e.target.closest('.tab');
