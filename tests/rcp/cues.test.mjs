@@ -80,7 +80,7 @@ test('a drug indication is announced once per dose; a snapshot after a long gap 
   const announced = new Set();
   let s = check(rcp, started(), 'non_shockable', 40);           // Box 9: adrenalina lo antes posible
   const c = cuesFor(st(s, 43), announced);
-  assert.deepEqual(c.map(x => x.voice), ['Ritmo no desfibrilable. Reiniciar compresiones.', 'Corresponde adrenalina.']);
+  assert.deepEqual(c.map(x => x.voice), ['Ritmo no desfibrilable. Si es organizado, buscar pulso. Si no, compresiones.', 'Corresponde adrenalina.']);
   s = rcp.giveMedication(rcp.resumeCpr(s, sec(45)), { drugId: 'adrenalina', name: 'Adrenalina', dose: '1 mg', route: 'IV/IO' }, sec(50));
   cuesFor(st(s, 60), announced);
   // screen locked for 10 min: on return, only what applies now (alert due + window late)

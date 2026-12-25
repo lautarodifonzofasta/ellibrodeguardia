@@ -11,7 +11,7 @@
     {
       "name": "Adrenalina (Epinefrina)",
       "indication": "PCR, anafilaxis",
-      "dose": "PCR: 1 mg IV c/3–5 min · Anafilaxis: 0,3–0,5 mg IM",
+      "dose": "PCR: 1 mg IV c/3–5 min · Anafilaxia: 0,5 mg IM en el muslo, repetir a los 5 min",
       "caution": "Taquiarritmias"
     },
     {
@@ -72,7 +72,7 @@
       "name": "Labetalol (Trandate)",
       "indication": "Crisis HTA, disección, ACV",
       "dose": "20 mg IV c/10 min (máx 300 mg) · Infusión: 1–2 mg/min",
-      "caution": "Asma, IC descompensada"
+      "caution": "Asma, bloqueo AV, bradicardia, IC descompensada, feocromocitoma sin bloqueo alfa"
     },
     {
       "name": "Digoxina (Lanicor)",

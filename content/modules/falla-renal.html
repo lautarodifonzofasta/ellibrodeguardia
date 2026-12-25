@@ -1,22 +1,71 @@
-
-<div class="cl cl-r"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Buscar causa reversible. Corregir volemia, suspender nefrotóxicos.</span></div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Tres preguntas en diez minutos</span>¿Tiene el potasio alto? ¿Está tapado? ¿Está seco? ECG, gases y ecografía las contestan.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="fra" onclick="switchTab(this,'fra','fra-dx')">🔍 Diagnóstico</div>
-  <div class="tab" data-tab-grp="fra" onclick="switchTab(this,'fra','fra-tto')">💊 Manejo</div>
+  <div class="tab on" data-tab-grp="fral" onclick="switchTab(this,'fral','fral-0')">¿Qué tan grave?</div>
+  <div class="tab" data-tab-grp="fral" onclick="switchTab(this,'fral','fral-1')">¿Por qué?</div>
+  <div class="tab" data-tab-grp="fral" onclick="switchTab(this,'fral','fral-2')">Qué hacer</div>
+  <div class="tab" data-tab-grp="fral" onclick="switchTab(this,'fral','fral-3')">Destino</div>
 </div>
-<div id="fra-dx" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Definición</div><div class="step-body">↑ Creatinina ≥0,3 mg/dl en 48h o ≥1,5× basal en 7 días · Diuresis &lt;0,5 ml/kg/h × 6h</div></div></div>
-    <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Clasificar</div><div class="step-body"><strong>Prerrenal (60–70%):</strong> deshidratación, sepsis, ICC · mejora con volumen<br><strong>Renal intrínseca:</strong> necrosis tubular (isquemia, aminoglucósidos, contrastes)<br><strong>Posrenal (5%):</strong> obstrucción → ecografía urgente</div></div></div>
-    <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Alarma → UCI</div><div class="step-body">Oliguria/anuria · K⁺ &gt;6 · pH &lt;7,2 · EAP · Uremia sintomática</div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Laboratorio</div><div class="step-body">Creatinina + urea · Ionograma · EAB · Orina · Eco renal si sospecha obstructiva</div></div></div>
-  </div>
-</div></div></div>
-<div id="fra-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Suspender nefrotóxicos — inmediato</div><div class="step-body">IECA · ARA-II · AINE · Aminoglucósidos · Contraste · Diuréticos si hipovolemia</div></div></div>
-    <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Prerrenal → reponer volemia</div><div class="step-body"><span class="drug">SF 0,9%</span> <span class="dose">500 ml IV en 30 min</span> → reevaluar · Objetivo: diuresis &gt;0,5 ml/kg/h</div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Complicaciones</div><div class="step-body">K⁺ &gt;6 → módulo Hiperkalemia · Acidosis → NaHCO₃ · EAP → <span class="drug">Furosemida</span> <span class="dose">40–80 mg IV</span></div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Internación · Diálisis si</div><div class="step-body">Anuria refractaria · K⁺ &gt;6,5 sin respuesta · pH &lt;7,1 · EAP refractario · Uremia</div></div></div>
-  </div>
-</div></div></div>
+<div id="fral-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Grado</th><th>Creatinina</th><th>Diuresis</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">1</td><td>1,5–1,9 veces la basal, o +0,3 mg/dl en 48 h</td><td>&lt;0,5 ml/kg/h por 6–12 h</td></tr>
+<tr><td class="tbl-name">2</td><td>2–2,9 veces</td><td>&lt;0,5 ml/kg/h por 12 h o más</td></tr>
+<tr><td class="tbl-name">3</td><td>3 veces o más, o ≥4 mg/dl, o diálisis</td><td>&lt;0,3 ml/kg/h por 24 h, o anuria 12 h</td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>Sin creatinina previa, es aguda</strong> hasta demostrar lo contrario. Riñones chicos, anemia y fósforo alto orientan a crónica</li>
+  <li>La creatinina llega tarde: la diuresis avisa antes</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Qué pedir</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>ECG, gases, ionograma, urea, creatinina, calcio, fósforo, CPK, hemograma</li>
+  <li>Orina con sedimento. Sodio y creatinina en orina <strong>antes</strong> del diurético</li>
+  <li>Ecografía renal y vesical: globo, hidronefrosis, tamaño</li>
+</ul>
+</div></div>
+</div>
+<div id="fral-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Causa</th><th>Pistas</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name"><strong>Seco o hipoper&shy;fundido</strong></td><td>Diarrea, sangrado, sepsis, IC. Urea/creatinina &gt;40, sodio urinario &lt;20, excreción de sodio &lt;1% (con diuréticos no sirve)</td><td>Volumen, o sacar agua si es IC</td></tr>
+<tr><td class="tbl-name"><strong>Tapado</strong></td><td>Globo, próstata, un solo riñón, cálculo, cáncer pelviano. Anuria brusca</td><td>Sonda ya. Hidronefrosis con fiebre: <a class="xref" href="#colico-renal" onclick="navId('colico-renal');return false">descom&shy;primir hoy</a></td></tr>
+<tr><td class="tbl-name"><strong>Riñón enfermo</strong></td><td>Cilindros granulosos: necrosis tubular. Hematíes dismórficos y proteínas: glomerulo&shy;nefritis. Rash, fiebre y eosinófilos: nefritis por fármacos</td><td>Nefrología. Si sube rápido con sangre y proteínas, <strong>hoy</strong></td></tr>
+</tbody></table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">No dejar pasar</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>CPK &gt;5.000: rabdomiólisis. Ringer lactato para orinar 1–3 ml/kg/h (hasta 300 ml/h). Si no orina o está congestivo, no: diálisis</li>
+  <li>Anemia hemolítica y plaquetas bajas: frotis, LDH y hematología <strong>ya</strong>. Puede ser púrpura trombótica trombocitopénica: recambio plasmático y corticoide en las primeras horas, sin esperar el ADAMTS13. No transfundir plaquetas salvo sangrado grave. Con diarrea con sangre: síndrome urémico hemolítico</li>
+  <li>Fiebre y campo: <a class="xref" href="#leptospirosis" onclick="navId('leptospirosis');return false">leptospirosis</a>, <a class="xref" href="#hantavirus" onclick="navId('hantavirus');return false">hantavirus</a></li>
+  <li>Cirrosis: <a class="xref" href="#higado-descompensado" onclick="navId('higado-descompensado');return false">síndrome hepatorrenal</a></li>
+</ul>
+</div></div>
+</div>
+<div id="fral-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Lo que mata primero</div><div class="step-body"><a class="xref" href="#hiperkalemia" onclick="navId('hiperkalemia');return false">Potasio</a>, edema de pulmón, acidosis con pH menor de 7,20.<br><span class="drug">Bicarbonato</span> solo con pH de 7,20 o menos, sin sobrecarga y con el potasio y el calcio vistos. No bajó la mortalidad: si no alcanza, diálisis.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Volumen, si le falta</div><div class="step-body"><span class="drug">Ringer lactato</span> <span class="dose">250–500 ml IV en 15–30 min</span> y volver a mirar. Con sepsis, PAM 65. Si está congestivo, ni una gota.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Destapar</div><div class="step-body">Sonda vesical si hay globo o duda. Después puede orinar litros: <a class="xref" href="#rao" onclick="navId('rao');return false">poliuria posobstructiva</a>.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Suspender</div><div class="step-body">AINE, IECA o ARA II, espironolactona, diurético si está seco, metformina, gliflozinas, aminoglucósidos, litio. Ajustar enoxaparina, anticoagulantes orales y antibióticos.</div></div></div>
+  <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Furosemida, solo si sobra agua</div><div class="step-body">No mejora el riñón. <span class="drug">Furosemida</span> <span class="dose">1–1,5 mg/kg IV</span>: si en 2 h orina menos de 200 ml, probablemente termine en diálisis.</div></div></div>
+  <div class="step"><div class="step-n">6</div><div class="step-c"><div class="step-title">Contraste</div><div class="step-body">Si el estudio cambia la conducta, se hace. No se demora una angiotomografía por la creatinina.</div></div></div>
+</div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Diálisis ya</span>Potasio, acidosis o edema de pulmón que no ceden · pericarditis, convulsión o encefalopatía urémica · litio, metanol, etilenglicol o salicilatos.</div></div>
+</div></div>
+</div>
+<div id="fral-3" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Destino</th><th>Quién</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Terapia intensiva o diálisis</td><td>Lo del recuadro, grado 3, shock</td></tr>
+<tr><td class="tbl-name">Internar</td><td>Grado 2, potasio ≥6, oliguria, un solo riñón, trasplantado, causa que no está clara, obstrucción</td></tr>
+<tr><td class="tbl-name">Alta</td><td>Grado 1, causa clara y corregida, orina, potasio normal, puede tomar líquido. Creatinina en 48–72 h y sin AINE</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+<p class="src-line">Fuentes: KDIGO 2012 (lesión renal aguda), Kidney Int Suppl 2012;2:1 · NICE NG148 (lesión renal aguda), 2019 · Chawla et al., prueba de furosemida, Crit Care 2013;17:R207 · Prescott et al., Surviving Sepsis Campaign 2026, Crit Care Med 2026 (doi 10.1097/CCM.0000000000007075) · Jaber et al., BICARICU-2, JAMA 2025 · Zheng et al., ISTH 2020 (púrpura trombótica trombocitopénica), J Thromb Haemost 2020;18:2496 · Kodadek et al., AAST 2022 (rabdomiólisis), Trauma Surg Acute Care Open 2022;7:e000836. Reescrito en diciembre de 2026.</p>

@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "CURB-65 — Neumonía adquirida en la comunidad",
-    "text": "1 punto por cada criterio. Para decidir la internación, ATS/IDSA 2019 prefiere el PSI; la UCI se decide con sus criterios mayores y menores."
+    "text": "1 punto por cada criterio. Para decidir la internación, ATS/IDSA 2019 prefiere el PSI; la UCI se decide con sus criterios mayores y menores. <strong>No usar en inmunosuprimidos</strong> (quimioterapia o neutropenia, VIH con CD4 bajos, trasplante, inmunosupresores): umbral bajo para internar."
   },
   "groups": [
     {
@@ -98,7 +98,7 @@
   "result": {
     "initialScore": "—",
     "initialLabel": "Respondé los 5 ítems",
-    "note": "0–1: ambulatorio · 2: internación breve o ambulatorio supervisado · 3–5: internación, evaluar UCI"
+    "note": "0–1: ambulatorio · 2: internación breve o ambulatorio supervisado · 3–5: internación, evaluar UCI. Con confusión, FR ≥30 o PAS <90: internar, con cualquier puntaje"
   },
   "requireAll": true,
   "maxScore": 5,

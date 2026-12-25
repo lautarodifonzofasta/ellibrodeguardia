@@ -24,7 +24,7 @@
       "name": "Tramadol (Tramadol)",
       "indication": "Dolor moderado-severo",
       "dose": "100 mg IV/IM c/8h · 50–100 mg VO c/6–8h",
-      "caution": "Convulsiones (umbral bajo), ISRS (serotonina), náuseas"
+      "caution": "No con IMAO ni epilepsia. Con ISRS, síndrome serotoninérgico. Náuseas"
     },
     {
       "name": "Ketorolac (Toradol)",
@@ -48,12 +48,12 @@
       "name": "Diclofenac (Voltaren)",
       "indication": "Dolor agudo, cólico",
       "dose": "75 mg IM · 50 mg VO c/8h",
-      "caution": "IR, úlcera. No dar IV directa."
+      "caution": "IR, úlcera, embarazo, asma por AINE, enfermedad coronaria, insuficiencia cardíaca, ACV, anticoagulado, dengue. No dar IV directa."
     },
     {
       "name": "Naloxona (Narcan)",
       "indication": "Intoxicación por opiáceos",
-      "dose": "0,4–2 mg IV/IM/IN c/2–3 min (vida media corta: repetir)",
+      "dose": "0,04–0,4 mg IV y titular c/2–3 min hasta FR ≥12 · En apnea: 2 mg IV, IM o nasal (vida media corta: repetir o infusión)",
       "caution": "Precipita síndrome abstinencia en dependientes"
     },
     {

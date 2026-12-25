@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Wells Score para TEP",
-    "text": "Solo en pacientes hemodinámicamente estables: con hipotensión o shock, ir al algoritmo de TEP de alto riesgo. Guía el uso de D-dímero y angio-TC."
+    "text": "Solo en pacientes hemodinámicamente estables: con hipotensión o shock, ir al algoritmo de TEP de alto riesgo. Guía el uso de D-dímero y angio-TC. <strong>No usar en el embarazo o el puerperio, ni si ya está anticoagulado.</strong> Embarazada: eco Doppler si hay signos de TVP; si no, Rx de tórax y centellograma o angio-TC."
   },
   "groups": [
     {

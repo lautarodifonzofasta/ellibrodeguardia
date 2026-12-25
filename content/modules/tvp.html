@@ -1,20 +1,78 @@
-
-<div class="cl cl-b"><div class="cl-ico">🩸</div><div class="cl-body"><span class="cl-title">Wells TVP antes del eco. Wells ≤1 + D-dímero negativo descarta TVP sin imagen.</span></div></div>
+<div class="cl cl-a"><div class="cl-body"><span class="cl-title">Sospecha alta y sin ecografía a la noche</span>Primera dosis de anticoagulante y eco dentro de las 24 h, salvo riesgo de sangrado.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-dx')">🔍 Diagnóstico</div>
-  <div class="tab" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-tto')">💊 Anticoagulación</div>
+  <div class="tab on" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-0')">¿Es?</div>
+  <div class="tab" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-1')">Anticoagular</div>
+  <div class="tab" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-2')">Distal y superficial</div>
+  <div class="tab" data-tab-grp="tvp" onclick="switchTab(this,'tvp','tvp-3')">Destino</div>
 </div>
-<div id="tvp-dx" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Wells TVP</div><div class="step-body"><div data-calculator="calc-wells-tvp"></div></div></div></div>
-    <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Diagnóstico diferencial</div><div class="step-body">Celulitis · Desgarro muscular · Quiste de Baker · Linfedema</div></div></div>
-  </div>
-</div></div></div>
-<div id="tvp-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Iniciar anticoagulación</div><div class="step-body"><span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span>; con ClCr &lt;30, <span class="dose">1 mg/kg una vez por día</span><br>o <span class="drug">Rivaroxabán</span> <span class="dose">15 mg c/12h × 21 días</span> → 20 mg/día<br>o <span class="drug">Apixabán</span> <span class="dose">10 mg c/12h × 7 días</span> → 5 mg c/12h</div></div></div>
-    <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Duración</div><div class="step-body">Factor reversible: 3 meses · Idiopática/recurrente: 6 meses o indefinida · Cáncer: HBPM, apixabán, edoxabán o rivaroxabán (con cáncer digestivo o genitourinario no resecado, preferir HBPM o apixabán), ≥6 meses y mientras el cáncer esté activo<br><strong>Embarazo: solo HBPM — NACOs contraindicados</strong></div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Internación si</div><div class="step-body">TVP iliofemoral masiva · Flegmasía · TEP asociado · Contraindicación HBPM</div></div></div>
-  </div>
-</div></div></div>
-<p class="src-line">Fuente de la enoxaparina con ClCr &lt;30: fichas técnicas de la AEMPS y la FDA. Revisión: 2026-12.</p>
+<div id="tvp-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div data-calculator="calc-wells-tvp"></div>
+<div class="algo">
+  <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Wells 0–1</div><div class="step-body">Dímero D. Negativo: descartada. Positivo: eco. Desde los 50 años, el corte es edad × 10 (en ng/ml FEU).</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Wells 2 o más</div><div class="step-body">Eco directo. Si es negativa, dímero: positivo → repetir eco a la semana.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Embarazada</div><div class="step-body">Eco directo. El dímero no ayuda. Dolor en la ingle, el glúteo o la espalda con eco normal: puede ser ilíaca.</div></div></div>
+</div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Lo que simula</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><a class="xref" href="#celulitis" onclick="navId('celulitis');return false">Celulitis</a>, desgarro, quiste de Baker roto, linfedema, estasis</li>
+  <li><strong>Pierna fría y sin pulso:</strong> isquemia aguda. <strong>Tensa, con dolor al estirar los dedos:</strong> compartimental</li>
+</ul>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Flegmasia</span>Todo el miembro tenso, violáceo, con dolor intenso: heparina y cirugía vascular ya.</div></div>
+</div></div>
+</div>
+<div id="tvp-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Droga</th><th>Dosis</th><th>Ojo</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name"><span class="drug">Rivaroxabán</span></td><td><span class="dose">15 mg c/12 h con comida × 21 días</span>, después <span class="dose">20 mg/día</span></td><td>No con clearance &lt;15</td></tr>
+<tr><td class="tbl-name"><span class="drug">Apixabán</span></td><td><span class="dose">10 mg c/12 h × 7 días</span>, después <span class="dose">5 mg c/12 h</span></td><td>El que mejor tolera el riñón. No con clearance &lt;15</td></tr>
+<tr><td class="tbl-name"><span class="drug">Enoxaparina</span></td><td><span class="dose">1 mg/kg SC c/12 h</span></td><td>Clearance &lt;30: una vez por día. De elección en embarazo</td></tr>
+<tr><td class="tbl-name"><span class="drug">Heparina sódica</span></td><td><span class="dose">80 UI/kg</span> y <span class="dose">18 UI/kg/h</span></td><td>Clearance &lt;15, procedimiento cercano o sangrado probable</td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>Antes:</strong> hemograma, creatinina, hepatograma, RIN, KPTT, β-hCG, peso y qué más toma (rifampicina, carbamazepina, fenitoína, azoles, ritonavir)</li>
+  <li><strong>No dar directos:</strong> embarazo, lactancia, síndrome antifosfolipídico, cirrosis avanzada</li>
+  <li>Cáncer: apixabán, rivaroxabán o enoxaparina; edoxabán, solo después de 5 días de enoxaparina. Digestivo o urinario sin operar: apixabán o enoxaparina</li>
+  <li><strong>No se puede anticoagular</strong> y es proximal: filtro de vena cava, hablarlo hoy</li>
+</ul>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Cuánto</th><th>Quién</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">3 meses</td><td>Cirugía, yeso, internación</td></tr>
+<tr><td class="tbl-name">Todo el embarazo y 6 semanas después del parto; nunca menos de 3 meses</td><td>Embarazada, con enoxaparina</td></tr>
+<tr><td class="tbl-name">Sin fecha de fin</td><td>Sin causa clara, segunda vez o cáncer activo, si el riesgo de sangrar lo permite</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+<div id="tvp-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Distal, debajo de la rodilla</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Poco síntoma y sin riesgo: repetir eco a la semana y a las dos semanas</li>
+  <li>Mucho dolor, extensa, cáncer, internado o previa: anticoagular 3 meses. Acá las guías no coinciden</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Superficial</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>5 cm o más: <span class="drug">Fondaparinux</span> <span class="dose">2,5 mg SC/día</span> o <span class="drug">Enoxaparina</span> <span class="dose">40 mg SC/día</span>, 45 días. Con clearance &lt;30: fondaparinux no, y enoxaparina 20–30 mg por día</li>
+  <li><strong>A 3 cm o menos del cayado de la safena:</strong> tratar como TVP</li>
+  <li>Menos de 5 cm: AINE, compresión, caminar y control en una semana. Siempre con eco: una de cada cuatro tiene además TVP</li>
+</ul>
+</div></div>
+</div>
+<div id="tvp-3" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Destino</th><th>Quién</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Casa</td><td>La mayoría. Se va con la primera dosis dada, el remedio conseguido y control en una semana</td></tr>
+<tr><td class="tbl-name">Internar</td><td>Iliofemoral con gran edema, flegmasia, <a class="xref" href="#tep" onclick="navId('tep');return false">TEP</a> que lo requiera, sangrado o alto riesgo, clearance &lt;30, dolor que no cede</td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li>Caminar desde el primer día. La media elástica alivia, no previene el síndrome postrombótico</li>
+  <li>Vuelve si: falta de aire, dolor de pecho, desmayo, sangrado, golpe en la cabeza</li>
+</ul>
+</div></div>
+</div>
+<p class="src-line">Fuentes: Stevens et al., CHEST 2021, Chest 2021;160:e545 · Kakkos et al., ESVS 2021, Eur J Vasc Endovasc Surg 2021;61:9 · Gonzalez-Ochoa et al., comparación de guías, J Clin Med 2026;15:6201 · FDA, ficha de enoxaparina (clearance menor de 30) · Konstantinides et al., ESC 2019 (embolia pulmonar), Eur Heart J 2020;41:543. Reescrito en diciembre de 2026.</p>

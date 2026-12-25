@@ -1,23 +1,75 @@
-
-<div class="cl cl-r"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Descartar PBE en todo cirrótico descompensado. Paracentesis diagnóstica siempre.</span></div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Ascitis e internado: punción hoy</span>Aunque no tenga fiebre ni dolor. El RIN alto y las plaquetas bajas no la contraindican.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="hig" onclick="switchTab(this,'hig','hig-dx')">🔍 Evaluación</div>
-  <div class="tab" data-tab-grp="hig" onclick="switchTab(this,'hig','hig-tto')">💊 Manejo</div>
+  <div class="tab on" data-tab-grp="hddo" onclick="switchTab(this,'hddo','hddo-0')">Primero</div>
+  <div class="tab" data-tab-grp="hddo" onclick="switchTab(this,'hddo','hddo-1')">Peritonitis</div>
+  <div class="tab" data-tab-grp="hddo" onclick="switchTab(this,'hddo','hddo-2')">Encefalopatía</div>
+  <div class="tab" data-tab-grp="hddo" onclick="switchTab(this,'hddo','hddo-3')">Riñón y ascitis</div>
 </div>
-<div id="hig-dx" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Encefalopatía hepática</div><div class="step-body">Grados I–IV · Precipitante: infección, hemorragia, constipación, drogas, electrolitos, hipoglucemia · GCS &lt;12 → vía aérea</div></div></div>
-    <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">PBE — Peritonitis Bacteriana Espontánea</div><div class="step-body">Sospechar si fiebre · dolor abdominal · encefalopatía · deterioro renal · PMN &gt;250/mm³ → tratar sin esperar cultivo</div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Síndrome hepatorrenal</div><div class="step-body">Deterioro renal en cirrótico sin otra causa · Cr &gt;1,5 que no mejora con volumen</div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Laboratorio</div><div class="step-body">Hepatograma · Coagulación · Función renal · Hemocultivos · PMN + cultivo líquido ascítico</div></div></div>
-  </div>
-</div></div></div>
-<div id="hig-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">PBE → ATB inmediato</div><div class="step-body"><span class="drug">Ceftriaxona</span> <span class="dose">2 g IV/día</span> · <span class="drug">Albúmina</span> <span class="dose">1,5 g/kg día 1</span> + <span class="dose">1 g/kg día 3</span></div></div></div>
-    <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Encefalopatía</div><div class="step-body">Tratar precipitante · <span class="drug">Lactulosa</span> <span class="dose">30 ml c/1–2h</span> hasta 2–3 deposiciones/día · Evitar benzodiacepinas</div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Ascitis a tensión</div><div class="step-body">Paracentesis &gt;5L + <span class="drug">Albúmina</span> <span class="dose">8 g/L extraído</span> · No diuréticos si Cr &gt;2</div></div></div>
-    <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Síndrome hepatorrenal</div><div class="step-body"><span class="drug">Terlipresina</span> <span class="dose">1 mg IV c/4–6h</span> + <span class="drug">Albúmina</span> <span class="dose">20–40 g/día</span> · UCI<br><strong>No empezar</strong> con hipoxemia, disnea o sobrecarga de líquidos: hubo muertes por falla respiratoria</div></div></div>
-  </div>
-</div></div></div>
-<p class="src-line">Fuente del aviso de terlipresina: AEMPS, ficha técnica. Revisión: 2026-12.</p>
+<div id="hddo-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">¿Qué lo descompensó?</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Infección:</strong> peritonitis, orina, pulmón, piel</li>
+  <li><strong>Sangrado:</strong> <a class="xref" href="#hemorragia-digestiva" onclick="navId('hemorragia-digestiva');return false">várices o úlcera</a></li>
+  <li>Alcohol · AINE, benzodiacepinas, opioides, diuréticos de más · constipación · potasio o sodio bajos</li>
+  <li>Trombosis portal, hepatocarcinoma, hepatitis nueva</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Qué pedir</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Hemograma, RIN, hepatograma, urea, creatinina, ionograma, glucemia, lactato. Hemocultivos × 2, orina, radiografía</li>
+  <li><strong>Líquido:</strong> recuento celular, albúmina, proteínas y cultivo en frasco de hemocultivo, sembrado al lado de la cama</li>
+  <li>Ecografía con Doppler portal</li>
+</ul>
+<div class="cl cl-a"><div class="cl-body"><span class="cl-title">No</span>AINE · aminoglucósidos · benzodiacepinas (salvo abstinencia) · plasma para mejorar el RIN de quien no sangra.</div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">¿Sin cirrosis conocida? Puede ser falla hepática aguda</span>Ictericia, RIN de 1,5 o más y cualquier grado de confusión: terapia intensiva, <span class="drug">N-acetilcisteína</span> IV sin esperar la causa, glucemia cada 1–2 h y llamar ya a un centro de trasplante. Plasma, no, si no sangra: el RIN guía el pronóstico</div></div>
+<p class="mt-8">Con dos o más órganos fallando (riñón, cerebro, presión, pulmón, coagulación): terapia intensiva y hablar con un centro de trasplante.</p>
+</div></div>
+</div>
+<div id="hddo-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">250 PMN por mm³ o más: tratar</div><div class="step-body">Sin esperar el cultivo. <span class="drug">Ceftriaxona</span> <span class="dose">2 g IV/día × 5–7 días</span>. Internado reciente o antibiótico previo: <span class="drug">Piperacilina-tazobactam</span> <span class="dose">4,5 g c/6 h</span>. Con shock o BLEE previa: <span class="drug">Meropenem</span> <span class="dose">1 g c/8 h</span>.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Albúmina</div><div class="step-body"><span class="drug">Albúmina</span> <span class="dose">1,5 g/kg IV</span> dentro de las 6 h y <span class="dose">1 g/kg</span> el día 3. Baja la falla renal y la mortalidad.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Punción a las 48 h</div><div class="step-body">Los PMN tienen que bajar 25% o más. Si no, cambiar el antibiótico y repensar.</div></div></div>
+</div>
+<ul class="bullets">
+  <li><strong>Varios gérmenes, glucosa &lt;50, LDH alta o proteínas &gt;1 g/dl:</strong> peritonitis secundaria. TC y cirugía</li>
+  <li>Al alta: profilaxis con <span class="drug">Norfloxacina</span> <span class="dose">400 mg/día</span> o <span class="drug">Ciprofloxacina</span> <span class="dose">500 mg/día</span></li>
+  <li><strong>Cirrosis que sangra:</strong> <span class="drug">Ceftriaxona</span> <span class="dose">1 g IV/día</span>, hasta 7 días, aunque no haya infección</li>
+</ul>
+</div></div>
+</div>
+<div id="hddo-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Grado</th><th>Cómo está</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">1</td><td>Lento, desatento, duerme de día</td></tr>
+<tr><td class="tbl-name">2</td><td>Desorientado en tiempo, asterixis, conducta rara</td></tr>
+<tr><td class="tbl-name">3</td><td>Dormido pero despierta, confuso, desorientado en lugar</td></tr>
+<tr><td class="tbl-name">4</td><td>Coma: proteger la vía aérea</td></tr>
+</tbody></table></div>
+<div class="algo">
+  <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Descartar otra cosa</div><div class="step-body">Glucemia ya. TC si es la primera vez, hay golpe, foco o anticoagulación. El amonio no hace falta; si es normal, buscá otra causa.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Tratar el desencadenante</div><div class="step-body">Es la mitad del tratamiento.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Lactulosa</div><div class="step-body"><span class="drug">Lactulosa</span> <span class="dose">30 ml VO o por sonda c/1–2 h</span> hasta que mueva el vientre; después <span class="dose">c/8–12 h</span> para 2–3 deposiciones blandas por día. Si no traga: enema de <span class="dose">300 ml en 700 ml de agua</span>. No pasarse: la diarrea lo empeora.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Si recurre</div><div class="step-body">Sumar <span class="drug">Rifaximina</span> <span class="dose">400 mg VO c/8 h</span>.</div></div></div>
+</div>
+<ul class="bullets">
+  <li>No restringir proteínas</li>
+  <li>Alcohol o desnutrición: Tiamina junto con la glucosa. Si está hipoglucémico, la glucosa no espera</li>
+</ul>
+</div></div>
+</div>
+<div id="hddo-3" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Creatinina +0,3 mg/dl en 48 h</div><div class="step-body">Suspender siempre diuréticos, AINE, IECA y ARA II; el betabloqueante, si está hipotenso. Buscar infección. Ecografía y orina.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Volumen por 24 h</div><div class="step-body"><span class="drug">Albúmina</span> <span class="dose">1 g/kg/día IV</span>, o Ringer lactato si está deshidratado. Mirar pulmones: se encharca fácil.</div></div></div>
+  <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">No mejora y no hay otra causa: hepatorrenal</div><div class="step-body"><span class="drug">Terlipresina</span> <span class="dose">1 mg IV c/4–6 h</span> + <span class="drug">Albúmina</span> <span class="dose">20–40 g/día</span>. <strong>No empezar</strong> con SpO₂ menor de 90%, disnea, sobrecarga de líquidos, isquemia, creatinina de 5 mg/dl o más, ni con tres o más órganos fallando: hubo muertes por falla respiratoria. Oximetría continua: si baja de 90% o le falta el aire, <strong>suspenderla</strong> y frenar la albúmina. En terapia, <span class="drug">Noradrenalina</span> es alternativa.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Ascitis a tensión</div><div class="step-body">Paracentesis evacuadora. Si sacás más de 5 litros: <span class="drug">Albúmina</span> <span class="dose">8 g por litro</span> extraído.</div></div></div>
+  <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Sodio menor de 125</div><div class="step-body">Suspender diuréticos. <a class="xref" href="#hiponatremia" onclick="navId('hiponatremia');return false">Hiponatremia</a>.</div></div></div>
+</div>
+</div></div>
+</div>
+<p class="src-line">Fuentes: Biggins et al., AASLD 2021 (ascitis, peritonitis y síndrome hepatorrenal), Hepatology 2021;74:1014 · Nadim et al., ADQI/ICA 2024, J Hepatol 2024;81:163 · Karvellas et al., AASLD 2024 (falla aguda sobre crónica), Hepatology 2024;79:1463 · Bajaj et al., ACG 2026 (encefalopatía hepática), Am J Gastroenterol 2026;121:588 · IDSA 2026 (gramnegativos resistentes) · Shingina et al., ACG 2023 (falla hepática aguda), Am J Gastroenterol 2023;118:1128 · FDA, prospecto de terlipresina · Schabelman y Kuo, J Emerg Med 2012;42:488. Reescrito en diciembre de 2026.</p>

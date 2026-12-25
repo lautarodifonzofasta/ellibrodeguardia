@@ -60,6 +60,10 @@ function checkAlgorithm(algorithm) {
       let d = box.onRhythm.shockable;
       if (kindOf(d) === 'rhythm') d = boxes[d].next;
       if (kindOf(d) !== 'shock') fail(`${where}: la salida desfibrilable no llega a un Box de descarga.`);
+      const later = box.onRhythm.shockableAfterShocks;
+      if (later !== undefined && (!isObject(later) || !Number.isInteger(later.min) || later.min < 1 || kindOf(later.box) !== 'shock')) {
+        fail(`${where}: "shockableAfterShocks" inválido.`);
+      }
       // No desfibrilable → a rhythm Box, a RCP Box or the ROSC question.
       const nd = box.onRhythm.non_shockable;
       if (!['rhythm', 'cpr', 'rosc_check'].includes(kindOf(nd))) fail(`${where}: salida no desfibrilable inválida.`);

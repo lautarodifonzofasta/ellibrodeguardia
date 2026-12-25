@@ -6,7 +6,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "PSI/PORT — Pneumonia Severity Index",
-    "text": "Más complejo que CURB-65 pero más validado para el alta precoz. Por convención (en la derivación no se distinguían datos faltantes de normales), un laboratorio no pedido se toma como normal. No define el nivel de cuidado: UCI según criterios ATS/IDSA."
+    "text": "Más complejo que CURB-65 pero más validado para el alta precoz. Por convención (en la derivación no se distinguían datos faltantes de normales), un laboratorio no pedido se toma como normal. No define el nivel de cuidado: UCI según criterios ATS/IDSA. <strong>No usar en inmunosuprimidos</strong> (quimioterapia o neutropenia, VIH con CD4 bajos, trasplante, inmunosupresores): umbral bajo para internar."
   },
   "inputs": [
     {

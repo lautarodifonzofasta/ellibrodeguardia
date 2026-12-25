@@ -22,7 +22,7 @@
     <div class="card-header"><div class="card-ico ico-red">⚡</div><div class="card-header-text"><div class="card-title">qSOFA al lado de la cama</div><div class="card-sub">3 criterios clínicos · Sin laboratorio · Pronóstico, no diagnóstico</div></div></div>
     <div class="card-body">
       <div class="sep-qsofa" data-calculator="calc-qsofa"></div>
-      <div class="cl cl-r mt-12"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">qSOFA &lt; 2 no descarta sepsis</span>La SSC 2021 desaconseja usarlo como única herramienta de screening. El diagnóstico de sepsis es <strong>SOFA ≥ 2</strong> sobre el basal: continuar con la <a class="xref" href="#calc-sofa" onclick="navId('calc-sofa');return false">calculadora de SOFA</a> y pedir lactato.</div></div>
+      <div class="cl cl-r mt-12"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">qSOFA &lt; 2 no descarta sepsis</span>La SSC 2026 recomienda NEWS, NEWS2, MEWS o SIRS antes que qSOFA para detectar sepsis (<a class="xref" href="#calc-news2" onclick="navId('calc-news2');return false">calcular NEWS2</a>). El diagnóstico de sepsis es <strong>SOFA ≥ 2</strong> sobre el basal: continuar con la <a class="xref" href="#calc-sofa" onclick="navId('calc-sofa');return false">calculadora de SOFA</a> y pedir lactato.</div></div>
     </div>
   </div>
 
@@ -46,22 +46,22 @@
 </div>
 <div id="sep-bundle" class="tab-pane">
   <div class="card"><div class="card-body">
-    <div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">SSC 2021 — Los 3 pilares se inician en paralelo, no en secuencia</span>El paquete de la primera hora (2018) unió los de 3 y 6 h. Todo arranca en paralelo.</div></div>
+    <div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">SSC 2026 — Los 3 pilares se inician en paralelo, no en secuencia</span>El paquete de la primera hora (2018) unió los de 3 y 6 h. Todo arranca en paralelo.</div></div>
     <div class="algo mt-12">
       <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Reposición de fluidos — inicio inmediato si hay hipoperfusión</div><div class="step-body">
         Bolo inicial y evaluar respuesta dinámica con cada bolo<br>
         <span class="drug">Ringer lactato</span> (cristaloide balanceado) de preferencia sobre <span class="drug">SF 0,9%</span><br>
-        <strong>SSC 2021: al menos 30 ml/kg en las primeras 3 h si hay hipoperfusión o shock (recomendación débil); después, guiar por respuesta dinámica</strong><br>
-        Objetivo <strong>PAM ≥65</strong>: si no se alcanza con fluidos → <span class="drug">Noradrenalina</span> IV (se puede empezar por vía periférica proximal); si requiere 0,25–0,5 mcg/kg/min, sumar <span class="drug">Vasopresina</span> <span class="dose">0,03 UI/min</span><br>
+        <strong>Al menos 30 ml/kg en las primeras 3 h si hay hipoperfusión o shock (recomendación condicional); después, guiar por la respuesta y el relleno capilar</strong><br><strong>Excepciones:</strong> <a class="xref" href="#hantavirus" onclick="navId('hantavirus');return false">hantavirus</a> (poco volumen y noradrenalina temprano) y <a class="xref" href="#dengue" onclick="navId('dengue');return false">dengue</a> (tiene su propio esquema)<br>
+        Objetivo <strong>PAM 65</strong> (<strong>60–65 desde los 65 años</strong>): si después de un bolo sigue baja → <span class="drug">Noradrenalina</span> IV, sin esperar a completar los 30 ml/kg (piel moteada, confusión o presión muy baja: junto con los líquidos). Se puede empezar por vía periférica proximal; si requiere 0,25–0,5 mcg/kg/min, sumar <span class="drug">Vasopresina</span> <span class="dose">0,03 UI/min</span><br>
         Si persiste el vasopresor (noradrenalina ≥0,25 mcg/kg/min por ≥4 h): <span class="drug">Hidrocortisona</span> <span class="dose">200 mg/día IV</span> (50 mg c/6 h o en infusión)
       </div></div></div>
       <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">ATB empíricos — &lt;1 h si hay shock o sepsis probable</div><div class="step-body">
-        Amplio espectro según foco sospechado — ver tab de antibióticos · sepsis posible sin shock: evaluar rápido y ATB dentro de las 3 h si sigue la sospecha<br>
+        Amplio espectro según foco sospechado — ver tab de antibióticos · no sumar cobertura para anaerobios salvo foco abdominal, pelviano, necrotizante, de cabeza y cuello, absceso cerebral o empiema (SSC 2026); si se da piperacilina-tazobactam es por Pseudomonas o resistencia · sepsis posible sin shock: evaluar rápido y ATB dentro de las 3 h si sigue la sospecha<br>
         <strong>Hemocultivos × 2 antes del ATB</strong>, siempre que no lo demoren<br>
         Lactato: &gt;2 mmol/L = gravedad, posible hipoperfusión · ≥4 mmol/L = hipoperfusión → 30 ml/kg aunque la PA sea normal (no es shock séptico: Sepsis-3 exige vasopresor)<br>
         Repetir lactato a las 2h para evaluar respuesta
       </div></div></div>
-      <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Control de la fuente — &lt;6–12 horas</div><div class="step-body">
+      <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Control del foco — idealmente antes de 6 horas</div><div class="step-body">
         Identificar y eliminar el foco infeccioso tan pronto como sea posible<br>
         Retirar catéteres infectados · Drenar abscesos · Desbridar tejido necrótico<br>
         Cirugía si el foco lo requiere — no demorar por estabilización
@@ -76,9 +76,9 @@
       <tbody>
         <tr><td><strong>Sin foco identificado</strong></td><td><span class="drug">Piperacilina-tazobactam</span> 4,5g c/6h IV + <span class="drug">Amikacina</span> 15–20 mg/kg/día</td><td>Agregar vancomicina si sospecha MRSA</td></tr>
         <tr><td><strong>Pulmonar</strong></td><td><span class="drug">Ceftriaxona</span> 2g c/24h IV + <span class="drug">Claritromicina</span> 500mg c/12h IV</td><td>En UCI con riesgo de Pseudomonas: Pip-tazo + Claritromicina</td></tr>
-        <tr><td><strong>Urinario</strong></td><td><span class="drug">Ceftriaxona</span> 1–2g c/24h IV</td><td>Amikacina si alergia, BLEE: Ertapenem</td></tr>
-        <tr><td><strong>Abdominal / quirúrgico</strong></td><td><span class="drug">Pip-tazo</span> 4,5g c/6h IV (ya cubre anaerobios)</td><td>Ertapenem si BLEE probable</td></tr>
-        <tr><td><strong>SNC (meningitis)</strong></td><td><span class="drug">Ceftriaxona</span> 2g c/12h IV + <span class="drug">Vancomicina</span> 15–20 mg/kg c/8–12h IV + <span class="drug">Ampicilina</span> 2g c/4h IV si &gt;50 años, inmunocompromiso, alcoholismo o embarazo + <span class="drug">Dexametasona</span> 0,15 mg/kg c/6h × 4 días</td><td>Vancomicina por neumococo resistente. Ampicilina cubre Listeria. Ver módulo meningitis.</td></tr>
+        <tr><td><strong>Urinario</strong></td><td><span class="drug">Ceftriaxona</span> 1–2g c/24h IV</td><td>Amikacina si alergia. BLEE probable: <span class="drug">Meropenem</span> <span class="dose">1 g c/8 h</span>; Ertapenem solo si está estable</td></tr>
+        <tr><td><strong>Abdominal / quirúrgico</strong></td><td><span class="drug">Pip-tazo</span> 4,5g c/6h IV (ya cubre anaerobios)</td><td>BLEE probable: <span class="drug">Meropenem</span> <span class="dose">1 g c/8 h</span> si hay shock, UCI o albúmina baja; Ertapenem si está estable</td></tr>
+        <tr><td><strong>SNC (meningitis)</strong></td><td><span class="drug">Ceftriaxona</span> 2g c/12h IV + <span class="drug">Vancomicina</span> 15–20 mg/kg c/8–12h IV + <span class="drug">Ampicilina</span> 2g c/4h IV desde los 50 años, o con inmunocompromiso, alcoholismo o embarazo + <span class="drug">Dexametasona</span> 0,15 mg/kg c/6h × 4 días</td><td>Vancomicina por neumococo resistente. Ampicilina cubre Listeria. Ver módulo meningitis.</td></tr>
         <tr><td><strong>Piel/tejidos blandos</strong></td><td><span class="drug">Vancomicina</span> 15–20 mg/kg c/8–12h IV + <span class="drug">Piperacilina-tazobactam</span> 4,5g c/6h IV (o carbapenem)</td><td>+ Clindamicina 600–900 mg c/8h si se sospecha necrotizante o shock tóxico; necrotizante: cirugía urgente (IDSA 2014)</td></tr>
         <tr><td><strong>Neutropenia febril</strong></td><td><span class="drug">Piperacilina-tazobactam</span> 4,5g c/6h IV</td><td>Meropenem si inestable o mucositis severa; + antifúngico si persistente</td></tr>
       </tbody>
@@ -86,4 +86,4 @@
     <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><span class="cl-title">Principio de desescalada</span>Cubrir amplio al inicio. A las 48–72h, con resultados de hemocultivos, <strong>desescalar al antibiótico de menor espectro posible</strong>. La duración depende del foco y respuesta clínica.</div></div>
   </div></div>
 </div>
-<p class="src-line">Fuentes: Singer et al., Sepsis-3, JAMA 2016;315:801 · Evans et al., Surviving Sepsis Campaign 2021, Crit Care Med 2021;49:e1063 · Levy et al., paquete de la primera hora, Crit Care Med 2018;46:997. Revisión: 2026-12.</p>
+<p class="src-line">Fuentes: Singer et al., Sepsis-3, JAMA 2016;315:801 · Prescott et al., Surviving Sepsis Campaign 2026, Crit Care Med 2026 (doi 10.1097/CCM.0000000000007075) · Levy et al., paquete de la primera hora, Crit Care Med 2018;46:997 · IDSA 2026 (gramnegativos resistentes) · OPS/OMS, guía de hantavirus (mayo de 2026) y alerta epidemiológica (11 de diciembre de 2026). Revisión: 2026-12.</p>

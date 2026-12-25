@@ -8,9 +8,10 @@
 /** @typedef {{severity: 'red'|'amber'|'green', label: string, detail: string, detailHtml: string}} Interpretation */
 
 const ACV_LINK = '<a class="xref" href="#acv" onclick="navId(\'acv\');return false">módulo ACV</a>';
+const CT_FIRST = 'La escala no distingue isquemia de hemorragia: glucemia y TC antes de trombolizar o antiagregar.';
 const LYSIS = 'Trombólisis si el déficit es discapacitante y está en ventana, cualquiera sea el puntaje.';
 const LOW = 'Un NIHSS bajo no descarta un ACV grave: la escala no evalúa la marcha y subestima la circulación posterior.';
-const DAPT = `ACV menor (NIHSS ≤3) no cardioembólico, sin trombólisis: AAS + clopidogrel, empezando dentro de las 24 h, por 21 días (ver ${ACV_LINK}).`;
+const DAPT = `ACV isquémico menor (NIHSS ≤3, sin hemorragia en la TC) no cardioembólico, sin trombólisis: AAS + clopidogrel, empezando dentro de las 24 h, por 21 días (ver ${ACV_LINK}).`;
 const REPERFUSION = `Reperfusión: ver criterios y ventanas en el ${ACV_LINK}.`;
 const LVO = '<strong>≥6:</strong> pensar oclusión de gran vaso → angio-TC y evaluar trombectomía.';
 const BLEED = '<strong>&gt;25:</strong> más riesgo de transformación hemorrágica; entre 3 y 4,5 h el beneficio de la trombólisis es incierto. No contraindica por sí solo dentro de las 3 h.';
@@ -26,11 +27,11 @@ const plain = lines => lines.join(' ').replace(/<[^>]+>/g, '').replace(/&gt;/g, 
 export function interpret(score, { untestable = [] } = {}) {
   let severity;
   let label;
-  const lines = [];
+  const lines = [CT_FIRST];
   if (score === 0) {
     severity = 'green';
     label = 'Sin déficit en la escala';
-    lines.push(LOW, LYSIS, `AIT de alto riesgo o ACV menor no cardioembólico: AAS + clopidogrel dentro de las 24 h, por 21 días (ver ${ACV_LINK}).`);
+    lines.push(LOW, LYSIS, `AIT de alto riesgo o ACV isquémico menor no cardioembólico: AAS + clopidogrel dentro de las 24 h, por 21 días (ver ${ACV_LINK}).`);
   } else if (score <= 4) {
     severity = 'amber';
     label = 'ACV leve (1–4)';

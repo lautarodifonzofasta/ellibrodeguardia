@@ -83,7 +83,7 @@ test('BISAP: no low-risk verdict until urea/BUN and age are entered', () => {
 test('BISAP: three points are high risk even with a blank field', () => {
   fill({ mental: true, sirsN: 2, effusion: true });
   assert.equal(el['bisap-score'].textContent, 3);
-  assert.equal(el['bisap-risk'].textContent, 'Alto riesgo · mortalidad 5–20% (sube con cada punto)');
+  assert.equal(el['bisap-risk'].textContent, 'Alto riesgo · mortalidad desde 5% con 3 puntos hasta más de 20% con 5');
 });
 
 test('BISAP: 2 points → ~2%', () => {
@@ -119,12 +119,12 @@ test('BISAP A: age > 60', () => {
 test('BISAP ≥ 3 → high risk, with the criteria in the line for the chart', () => {
   fill({ urea: 60, sirsN: 2, age: 70 });
   assert.equal(el['bisap-score'].textContent, 3);
-  assert.equal(el['bisap-risk'].textContent, 'Alto riesgo · mortalidad 5–20% (sube con cada punto)');
-  assert.equal(el['bisap-line'].textContent, 'BISAP 3/5 (urea 60 mg/dL, SIRS 2/4, edad 70) — alto riesgo de mortalidad hospitalaria (5–20%).');
+  assert.equal(el['bisap-risk'].textContent, 'Alto riesgo · mortalidad desde 5% con 3 puntos hasta más de 20% con 5');
+  assert.equal(el['bisap-line'].textContent, 'BISAP 3/5 (urea 60 mg/dL, SIRS 2/4, edad 70) — alto riesgo de mortalidad hospitalaria (desde 5% con 3 puntos hasta más de 20% con 5).');
   assert.ok(el['bisap-out'].classList.contains('hi') && !el['bisap-out'].classList.contains('lo'));
   fill({ urea: 30, unit: 'bun', mental: true, sirsN: 4, age: 80, effusion: true });
   assert.deepEqual(points(), ['b', 'i', 's', 'a', 'p']);
-  assert.equal(el['bisap-line'].textContent, 'BISAP 5/5 (BUN 30 mg/dL, sensorio alterado, SIRS 4/4, edad 80, derrame pleural) — alto riesgo de mortalidad hospitalaria (5–20%).');
+  assert.equal(el['bisap-line'].textContent, 'BISAP 5/5 (BUN 30 mg/dL, sensorio alterado, SIRS 4/4, edad 80, derrame pleural) — alto riesgo de mortalidad hospitalaria (desde 5% con 3 puntos hasta más de 20% con 5).');
 });
 
 test('BISAP: Limpiar clears every field and recalculates', () => {
@@ -144,7 +144,7 @@ test('BISAP: Copiar copies the line and confirms on the button for 1.5 s', async
     fill({ urea: 60, sirsN: 2, age: 70 });
     const btn = { textContent: 'Copiar para la evolución' };
     copyBISAP(btn);                                   // no clipboard API → textarea + execCommand
-    assert.deepEqual(copied, ['BISAP 3/5 (urea 60 mg/dL, SIRS 2/4, edad 70) — alto riesgo de mortalidad hospitalaria (5–20%).']);
+    assert.deepEqual(copied, ['BISAP 3/5 (urea 60 mg/dL, SIRS 2/4, edad 70) — alto riesgo de mortalidad hospitalaria (desde 5% con 3 puntos hasta más de 20% con 5).']);
     assert.equal(btn.textContent, 'Copiado');
     mock.timers.tick(1500);
     assert.equal(btn.textContent, 'Copiar para la evolución');

@@ -1,7 +1,7 @@
 // AIR (Appendicitis Inflammatory Response), Andersson y Andersson, World J Surg 2008;32:1843.
 // Bandas: 0–4 bajo, 5–8 intermedio, 9–12 alto. Conducta: Andersson 2008/2021 y WSES 2020
 // (Di Saverio, World J Emerg Surg 2020;15:27, rec. 1.2.1, 1.8 y 1.9).
-const LOW = 'Alta con pautas si el estado general está conservado y control dentro de las 24 h. En embarazadas, ancianos o inmunosuprimidos los puntajes rinden peor: imagen.';
+const LOW = 'Alta con pautas si el estado general está conservado y control dentro de las 24 h. En embarazadas, ancianos o inmunosuprimidos los puntajes rinden peor: imagen. Mujer en edad fértil: β-hCG antes del alta; un puntaje bajo no descarta embarazo ectópico ni torsión de ovario.';
 const MID = 'Imagen: ecografía y, si no define, TC. Sin imagen: observación internado, con examen y nuevo puntaje cada 4–6 h.';
 /** @param {number} score @returns {{severity: 'red'|'amber'|'green', label: string, detail: string}} */
 export function interpret(score) {

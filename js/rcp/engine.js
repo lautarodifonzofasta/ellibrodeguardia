@@ -140,7 +140,12 @@ export function createEngine(profile) {
     requireState(session, 'selectRhythm', [S.RHYTHM_CHECK]);
     if (!RHYTHMS.includes(rhythm)) throw new TypeError(`Ritmo desconocido: "${rhythm}".`);
     const fromBox = session.box;
-    let target = boxes[fromBox].onRhythm[rhythm];
+    const exits = boxes[fromBox].onRhythm;
+    let target = exits[rhythm];
+    // Back to a shockable rhythm after shocks already given: the algorithm goes
+    // on ("ir a 5 o 7"), so the antiarrhythmic of Box 8 is not skipped.
+    const later = exits.shockableAfterShocks;
+    if (rhythm === 'shockable' && later && shocksGiven(session) >= later.min) target = later.box;
     const data = { rhythm, fromBox };
     if (rhythm === 'shockable' && boxes[target].kind === 'rhythm') {
       data.via = target;
@@ -376,6 +381,8 @@ export function createEngine(profile) {
     recordOther, confirmRosc, stopCpr, editEvent,
   });
 }
+
+const shocksGiven = session => session.events.filter(e => e.type === 'SHOCK_DELIVERED' && !e.data.voided).length;
 
 function lastEvent(session, type) {
   for (let i = session.events.length - 1; i >= 0; i--) if (session.events[i].type === type) return session.events[i];

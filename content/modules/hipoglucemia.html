@@ -1,52 +1,50 @@
-
-<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">Hipoglucemia grave = glucemia &lt;50 mg/dl con síntomas — tratar sin demora</span></div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Menos de 70 con síntomas o si usa insulina o una sulfonilurea; menos de 54, siempre: se trata ya</span>Con el sensorio alterado es grave, sea cual sea el número.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="hipo" onclick="switchTab(this,'hipo','hipo-dx')">🔍 Diagnóstico</div>
-  <div class="tab" data-tab-grp="hipo" onclick="switchTab(this,'hipo','hipo-tto')">💊 Tratamiento</div>
+  <div class="tab on" data-tab-grp="hgl" onclick="switchTab(this,'hgl','hgl-0')">Tratar ya</div>
+  <div class="tab" data-tab-grp="hgl" onclick="switchTab(this,'hgl','hgl-1')">Que no recaiga</div>
+  <div class="tab" data-tab-grp="hgl" onclick="switchTab(this,'hgl','hgl-2')">Causa y destino</div>
 </div>
-<div id="hipo-dx" class="tab-pane on">
-  <div class="card"><div class="card-body">
-    <div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">Triada de Whipple</span>1. Síntomas compatibles · 2. Glucemia baja · 3. Resolución con administración de glucosa</div></div>
-    <div class="sec-hd mt-12"><div class="sec-hd-lbl">Síntomas según nivel</div><div class="sec-hd-line"></div></div>
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Glucemia</th><th>Síntomas</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag t-a">60–70</span></td><td>Adrenérgicos: sudoración, temblor, palpitaciones, ansiedad, hambre</td></tr>
-        <tr><td><span class="tag t-r">50–60</span></td><td>Neuroglucopénicos: confusión, visión borrosa, dificultad para hablar</td></tr>
-        <tr><td><span class="tag t-r">&lt;50</span></td><td>Convulsiones, pérdida de consciencia, coma</td></tr>
-      </tbody>
-    </table></div>
-    <div class="sec-hd mt-12"><div class="sec-hd-lbl">Causas más frecuentes en guardia</div><div class="sec-hd-line"></div></div>
-    <ul class="bullets">
-      <li>Sulfonilureas (glibenclamida, glipizida) — hipoglucemia prolongada</li>
-      <li>Insulina con comida omitida o actividad física</li>
-      <li>Alcohol (bloquea neoglucogénesis hepática)</li>
-      <li>Hipoglucemia posquirúrgica (bypass gástrico)</li>
-      <li>Sepsis, insuficiencia hepática, insuficiencia suprarrenal</li>
-    </ul>
-  </div></div>
+<div id="hgl-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Despierto y puede tragar</div><div class="step-body"><span class="dose">15–20 g</span> de azúcar: un vaso chico de jugo o gaseosa común, o 3 sobres de azúcar en agua. Control a los 15 min; si sigue en menos de 70, repetir. Después, que coma.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Confuso o no puede tragar, con vía</div><div class="step-body"><span class="drug">Dextrosa</span> <span class="dose">25 g IV</span>: 50 ml al 50%, 100 ml al 25% o 250 ml al 10%. Al 50%, por una vena gruesa: si se sale, quema. Control a los 10–15 min y repetir si sigue baja.</div></div></div>
+  <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Sin vía</div><div class="step-body"><span class="drug">Glucagón</span> <span class="dose">1 mg IM</span>. Tarda 10–15 min y no sirve sin reservas: alcohol, desnutrición, hígado enfermo. Mientras, vena o intraósea.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Alcohol o desnutrición</div><div class="step-body"><span class="drug">Tiamina</span> <span class="dose">100 mg IV</span> junto o enseguida después, nunca antes si demora la glucosa. Con confusión que no cede, ataxia u ojos que no se mueven bien, <span class="dose">200–500 mg IV c/8 h</span>.</div></div></div>
 </div>
-<div id="hipo-tto" class="tab-pane">
-  <div class="card"><div class="card-body">
-    <div class="algo">
-      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Paciente consciente y puede tragar</div><div class="step-body">
-        15g de carbohidratos de absorción rápida: jugo de frutas 150 ml, 3 sobres de azúcar, tabletas de glucosa<br>
-        Repetir en 15 min si glucemia &lt;70 mg/dl
-      </div></div></div>
-      <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Paciente inconsciente o no puede tragar</div><div class="step-body">
-        <span class="drug">Dextrosa 50%</span> <span class="dose">25–50 ml IV (12,5–25g de glucosa)</span> → repetir si no responde en 5 min<br>
-        O <span class="drug">Dextrosa 25%</span> <span class="dose">50–100 ml IV</span><br>
-        Si no hay acceso venoso: <span class="drug">Glucagón</span> <span class="dose">1 mg IM/SC</span> (no funciona en alcohólicos ni hepatópatas)
-      </div></div></div>
-      <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Post-rescate — prevenir recaída</div><div class="step-body">
-        Dar comida con hidratos complejos una vez consciente<br>
-        Infusión de <span class="drug">Dextrosa 10%</span> si hipoglucemia por sulfonilureas (internación — rebotes frecuentes)<br>
-        Sulfonilureas: observación mínima 24h (vida media larga)
-      </div></div></div>
-      <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Siempre dar Tiamina antes de glucosa si alcoholismo</div><div class="step-body">
-        <span class="drug">Tiamina</span> <span class="dose">100 mg IV</span> antes o junto con la glucosa<br>
-        Previene encefalopatía de Wernicke (glucosa sola puede desencadenarla)
-      </div></div></div>
-    </div>
-  </div></div>
+<ul class="bullets">
+  <li><strong>Glucemia normal y sigue confuso a los 15–30 min:</strong> hay otra causa. <a class="xref" href="#alt-sensorio" onclick="navId('alt-sensorio');return false">Alteración del sensorio</a>.</li>
+</ul>
+</div></div>
 </div>
+<div id="hgl-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Control seguido</div><div class="step-body">Cada 15–30 min la primera hora y después cada 1–2 h.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Tomó una sulfonilurea (glibenclamida, glimepirida, gliclazida)</div><div class="step-body">Se interna 24 h como mínimo, aunque se recupere. <span class="drug">Dextrosa 10%</span> en infusión; si recae, <span class="drug">octreótido</span> <span class="dose">50–100 mcg SC c/6–8 h</span>: frena la insulina que la glucosa sola dispara.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Insulina lenta</div><div class="step-body">Observar lo que dura la insulina: NPH o glargina, 24 h; degludec, más de 40. <strong>Si fue una sobredosis dura mucho más,</strong> a veces días: no alcanza con 24 h.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Riñón enfermo</div><div class="step-body">La insulina y las sulfonilureas duran más: internar y bajar la dosis al alta.</div></div></div>
+</div>
+</div></div>
+</div>
+<div id="hgl-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Causa</th><th>Pista</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Insulina</td><td>Comió menos, hizo ejercicio, se equivocó de insulina o de dosis</td></tr>
+<tr><td class="tbl-name">Sulfonilurea</td><td>Mayor, creatinina en ascenso</td></tr>
+<tr><td class="tbl-name">Alcohol</td><td>Ayuno de uno o más días</td></tr>
+<tr><td class="tbl-name">Sepsis, hígado</td><td>Fiebre, ictericia</td></tr>
+<tr><td class="tbl-name">Suprarrenal</td><td>Presión baja, sodio bajo, potasio alto. <span class="drug">Hidrocortisona</span> <span class="dose">100 mg IV</span></td></tr>
+<tr><td class="tbl-name">Cirugía bariátrica</td><td>1–3 h después de comer</td></tr>
+<tr><td class="tbl-name">A propósito</td><td>Hablarlo en privado y no dar el alta sin salud mental</td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>Se puede ir:</strong> causa clara, insulina rápida, comió, glucemia estable por varias horas y acompañado. Con la dosis corregida por escrito.</li>
+  <li><strong>Se queda:</strong> sulfonilurea, insulina lenta, sin causa clara, a propósito, riñón o hígado enfermos, vive solo.</li>
+  <li><strong>Sin diabetes y sin causa:</strong> si no demora el tratamiento, sacar un tubo antes de la glucosa: glucemia, insulina, péptido C y cortisol.</li>
+</ul>
+</div></div>
+</div>
+<p class="src-line">Fuentes: ADA, Standards of Care 2026, sección 6 · Centro Nacional de Intoxicaciones, Hospital Posadas, Guía de antídotos, 2.ª ed., 2021 · Dougherty y Klein-Schwartz, J Med Toxicol 2010;6:199 · Schabelman y Kuo, J Emerg Med 2012;42:488. Reescrito en diciembre de 2026.</p>

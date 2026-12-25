@@ -55,12 +55,12 @@
           { "text": "Adrenalina cada 3–5 min" },
           { "text": "Considerar vía aérea avanzada y capnografía", "doneWhen": ["AIRWAY_PLACED", "CAPNOGRAPHY_STARTED"], "panel": "airway" }
         ],
-        "onRhythm": { "shockable": "5", "non_shockable": "11" }
+        "onRhythm": { "shockable": "5", "shockableAfterShocks": { "min": 2, "box": "7" }, "non_shockable": "11" }
       },
       "11": {
         "kind": "cpr", "timed": true,
         "actions": [{ "text": "RCP 2 min" }, { "text": "Tratar causas reversibles", "panel": "causes" }],
-        "onRhythm": { "shockable": "5", "non_shockable": "12" }
+        "onRhythm": { "shockable": "5", "shockableAfterShocks": { "min": 2, "box": "7" }, "non_shockable": "12" }
       },
       "12": {
         "kind": "rosc_check",
@@ -158,6 +158,7 @@
   ],
 
   "startHint": "Tocá «Iniciar compresiones» una vez evaluados el pulso y la ventilación.",
+  "pregnancyHint": "¿Embarazada, con el útero a la altura del ombligo o más arriba? Desplazarlo a la izquierda con las manos sin parar, acceso por arriba del diafragma, y llamar ya a obstetricia y neonatología: si no vuelve el pulso, el bebé sale a los 5 min.",
 
   "messages": {
     "start": { "screen": "INICIAR COMPRESIONES · Conectar monitor/desfibrilador", "voice": "Iniciar compresiones. Conectar el monitor." },
@@ -165,7 +166,7 @@
     "checkRhythm": { "screen": "DETENER COMPRESIONES · EVALUAR RITMO · Cambiar compresor", "voice": "Detener compresiones. Evaluar ritmo." },
     "shockable": { "screen": "⚡ RITMO DESFIBRILABLE · PREPARAR DESCARGA", "voice": "Ritmo desfibrilable. Preparar descarga." },
     "postShock": { "screen": "REINICIAR COMPRESIONES", "voice": "Reiniciar compresiones." },
-    "nonShockable": { "screen": "🔵 RITMO NO DESFIBRILABLE · CONTINUAR RCP", "voice": "Ritmo no desfibrilable. Reiniciar compresiones." },
+    "nonShockable": { "screen": "🔵 RITMO NO DESFIBRILABLE · ¿Organizado? Buscar pulso, no más de 10 s · CONTINUAR RCP", "voice": "Ritmo no desfibrilable. Si es organizado, buscar pulso. Si no, compresiones." },
     "roscCheck": { "screen": "¿SIGNOS DE ROSC?", "voice": "Evaluar signos de circulación espontánea." },
     "roscConfirmed": { "screen": "✅ ROSC", "voice": "Retorno de circulación espontánea confirmado." }
   },

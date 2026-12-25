@@ -90,8 +90,8 @@ test('prompts follow the profile\'s texts at every step', () => {
   assert.deepEqual(st(s, 173).prompt, { key: 'roscCheck', screen: '¿SIGNOS DE ROSC?', voice: 'Evaluar signos de circulación espontánea.' });
   assert.deepEqual([st(s, 173).algorithm.yesLabel, st(s, 173).algorithm.noLabel], ['Sí → Confirmar ROSC', 'No → Box 10']);
   const nd = check(rcp, started(), 'non_shockable', 40);        // Box 9
-  assert.equal(st(nd, 43).prompt.screen, '🔵 RITMO NO DESFIBRILABLE · CONTINUAR RCP');
-  assert.equal(st(nd, 43).prompt.voice, 'Ritmo no desfibrilable. Reiniciar compresiones.');
+  assert.equal(st(nd, 43).prompt.screen, '🔵 RITMO NO DESFIBRILABLE · ¿Organizado? Buscar pulso, no más de 10 s · CONTINUAR RCP');
+  assert.equal(st(nd, 43).prompt.voice, 'Ritmo no desfibrilable. Si es organizado, buscar pulso. Si no, compresiones.');
   assert.deepEqual(st(rcp.confirmRosc(s, sec(180)), 181).prompt, { key: 'roscConfirmed', screen: '✅ ROSC', voice: 'Retorno de circulación espontánea confirmado.' });
 });
 

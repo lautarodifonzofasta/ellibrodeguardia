@@ -70,7 +70,7 @@
       "code": "3",
       "label": "3. Campos visuales",
       "type": "single",
-      "hint": "Por confrontación (contar dedos o amenaza), cuadrantes superiores e inferiores, cada ojo por separado. 1 solo si hay asimetría clara, incluida la cuadrantopsia. Ceguera o enucleación de un ojo: se evalúa el otro. Ciego por cualquier causa → 3.",
+      "hint": "Por confrontación (contar dedos o amenaza), cuadrantes superiores e inferiores, cada ojo por separado. 1 solo si hay asimetría clara, incluida la cuadrantopsia. Ceguera o enucleación de un ojo: se evalúa el otro. Ciego por cualquier causa → 3. Al final, estímulo en los dos campos a la vez: si no ve uno (extinción), puntuar 1 acá y usar el dato en el ítem 11.",
       "options": [
         { "label": "Sin pérdida visual", "points": 0 },
         { "label": "Hemianopsia parcial", "points": 1 },

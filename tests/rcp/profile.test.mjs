@@ -26,8 +26,9 @@ test('the transcription keeps the source file\'s algorithm (Box table 3.1)', () 
     4: { shockable: '5', non_shockable: '12' }, 5: '6',
     6: { shockable: '7', non_shockable: '12' }, 7: '8',
     8: { shockable: '5', non_shockable: '12' }, 9: '10',
-    10: { shockable: '5', non_shockable: '11' },
-    11: { shockable: '5', non_shockable: '12' }, 12: '10',
+    // Revisión 25/12: "ir a 5 o 7" — after 2 shocks, back to a shockable rhythm goes to 7 (and then 8).
+    10: { shockable: '5', shockableAfterShocks: { min: 2, box: '7' }, non_shockable: '11' },
+    11: { shockable: '5', shockableAfterShocks: { min: 2, box: '7' }, non_shockable: '12' }, 12: '10',
   });
   // Box 1 too: a 2-min safety net if the monitor is late (author, 2026-09-30)
   for (const id of ['1', '4', '6', '8', '10', '11']) assert.equal(b[id].timed, true);

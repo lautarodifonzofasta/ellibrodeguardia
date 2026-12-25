@@ -27,13 +27,13 @@
 <div id="acv-algo" class="tab-pane">
   <div class="card"><div class="card-body">
     <div class="algo">
-      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Tiempo de inicio — establecer EXACTAMENTE</div><div class="step-body">Tiempo desde último bien conocido (last-seen-well). Si despertó con síntomas: última vez visto normal = al acostarse. Este tiempo define la ventana terapéutica.</div></div></div>
-      <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">TC de cráneo SIN contraste URGENTE</div><div class="step-body">Objetivo: descartar hemorragia (hiperdensa) antes de anticoagulación o trombolisis.<br>TC normal no descarta isquemia precoz (cambios en 24–48h).</div></div></div>
+      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Última vez que lo vieron bien</div><div class="step-body">Tiempo desde último bien conocido (last-seen-well). Si despertó con síntomas: última vez visto normal = al acostarse. Este tiempo define la ventana terapéutica.<br><strong>Se despertó así, o no se sabe la hora:</strong> no descartarlo. Con RM (lesión en difusión que no se ve en FLAIR) se puede trombolizar <strong>dentro de las 4,5 h de haberlo notado</strong>; con penumbra en la perfusión, hasta 9 h desde la última vez que lo vieron bien o desde la mitad del sueño. La trombectomía llega hasta las 24 h.</div></div></div>
+      <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">TC de cráneo sin contraste y angio-TC, urgentes</div><div class="step-body">Objetivo: descartar hemorragia (hiperdensa) antes de anticoagulación o trombolisis.<br>TC normal no descarta isquemia precoz (cambios en 24–48h).<br><strong>Angio-TC de cuello y cerebro en el mismo momento,</strong> sin esperar la creatinina ni demorar el trombolítico: es lo que muestra la arteria tapada.<br>Hipodensidad ya marcada y extensa: no trombolizar, revisar la hora de inicio.</div></div></div>
       <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Laboratorio urgente</div><div class="step-body">Antes del rtPA solo es obligatoria la glucemia; no esperar plaquetas, RIN ni troponina salvo sospecha de coagulopatía o anticoagulante<br>Glucemia · Hemograma · Coagulación (KPTT, RIN) · Plaquetas · Ionograma · Función renal<br>Troponina + ECG (FA como causa embólica)</div></div></div>
       <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">NIHSS — cuantificar déficit</div><div class="step-body">Trombólisis si el déficit es discapacitante y está en ventana, cualquiera sea el puntaje. NIHSS &gt;25: más riesgo de hemorragia y beneficio incierto entre 3 y 4,5 h; no contraindica por sí solo dentro de las 3 h. Ver <a class="xref" href="#calc-nihss" onclick="navId('calc-nihss');return false">calculadora NIHSS</a>.</div></div></div>
       <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Decisión de reperfusión</div><div class="step-body">
         <strong>tPA IV:</strong> ≤4,5h desde inicio + TC sin hemorragia + criterios de inclusión<br>
-        <strong>Trombectomía mecánica:</strong> 0–6 h: oclusión de gran vaso (carótida interna o M1) + NIHSS ≥6 + ASPECTS ≥6, mRS previo 0–1, ≥18 años y punción en ≤6 h, sin necesidad de perfusión. 6–24 h: selección por imagen (perfusión o RM, criterios DAWN/DEFUSE-3)
+        <strong>Trombectomía mecánica:</strong> carótida interna o M1, NIHSS ≥6 y buen estado previo (mRS 0–1). <strong>0–6 h:</strong> ASPECTS 3 a 10. <strong>6–24 h:</strong> ASPECTS ≥6, o 3 a 5 en menores de 80 años sin efecto de masa.<br><strong>Basilar:</strong> hasta 24 h, NIHSS ≥10 y PC-ASPECTS ≥6.<br>Llamar al centro que la hace apenas se ve la oclusión, sin esperar el efecto del trombolítico
       </div></div></div>
     </div>
   </div></div>
@@ -53,11 +53,11 @@
           <span class="drug">Alteplase</span> <span class="dose">0,9 mg/kg IV (máx 90 mg)</span><br>
           <strong>10% en bolo IV en 1 min</strong> → <strong>90% restante en infusión IV en 60 min</strong><br>
           Ej.: 70 kg → 63 mg → 6,3 mg bolo + 56,7 mg en 60 min<br>
-          Alternativa: <span class="drug">Tenecteplase</span> <span class="dose">0,25 mg/kg IV en bolo único (máx 25 mg)</span>
+          Igual de válida: <span class="drug">Tenecteplase</span> <span class="dose">0,25 mg/kg IV en bolo único (máx 25 mg)</span>
         </div></div></div>
         <div class="step"><div class="step-n">!</div><div class="step-c"><div class="step-title">Post-trombolisis — primeras 24h</div><div class="step-body">
           NO antiagregantes NI anticoagulantes las primeras 24h<br>
-          Monitoreo neurológico horario · PA &lt;180/105 mmHg<br>
+          Control neurológico y de PA <strong>cada 15 min hasta las 2 h, cada 30 min las 6 siguientes, y cada hora hasta las 24.</strong> PA &lt;180/105<br><strong>Cefalea intensa, PA que sube de golpe, vómitos o empeora:</strong> cortar la infusión y TC ya<br>
           TC de control a las 24h antes de iniciar antiagregación
         </div></div></div>
       </div>
@@ -67,27 +67,29 @@
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Tensión arterial — no bajar a menos que</div><div class="step-body">
-          No candidato a trombolisis: no tratar si PA &lt;220/120 (autorregulación cerebral)<br>
-          Candidato a trombolisis: PA &lt;185/110 antes de iniciar. Usar <span class="drug">Labetalol</span> <span class="dose">10–20 mg IV</span> o <span class="drug">Nicardipina</span> si no hay labetalol.
+          Sin trombólisis ni trombectomía: no tratar si PA &lt;220/120 (autorregulación cerebral)<br>
+          Candidato a trombólisis o trombectomía: PA ≤185/110 antes de empezar. Usar <span class="drug">Labetalol</span> <span class="dose">10–20 mg IV</span> o <span class="drug">Nicardipina</span> si no hay labetalol.
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Glucemia — objetivo 140–180 mg/dl</div><div class="step-body">Hipoglucemia y hiperglucemia empeoran el infarto. Insulina regular si &gt;180 mg/dl. Glucosa 50% si &lt;60 mg/dl.</div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Temperatura — tratar si &gt;38 °C (y buscar la causa)</div><div class="step-body"><span class="drug">Paracetamol</span> <span class="dose">1g c/6h IV o VO</span> (menos de 50 kg: <span class="dose">15 mg/kg por dosis</span>). La fiebre empeora la penumbra isquémica.</div></div></div>
-        <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Antiagregación</div><div class="step-body">Sin trombólisis: <span class="drug">AAS</span> <span class="dose">160–300 mg</span> de carga dentro de las 24–48 h → 100 mg/día.<br>Con trombólisis: esperar 24 h y TC de control.<br>ACV menor (NIHSS ≤3) no cardioembólico o AIT de alto riesgo, empezando dentro de las 24 h: <span class="drug">AAS</span> + <span class="drug">Clopidogrel</span> <span class="dose">300 mg de carga → 75 mg/día</span> por 21 días.<br>ACV cardioembólico (FA) → anticoagulación diferida 2–14 días según tamaño del infarto.</div></div></div>
+        <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Antiagregación</div><div class="step-body"><strong>Nada por boca, ni comprimidos, hasta probar la deglución.</strong> Si no la pasa: AAS por sonda, paracetamol IV<br>Sin trombólisis: <span class="drug">AAS</span> <span class="dose">160–300 mg</span> de carga dentro de las 24–48 h → 100 mg/día.<br>Con trombólisis: esperar 24 h y TC de control.<br>ACV menor (NIHSS ≤3) no cardioembólico o AIT de alto riesgo, empezando dentro de las 24 h: <span class="drug">AAS</span> + <span class="drug">Clopidogrel</span> <span class="dose">300 mg de carga → 75 mg/día</span> por 21 días.<br>ACV cardioembólico (FA) → anticoagulación diferida 2–14 días según tamaño del infarto.</div></div></div>
       </div>
     </div></div>
   </div>
   <div id="acv-hemo" class="tab-pane">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">ACV hemorrágico — no trombolizar</span>Neurocirugía de urgencia si: sangrado cerebeloso &gt;3cm, hidrocefalia, deterioro neurológico rápido</div></div>
+    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">ACV hemorrágico — no trombolizar</span><strong>En la primera hora:</strong> antihipertensivo, reversión y neurocirugía al teléfono, todo junto. No esperar el coagulograma.<br><strong>Cirugía:</strong> cerebelo con más de 15 ml o 3 cm, hidrocefalia, compresión del tronco o deterioro. En la lobar seleccionada, evacuación mínimamente invasiva</div></div>
     <div class="card"><div class="card-body">
       <div class="algo">
-        <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">PA — objetivo PAS 130–140 mmHg, sin bajar de 130</div><div class="step-body"><span class="drug">Labetalol</span> <span class="dose">10–20 mg IV c/10 min</span> o <span class="drug">Nicardipina</span> <span class="dose">5–15 mg/h IV</span><br>Empezar en la primera hora. Si la PAS pasa de 220, bajar más lento: primero a 160–180</div></div></div>
+        <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">PA — objetivo PAS 130–140 mmHg, sin bajar de 130</div><div class="step-body"><span class="drug">Labetalol</span> <span class="dose">10–20 mg IV c/10 min</span> o <span class="drug">Nicardipina</span> <span class="dose">5–15 mg/h IV</span>, si tu centro la tiene<br>Empezar en la primera hora. Si la PAS pasa de 220, bajar más lento: primero a 160–180</div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Revertir anticoagulación</div><div class="step-body">
           AVK (Warfarina): <span class="drug">Vitamina K</span> <span class="dose">10 mg IV lento, máx 1 mg/min</span> + <span class="drug">CCP 4F</span> (complejo protrombínico) <span class="dose">25–50 UI/kg</span><br>
-          NACO: <span class="drug">CCP 4F</span> <span class="dose">50 UI/kg IV</span> para los anti-Xa (rivaroxabán, apixabán), <span class="drug">Idarucizumab</span> <span class="dose">5 g IV</span> para dabigatrán. En la primera hora, sin esperar el laboratorio
+          NACO: <span class="drug">CCP 4F</span> <span class="dose">50 UI/kg IV</span> para los anti-Xa (rivaroxabán, apixabán), <span class="drug">Idarucizumab</span> <span class="dose">5 g IV</span> para dabigatrán. En la primera hora, sin esperar el laboratorio. Anotá la hora de la última toma<br>
+          Con warfarina: RIN a los 15–60 min y cada 6–8 h; si sigue ≥1,4, plasma o repetir vitamina K<br>
+          <strong>Plaquetas, no,</strong> si toma antiagregantes y no va a cirugía
         </div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Prevenir hipertensión intracraneal</div><div class="step-body">Cabecera 30° · Analgosedación · Evitar hiponatremia · Manitol si edema significativo<br>UCI para monitoreo estricto</div></div></div>
       </div>
     </div></div>
   </div>
 </div>
-<p class="src-line">Fuentes: Powers et al., guía AHA/ASA del ACV isquémico agudo, Stroke 2019;50:e344 · AHA/ASA 2026 y Neurocritical Care Society 2026, hemorragia intracerebral (presión y reversión) · FDA, prospecto de fitomenadiona (velocidad de la vitamina K) · AEMPS, ficha técnica de paracetamol (menos de 50 kg). Revisión: 2026-12.</p>
+<p class="src-line">Fuentes: Powers et al., guía AHA/ASA del ACV isquémico agudo, Stroke 2019;50:e344 · AHA/ASA 2026 y Neurocritical Care Society 2026, hemorragia intracerebral (presión y reversión) · FDA, prospecto de fitomenadiona (velocidad de la vitamina K) · AEMPS, ficha técnica de paracetamol (menos de 50 kg) · AHA/ASA 2026, ACV isquémico agudo · Greenberg et al., AHA/ASA 2022 (hemorragia intracerebral), Stroke 2022;53:e282 · AHA/ASA 2026 (hemorragia intracerebral), Stroke, 17 de diciembre de 2026, doi 10.1161/STR.0000000000000541 · Vallejo et al., Neurocritical Care Society/SCCM 2026 (hemorragia intracraneal con antitrombóticos), Neurocrit Care 2026;45:887. Revisión: 2026-12.</p>

@@ -396,6 +396,7 @@ export async function renderRcp(container) {
         </div>
         ${badge()}
         <div class="rcp-prompt is-blue">${esc(profile.startHint)}</div>
+        ${profile.pregnancyHint ? `<div class="rcp-prompt is-amber">${esc(profile.pregnancyHint)}</div>` : ''}
         <button class="rcp-btn rcp-huge rcp-danger" data-act="start">Iniciar compresiones</button>
         <section class="rcp-ringcard" aria-label="Compresiones">
           ${ringHtml('cycle', { label: 'compresiones', big: '00:00', sub: 'sin iniciar', progress: 0, tone: 'none', tick: cycleTick })}

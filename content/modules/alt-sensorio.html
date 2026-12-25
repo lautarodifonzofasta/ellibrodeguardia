@@ -1,43 +1,60 @@
-
 <div class="tabs">
-  <div class="tab on" data-tab-grp="alts" onclick="switchTab(this,'alts','alts-dx')">🔍 Causas (AEIOU TIPS)</div>
-  <div class="tab" data-tab-grp="alts" onclick="switchTab(this,'alts','alts-algo')">📋 Algoritmo</div>
+  <div class="tab on" data-tab-grp="asio" onclick="switchTab(this,'asio','asio-0')">Primeros 10 minutos</div>
+  <div class="tab" data-tab-grp="asio" onclick="switchTab(this,'asio','asio-1')">Qué mirar</div>
+  <div class="tab" data-tab-grp="asio" onclick="switchTab(this,'asio','asio-2')">Causas</div>
 </div>
-<div id="alts-dx" class="tab-pane on">
-  <div class="card"><div class="card-body">
-    <div class="cl cl-b mb-12"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">Mnemotecnia AEIOU TIPS — causas de alteración de consciencia</span></div></div>
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Letra</th><th>Causa</th><th>Claves</th></tr></thead>
-      <tbody>
-        <tr><td class="tbl-name red">A</td><td>Alcohol / Acidosis</td><td>Olor etílico, historia, glucemia, gases</td></tr>
-        <tr><td class="tbl-name red">E</td><td>Epilepsia / Encefalopatías</td><td>Post-ictal, hepática, urémica, Wernicke</td></tr>
-        <tr><td class="tbl-name red">I</td><td>Insulina (hipo/hiperglucemia)</td><td>Glucemia capilar SIEMPRE</td></tr>
-        <tr><td class="tbl-name red">O</td><td>Opiáceos / Sobredosis</td><td>Miosis, bradipnea, punzadas</td></tr>
-        <tr><td class="tbl-name red">U</td><td>Uremia</td><td>Creatinina, asterixis, oliguria</td></tr>
-        <tr><td class="tbl-name red">T</td><td>Trauma / Temperatura</td><td>TCE, golpe de calor, hipotermia</td></tr>
-        <tr><td class="tbl-name red">I</td><td>Infección</td><td>Fiebre, meningismo, sepsis</td></tr>
-        <tr><td class="tbl-name red">P</td><td>Psiquiátrico / Psicógeno</td><td>Dx de exclusión</td></tr>
-        <tr><td class="tbl-name red">S</td><td>Stroke / Espaciante craneal</td><td>TC urgente si déficit focal</td></tr>
-      </tbody>
-    </table></div>
-  </div></div>
+<div id="asio-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Vía aérea y glucemia</div><div class="step-body">¿Respira, satura, protege la vía aérea? <strong>Si no, bolsa con oxígeno ya.</strong> De costado si no hubo trauma; collar si lo hubo. Vía, monitor, presión, temperatura y glucemia capilar.<br><strong>Glasgow de 8 por intoxicación, hipoglucemia o después de convulsionar:</strong> primero lo que se revierte. <strong>Con trauma, hemorragia cerebral o una pupila fija, o si vomita o no satura:</strong> intubar.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Glucemia de menos de 70</div><div class="step-body"><span class="drug">Dextrosa</span> <span class="dose">25 g IV</span>: 50 ml al 50%, 100 ml al 25% o 250 ml al 10%. <a class="xref" href="#hipoglucemia" onclick="navId('hipoglucemia');return false">Hipoglucemia</a></div></div></div>
+  <div class="step"><div class="step-n crit">3</div><div class="step-c"><div class="step-title">Respira poco y pupilas chicas</div><div class="step-body"><span class="drug">Naloxona</span> <span class="dose">0,04–0,4 mg IV</span> cada 2–3 min hasta que respire 12 por minuto. La meta es que respire, no que se despierte. En apnea, <span class="dose">2 mg</span>.<br>Dura menos que el opioide: si recae, infusión por hora de dos tercios de la dosis que funcionó.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Alcohol, desnutrición o vómitos de semanas</div><div class="step-body"><span class="drug">Tiamina</span> <span class="dose">200–500 mg IV c/8 h</span>, en 30 min, si hay confusión, ataxia o los ojos no se mueven bien. Sin eso, <span class="dose">100 mg</span>. No demora la glucosa.</div></div></div>
+  <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">Convulsionó y no despierta</div><div class="step-body">A los 30–60 min, pensar en una convulsión que sigue sin verse: EEG. <a class="xref" href="#convulsiones" onclick="navId('convulsiones');return false">Convulsiones</a></div></div></div>
+  <div class="step"><div class="step-n crit">6</div><div class="step-c"><div class="step-title">Fiebre o nuca rígida</div><div class="step-body">Antibiótico y dexametasona antes de la tomografía. Con confusión o convulsión, sumar <span class="drug">aciclovir</span>. <a class="xref" href="#meningitis" onclick="navId('meningitis');return false">Meningitis</a></div></div></div>
+  <div class="step"><div class="step-n">7</div><div class="step-c"><div class="step-title">Foco, golpe, anticoagulado o sin causa clara</div><div class="step-body">Tomografía. Con foco brusco, código <a class="xref" href="#acv" onclick="navId('acv');return false">ACV</a>. <strong>Coma de golpe, con pupilas o mirada anormales y tomografía normal: angiotomografía ya,</strong> puede ser la basilar tapada.</div></div></div>
 </div>
-<div id="alts-algo" class="tab-pane">
-  <div class="card"><div class="card-body">
-    <div class="algo">
-      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Glucemia capilar INMEDIATA</div><div class="step-body">
-        Hipoglucemia → tratar primero (ver módulo hipoglucemia)<br>
-        Antes de cualquier otra intervención
-      </div></div></div>
-      <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">ABC + monitorización</div><div class="step-body">Posición lateral si no trauma. O₂. Vía IV. GCS. SpO₂. FC, TA. Temperatura rectal.</div></div></div>
-      <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Laboratorio urgente</div><div class="step-body">Glucemia, ionograma, función renal/hepática, hemograma, gases, nivel antiepilépticos si epilepsia conocida, etanol, tóxicos</div></div></div>
-      <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Antídotos empíricos si sospecha</div><div class="step-body">
-        Opiáceos (miosis + bradipnea): <span class="drug">Naloxona</span> <span class="dose">0,4–2 mg IV</span><br>
-        Wernicke (alcoholismo): <span class="drug">Tiamina</span> <span class="dose">100 mg IV</span> + glucosa<br>
-        <span class="drug">Flumazenil</span>: <strong>no darlo a ciegas</strong>. En coma de causa desconocida el riesgo supera al beneficio (convulsiones, arritmias). Ver <a class="xref" href="#intoxicaciones" onclick="navId('intoxicaciones');return false">módulo Intoxicaciones</a>
-      </div></div></div>
-      <div class="step"><div class="step-n">5</div><div class="step-c"><div class="step-title">TC de cráneo</div><div class="step-body">Si no hay causa metabólica obvia, déficit focal, trauma, o sin antecedentes</div></div></div>
-    </div>
-  </div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Flumazenil: no en un coma sin causa</span>Si tomó tricíclicos o usa benzodiacepinas todos los días, puede desencadenar convulsiones y arritmias. Sirve cuando es seguro que fue una benzodiacepina sola, como en una sedación nuestra: <span class="drug">flumazenil</span> <span class="dose">0,2 mg IV</span> por minuto, máximo <span class="dose">1 mg</span>. Si puede haber un opioide, primero naloxona.</div></div>
+</div></div>
 </div>
-<p class="src-line">Fuente del flumazenil: AHA 2025, circunstancias especiales. Revisión: 2026-12.</p>
+<div id="asio-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Dato</th><th>Pensar en</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Pupilas puntiformes</td><td>Opioide, organofosforado, hemorragia de protuberancia</td></tr>
+<tr><td class="tbl-name">Pupilas grandes</td><td>Cocaína, anfetaminas, anticolinérgico, abstinencia</td></tr>
+<tr><td class="tbl-name">Una pupila fija</td><td>Herniación: cabecera a 30°, neurocirugía. <a class="xref" href="#tec" onclick="navId('tec');return false">TEC</a></td></tr>
+<tr><td class="tbl-name">Respira hondo y rápido</td><td><a class="xref" href="#cad" onclick="navId('cad');return false">Cetoacidosis</a>, uremia, sepsis, salicilatos, metanol</td></tr>
+<tr><td class="tbl-name">Respira poco</td><td>Opioide, sedantes, CO₂ alto</td></tr>
+<tr><td class="tbl-name">Varios de la misma casa, estufa o calefón</td><td><a class="xref" href="#monoxido" onclick="navId('monoxido');return false">Monóxido</a></td></tr>
+<tr><td class="tbl-name">Fiebre</td><td>Meningitis, encefalitis, sepsis, golpe de calor</td></tr>
+<tr><td class="tbl-name">Frío</td><td>Hipotermia, hipotiroidismo, hipoglucemia</td></tr>
+<tr><td class="tbl-name">Asterixis, ictericia</td><td>Encefalopatía hepática. <a class="xref" href="#higado-descompensado" onclick="navId('higado-descompensado');return false">Hígado</a></td></tr>
+<tr><td class="tbl-name">Lengua mordida, orina</td><td>Convulsión</td></tr>
+<tr><td class="tbl-name">Mayor, confusión que va y viene</td><td><a class="xref" href="#delirium" onclick="navId('delirium');return false">Delirium</a>: buscar infección, fármacos, retención de orina</td></tr>
+<tr><td class="tbl-name">QRS ancho en el ECG</td><td>Tricíclicos. <a class="xref" href="#intoxicaciones" onclick="navId('intoxicaciones');return false">Intoxicaciones</a></td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>Laboratorio:</strong> ionograma, calcio, función renal y hepática, hemograma, gases con lactato, CK, coagulación. Carboxihemoglobina si hubo fuego o calefacción. β-hCG si puede estar embarazada.</li>
+</ul>
+</div></div>
+</div>
+<div id="asio-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>AEIOU TIPS</th><th>Pistas</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Alcohol, acidosis</td><td>Aliento, gases. El aliento a alcohol no descarta lo demás</td></tr>
+<tr><td class="tbl-name">Epilepsia, encefalopatías</td><td>Poscrítico, hepática, urémica, Wernicke</td></tr>
+<tr><td class="tbl-name">Insulina</td><td>Glucemia baja o muy alta</td></tr>
+<tr><td class="tbl-name">Opioides y otras drogas</td><td>Pupilas, respiración, blísteres</td></tr>
+<tr><td class="tbl-name">Uremia</td><td>Creatinina, asterixis, poca orina</td></tr>
+<tr><td class="tbl-name">Trauma, temperatura</td><td>Hematoma, golpe de calor, hipotermia</td></tr>
+<tr><td class="tbl-name">Infección</td><td>Fiebre, nuca rígida, sepsis</td></tr>
+<tr><td class="tbl-name">Psiquiátrico</td><td>Se llega por descarte</td></tr>
+<tr><td class="tbl-name">Stroke, ocupación, hemorragia</td><td>Foco, cefalea brusca</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+<p class="src-line">Fuentes: AHA 2025, circunstancias especiales de la reanimación, Circulation 2025;152(16 Supl 2) · Galvin et al., EFNS 2010 (Wernicke), Eur J Neurol 2010;17:1408 · Boyer, N Engl J Med 2012;367:146 · Centro Nacional de Intoxicaciones, Hospital Posadas, Guía de antídotos, 2.ª ed., 2021 · AHA/ASA 2026, ACV isquémico agudo. Reescrito en diciembre de 2026.</p>

@@ -10,7 +10,9 @@
 
 /** @param {number} score @returns {Interpretation} */
 export function interpret(score) {
-  if (score >= 1000) return { severity: 'red', label: 'La regla no aplica', detail: 'Decidí la TAC por criterio clínico, no por esta regla. Con convulsión, GCS <13, déficit focal o fractura evidente, TAC indicada; anticoagulado sin otro criterio: considerar TAC dentro de las 8 h (NICE 2023).' };
+  // An exclusion must not hide a high-risk criterion that was marked too.
+  if (score >= 1000 && Math.floor((score % 100) / 10) > 0) return { severity: 'red', label: 'TAC indicada', detail: 'La regla no aplica, pero la TAC está indicada. Con convulsión, GCS <13, déficit focal, lesión penetrante, signos de fractura, GCS <15 a las 2 h o 2 vómitos: TAC dentro de la hora. Si solo tiene la edad, con o sin anticoagulante: dentro de las 8 h del golpe, o en 1 h si ya pasaron 8 (NICE 2023).' };
+  if (score >= 1000) return { severity: 'red', label: 'La regla no aplica', detail: 'Decidí la TAC por criterio clínico, no por esta regla. Con convulsión, GCS <13, déficit focal o fractura evidente: TAC dentro de la hora. Con anticoagulante, antiagregante o trastorno de la coagulación: si perdió el conocimiento o tiene amnesia, TAC dentro de las 8 h del golpe (en 1 h si ya pasaron 8); sin eso, considerarla en el mismo plazo (NICE 2023).' };
   if (score >= 100) return { severity: 'amber', label: 'La regla no aplica en menores de 16 años', detail: 'Usá los criterios PECARN para decidir la TAC en pediatría.' };
   if (score >= 10) return { severity: 'red', label: 'TAC indicada: alto riesgo', detail: 'Riesgo de requerir intervención neuroquirúrgica. TAC de cerebro sin contraste.' };
   if (score >= 1) return { severity: 'amber', label: 'TAC indicada: riesgo medio', detail: 'Riesgo de lesión cerebral visible en la TAC. TAC de cerebro sin contraste.' };
