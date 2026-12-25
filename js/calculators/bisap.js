@@ -5,8 +5,8 @@
 // The author's script; the three functions are exported and registered as
 // globals by js/legacy-bridge.js (content/modules/pancreatitis.html calls them
 // from inline handlers, like its siblings).
-// Mortality per Wu 2008: <1% with 0–1 points, ~2% with 2, 5–20% with 3 or more
-// (rising with each point). Low risk is only stated once urea/BUN and age are
+// Mortality per Wu 2008: <1% with 0–1 points, ~2% with 2, from about 5% with 3
+// to more than 20% with 5. Low risk is only stated once urea/BUN and age are
 // entered: blank fields used to count as normal and read "bajo riesgo".
 
 const UREA_PER_BUN = 2.14; // urea (mg/dL) = BUN (mg/dL) × 2,14
@@ -64,7 +64,7 @@ export function calcBISAP() {
   const lowMort = score <= 1 ? '<1%' : '~2%';
   $('bisap-score').textContent = pending ? '—' : score;
   $('bisap-risk').textContent = hi
-    ? 'Alto riesgo · mortalidad 5–20% (sube con cada punto)'
+    ? 'Alto riesgo · mortalidad desde 5% con 3 puntos hasta más de 20% con 5'
     : pending ? 'Falta ' + listOf(missing) : 'Bajo riesgo · mortalidad ' + lowMort;
   const out = $('bisap-out');
   out.classList.toggle('hi', hi);
@@ -74,7 +74,7 @@ export function calcBISAP() {
   $('bisap-line').textContent = pending
     ? 'BISAP incompleto: falta ' + listOf(missing) + '.'
     : 'BISAP ' + score + '/5' + detail + ' — ' +
-      (hi ? 'alto riesgo de mortalidad hospitalaria (5–20%).'
+      (hi ? 'alto riesgo de mortalidad hospitalaria (desde 5% con 3 puntos hasta más de 20% con 5).'
           : 'bajo riesgo (mortalidad ' + lowMort + ').');
 }
 

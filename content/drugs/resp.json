@@ -30,7 +30,7 @@
       "name": "Sulfato de Magnesio",
       "indication": "Asma refractaria, Torsades, eclampsia",
       "dose": "Asma: 2g IV en 20 min · Eclampsia: 4g en 20 min → 1 g/h (2 g/h solo con riñón normal; falla renal u oliguria: máx 20 g en 48 h). Suspender si pierde el reflejo rotuliano u orina menos de 100 ml en 4 h",
-      "caution": "Hipotensión, bloqueo NM (si muy elevado)"
+      "caution": "No en miastenia gravis. Hipotensión, parálisis respiratoria si se acumula: antídoto, gluconato de calcio"
     },
     {
       "name": "Aminofilina (Teofilina)",

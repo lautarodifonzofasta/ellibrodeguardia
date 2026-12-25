@@ -1,20 +1,102 @@
-
-<div class="cl cl-b"><div class="cl-ico">🦵</div><div class="cl-body"><span class="cl-title">Sin puerta de entrada = buscar entre los dedos del pie. La mayoría no requiere internación.</span></div></div>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Dolor que no coincide con lo que se ve</span>Fascitis: anestesia, ampollas violáceas, crepitación, avance en horas o mal estado general. Es cirugía ya, sin esperar imágenes.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="cel" onclick="switchTab(this,'cel','cel-dx')">🔍 Diagnóstico</div>
-  <div class="tab" data-tab-grp="cel" onclick="switchTab(this,'cel','cel-tto')">💊 Tratamiento</div>
+  <div class="tab on" data-tab-grp="cis" onclick="switchTab(this,'cis','cis-0')">Reconocer</div>
+  <div class="tab" data-tab-grp="cis" onclick="switchTab(this,'cis','cis-1')">Sin pus</div>
+  <div class="tab" data-tab-grp="cis" onclick="switchTab(this,'cis','cis-2')">Con pus</div>
+  <div class="tab" data-tab-grp="cis" onclick="switchTab(this,'cis','cis-3')">Pie diabético</div>
+  <div class="tab" data-tab-grp="cis" onclick="switchTab(this,'cis','cis-4')">¿Es alérgico?</div>
 </div>
-<div id="cel-dx" class="tab-pane on"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Celulitis vs Erisipela</div><div class="step-body"><strong>Erisipela:</strong> eritema brillante, borde neto, elevado · <em>S. pyogenes</em><br><strong>Celulitis:</strong> eritema difuso, mal delimitado · <em>S. aureus</em> o Streptococcus</div></div></div>
-    <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Descartar fasciitis necrotizante</div><div class="step-body">Dolor desproporcionado · Crepitación · Anestesia cutánea · Progresión rápida con ATB → cirugía urgente ante duda</div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Criterios de internación</div><div class="step-body">Fiebre &gt;38,5° · FC &gt;90 · Cara/periorbitaria · Inmunocompromiso · DM descompensada · Falla ATB oral 48h</div></div></div>
-  </div>
-</div></div></div>
-<div id="cel-tto" class="tab-pane"><div class="card"><div class="card-body">
-  <div class="algo">
-    <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Ambulatorio</div><div class="step-body"><span class="drug">Cefalexina</span> <span class="dose">500 mg c/6h × 7–10 días</span> o <span class="drug">Amoxicilina-clavulánico</span> <span class="dose">875/125 mg c/12h × 7–10 días</span> · Elevar miembro · Marcar borde</div></div></div>
-    <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Internado</div><div class="step-body"><span class="drug">Cefazolina</span> <span class="dose">1–2 g IV c/8h</span> · SAMR: <span class="drug">Vancomicina</span> <span class="dose">15–20 mg/kg c/12h</span></div></div></div>
-    <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Facial / periorbitaria</div><div class="step-body">Siempre internar · <span class="drug">Ceftriaxona</span> <span class="dose">1–2 g IV/día</span> · TC si proptosis u oftalmoplejía</div></div></div>
-  </div>
-</div></div></div>
+<div id="cis-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th></th><th>Erisipela</th><th>Celulitis</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Borde</td><td>Neto, elevado</td><td>Mal definido</td></tr>
+<tr><td class="tbl-name">Piel</td><td>Tensa, brillante, piel de naranja</td><td>Difusa, caliente</td></tr>
+<tr><td class="tbl-name">Germen habitual</td><td>Estreptococo</td><td>Estreptococo y <span class="drug">S. aureus</span></td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>En piel oscura</strong> el enrojecimiento puede verse violáceo o marrón, o no verse: calor, dolor, edema y comparación con el otro lado</li>
+  <li>Diagnóstico clínico. Hemocultivos solo con sepsis o inmunosupresión</li>
+  <li><strong>Si es en las dos piernas, casi nunca es celulitis:</strong> estasis venosa, insuficiencia cardíaca. También <a class="xref" href="#tvp" onclick="navId('tvp');return false">TVP</a>, gota, <a class="xref" href="#herpes-zoster" onclick="navId('herpes-zoster');return false">zóster</a>, mordedura o araña</li>
+<li><strong>Una sola pierna, sin fiebre ni puerta de entrada,</strong> o con cáncer, yeso, reposo o cirugía: calcular el <a class="xref" href="#calc-wells-tvp" onclick="navId('calc-wells-tvp');return false">Wells</a> y pedir dímero D o eco Doppler antes de decir celulitis. Embarazo o puerperio: eco Doppler directo, sin Wells ni dímero</li>
+  <li>Buscar la entrada: entre los dedos del pie, úlcera, herida</li>
+</ul>
+<div class="cl cl-a"><div class="cl-body"><span class="cl-title">Ojo que sale, no se mueve o ve mal</span>Celulitis orbitaria, también si le duele mover el ojo o no se lo puede abrir para mirarlo. TC de órbita y senos con contraste, oftalmología y ORL ya. <span class="drug">Ceftriaxona</span> <span class="dose">2 g IV c/12 h</span> + <span class="drug">Metronidazol</span> <span class="dose">500 mg IV c/8 h</span>, y vancomicina con riesgo de SAMR. Controlar la visión varias veces por día.</div></div>
+</div></div>
+</div>
+<div id="cis-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Gravedad</th><th>Quién</th><th>Qué</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name"><strong>Leve</strong></td><td>Sin síntomas generales ni enfermedad de base que se descompense</td><td>Casa. <span class="drug">Cefalexina</span> <span class="dose">500 mg–1 g c/6 h</span> o <span class="drug">Cefadroxilo</span> <span class="dose">500 mg–1 g c/12 h</span>. Alergia: <span class="drug">Clindamicina</span> <span class="dose">300 mg c/6–8 h</span></td></tr>
+<tr><td class="tbl-name"><strong>Moderada</strong></td><td>Fiebre, taquicardia o necesita vía IV</td><td>Internar. <span class="drug">Cefazolina</span> <span class="dose">1–2 g IV c/8 h</span>. Con riesgo de gramnegativos, <span class="drug">Ceftriaxona</span> <span class="dose">1–2 g/día</span></td></tr>
+<tr><td class="tbl-name"><strong>Grave</strong></td><td>Hipotensión, inmunosupresión o progresión rápida</td><td><strong>Que lo vea cirugía ya,</strong> para descartar fascitis. Terapia intensiva. <span class="drug">Vancomicina</span> <span class="dose">15–20 mg/kg c/8–12 h</span> + <span class="drug">Piperacilina-tazobactam</span> <span class="dose">4,5 g c/6–8 h</span> + <span class="drug">Clindamicina</span> <span class="dose">600 mg IV c/6–8 h</span></td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li><strong>Internar</strong> si no mejora con el oral a las 48–72 h (buscar absceso, fascitis u otro diagnóstico y pasar a IV con vancomicina), o con diabetes descompensada. En la casa, sumar cobertura de SAMR si hay riesgo o absceso: <span class="drug">TMP-SMX</span> <span class="dose">160/800 mg c/12 h</span>, <span class="drug">Doxiciclina</span> o <span class="drug">Minociclina</span> <span class="dose">100 mg c/12 h</span>; internado, <span class="drug">Vancomicina</span></li>
+  <li><strong>Cara o párpado, aunque el ojo esté bien:</strong> internar con <span class="drug">Ceftriaxona</span> <span class="dose">1–2 g/día IV</span>. En la casa solo si está sin fiebre, ve y mueve bien el ojo y vuelve en 24 h: <span class="drug">Amoxicilina-clavulánico</span> <span class="dose">875/125 mg c/12 h</span></li>
+<li><strong>5 a 7 días.</strong> Más solo si no mejora</li>
+  <li>Marcar el borde con la hora, elevar el miembro y <strong>controlar a las 48–72 h</strong>. El rojo puede crecer un poco el primer día aunque ande bien</li>
+  <li>Se repite 2 a 4 veces por año: tratar los hongos del pie y el linfedema, y evaluar profilaxis con penicilina</li>
+</ul>
+</div></div>
+</div>
+<div id="cis-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Drenar</div><div class="step-body">Es el tratamiento. En el absceso simple de una persona sana, alcanza.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Antibiótico, solo si</div><div class="step-body">Celulitis alrededor, fiebre, cara, varias lesiones, edad avanzada, diabetes, inmunosupresión: <span class="drug">TMP-SMX</span> <span class="dose">160/800 mg c/12 h × 5–7 días</span>. Alternativa: <span class="drug">Doxiciclina</span> o <span class="drug">Minociclina</span> <span class="dose">100 mg c/12 h</span>.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Cultivar</div><div class="step-body">Si recurre, está inmunosuprimido o es grave.</div></div></div>
+</div>
+<ul class="bullets">
+  <li>Forúnculo chico: calor húmedo y jabón</li>
+  <li>Recurrentes: <span class="drug">Mupirocina</span> nasal 5 días y baño con clorhexidina, toda la casa</li>
+  <li><strong>Impétigo</strong> localizado: ácido fusídico c/8 h o mupirocina × 5 días; extenso: cefalexina</li>
+  <li>Mordedura: <a class="xref" href="#mordeduras" onclick="navId('mordeduras');return false">otro esquema</a>. Zona anal: puede ser un absceso profundo o un Fournier, que lo vea cirugía</li>
+</ul>
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Fascitis necrotizante</span>Cirugía + <span class="drug">Vancomicina</span> + <span class="drug">Piperacilina-tazobactam</span> + <span class="drug">Clindamicina</span>. Con shock: <a class="xref" href="#sepsis" onclick="navId('sepsis');return false">Sepsis</a>.</div></div>
+</div></div>
+</div>
+<div id="cis-3" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="cl cl-a"><div class="cl-body"><span class="cl-title">Mirá los dos pies de todo diabético con fiebre o glucemia alta</span>La mitad no siente dolor y no lo cuenta.</div></div>
+<div class="algo">
+  <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">¿Está infectada?</div><div class="step-body">Dos o más: hinchazón, enrojecimiento de más de medio centímetro, dolor, calor, pus. Sin eso, es una úlcera sin infección: <strong>no lleva antibiótico</strong>.</div></div></div>
+  <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">¿Llega al hueso?</div><div class="step-body">Radiografía y estilete estéril: si toca hueso, tratalo como osteomielitis. Cultivo de tejido profundo, no hisopado.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">¿Le llega sangre?</div><div class="step-body">Pulsos y Doppler. Sin pulso o con piel negra: cirugía vascular hoy.</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Antibiótico</div><div class="step-body"><strong>Leve,</strong> menos de 2 cm: <span class="drug">Cefalexina</span> <span class="dose">500 mg–1 g c/6 h</span> o <span class="drug">Amoxicilina-clavulánico</span> <span class="dose">875/125 mg c/8–12 h</span>, 1–2 semanas. <strong>Moderada</strong> (más extensa o profunda), internada: <span class="drug">Ampicilina-sulbactam</span> <span class="dose">3 g IV c/6 h</span>; sin criterio de internación, amoxicilina-clavulánico 875/125 mg c/8 h y control en 48 h. <strong>Grave,</strong> con respuesta sistémica: <span class="drug">Piperacilina-tazobactam</span> <span class="dose">4,5 g IV c/6 h</span> + <span class="drug">Vancomicina</span>.</div></div></div>
+  <div class="step"><div class="step-n crit">5</div><div class="step-c"><div class="step-title">Internar</div><div class="step-body">Moderada con isquemia o mal control, grave, absceso, gangrena, o si no puede dejar de apoyar.</div></div></div>
+</div>
+</div></div>
+</div>
+<div id="cis-4" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">¿Es alérgico de verdad? Regla PEN-FAST</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Pregunta</th><th>Puntos</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">La reacción fue hace 5 años o menos</td><td>2</td></tr>
+<tr><td class="tbl-name">Fue anafilaxia, angioedema o una reacción cutánea grave</td><td>2</td></tr>
+<tr><td class="tbl-name">Necesitó tratamiento</td><td>1</td></tr>
+</tbody></table></div>
+<ul class="bullets">
+  <li>Si no se acuerda, contá que sí</li>
+  <li><strong>0 a 2:</strong> riesgo bajo (hasta el 5%). Una cefalosporina es razonable</li>
+  <li><strong>3:</strong> moderado (alrededor del 20%). Evitar penicilinas</li>
+  <li><strong>4 o 5:</strong> alto (alrededor del 50%). No dar penicilinas</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Qué dar en su lugar</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Cuadro</th><th>Con anafilaxia, angioedema o broncoespasmo por penicilina</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Leve</td><td><span class="drug">Clindamicina</span> <span class="dose">300 mg VO c/6–8 h</span>. No amoxicilina, cefalexina ni cefadroxilo</td></tr>
+<tr><td class="tbl-name">Internado</td><td><span class="drug">Cefazolina</span> <span class="dose">1–2 g IV c/8 h</span>: su estructura es distinta y pocos son alérgicos a las dos (0,7%; 3% si la alergia está confirmada). O <span class="drug">vancomicina</span> IV</td></tr>
+<tr><td class="tbl-name">Grave</td><td><span class="drug">Meropenem</span> <span class="dose">1 g IV c/8 h</span> en lugar de la piperacilina-tazobactam</td></tr>
+<tr><td class="tbl-name">Pie diabético moderado</td><td><span class="drug">Ceftriaxona</span> <span class="dose">1–2 g/día IV</span> + <span class="drug">metronidazol</span> <span class="dose">500 mg IV c/8 h</span></td></tr>
+<tr><td class="tbl-name">Stevens-Johnson, necrólisis o DRESS previos</td><td>Ningún betalactámico: con infectología</td></tr>
+</tbody></table></div>
+</div></div>
+</div>
+<p class="src-line">Fuentes: De Vedia et al., SADI y otras seis sociedades, 2025 (piel y partes blandas), Medicina (B Aires) 2025;85 Supl III:14 · Senneville et al., IWGDF/IDSA 2023 (pie diabético infectado), Clin Infect Dis 2023, doi 10.1093/cid/ciad527 · Trubiano et al., PEN-FAST, JAMA Intern Med 2020;180:745 · NICE NG158 (tromboembolismo venoso) · Community Eye Health J 2018;31:64 (celulitis orbitaria) · Stevens et al., IDSA 2014 (piel y partes blandas), Clin Infect Dis 2014;59:e10 · Yadalla et al., celulitis orbitaria bacteriana (revisión), Indian J Ophthalmol 2023;71:2687 · Sousa-Pinto et al., alergia a penicilina y a cefazolina (metaanálisis), JAMA Surg 2021;156:e210021. Reescrito en diciembre de 2026.</p>

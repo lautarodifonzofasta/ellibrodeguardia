@@ -123,8 +123,8 @@ test('varios ciclos: cycle numbers advance only on confirmed resumes; passes are
   assert.equal(s.box, '10');
   assert.deepEqual(s.boxPasses, { 1: 1, 3: 1, 4: 1, 5: 1, 6: 1, 12: 1, 10: 1 });
   assert.equal(s.events.at(-1).boxPass, 1);
-  s = shockCycle(rcp, s, 430);                               // 10 → 5 → 6: second pass through 5 and 6
-  assert.deepEqual([s.box, s.boxPasses['5'], s.boxPasses['6'], s.events.at(-1).boxPass], ['6', 2, 2, 2]);
+  s = shockCycle(rcp, s, 430);                               // 2 shocks already given: 10 → 7 → 8, where the antiarrhythmic is
+  assert.deepEqual([s.box, s.boxPasses['5'], s.boxPasses['7'], s.boxPasses['8'], s.events.at(-1).boxPass], ['8', 1, 1, 1, 1]);
 });
 
 test('resuming without a shock returns to the same pass of the Box (the algorithm does not advance)', () => {

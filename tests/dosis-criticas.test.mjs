@@ -15,22 +15,22 @@ const droga = (cat, n) => {
 
 // [módulo, lo que no puede volver, lo que tiene que decir]
 const MODULOS = [
-  ['anafilaxia', /Shock: Adrenalina 0,1 mg IV|c\/5–15 min/, /Repetir a los 5 min.*1 mg en 100 ml de SF 0,9%, empezar a 0,5–1 ml\/kg\/h por bomba \(70 kg: 35–70 ml\/h; con hipotensión o hipoxemia, 70\).*Bolo IV de 1 mg: solo en paro\. Con pulso, nunca 1 mg/],
-  ['shock', /0,1 mg diluido lento|cada 5–15 min/, /Repetir a los 5 min.*1 mg en 100 ml de SF 0,9%, empezar a 0,5–1 ml\/kg\/h por bomba \(70 kg: 35–70 ml\/h; con hipotensión o hipoxemia, 70\).*Bolo IV de 1 mg: solo en paro\. Con pulso, nunca 1 mg/],
-  ['agitacion', /c\/30 min hasta sedación|2–5 mg IV\b(?! en)(?=.{0,40}Combinación)|2,5–5 mg IM \(evitar|10–20 mg IV/, /Adulto mayor o frágil.*0,5–1 mg IM.*repetir recién a la hora.*en el adulto mayor, máx 5 mg\/día/],
+  ['anafilaxia', /Shock: Adrenalina 0,1 mg IV|c\/5–15 min/, /Repetir a los 5 min.*1 ampolla \(1 mg\) en 100 ml de SF, por bomba: 0,5–1 ml\/kg\/h \(70 kg: 35–70 ml\/h\).*Empezar con 1 ml\/kg\/h \(70 kg: 70 ml\/h\) si está hipotenso o desatura.*1 mg por vena es solo para el paro/],
+  ['shock', /0,1 mg diluido lento|cada 5–15 min/, /repetir a los 5 min.*Sin respuesta a dos dosis: más volumen e infusión de adrenalina por bomba.*El bolo de 0,1 mg por vena, no/],
+  ['agitacion', /c\/30 min hasta sedación|2–5 mg IV\b(?! en)(?=.{0,40}Combinación)|2,5–5 mg IM \(evitar|10–20 mg IV/, /0,5–1 mg IM, repetir a las 2–4 h \(máx 10 mg por día; en el mayor, 5\)[^]*Haloperidol\s*A la hora\s*20 mg por día\s*0,5–1 mg\. Máximo 5 mg por día/],
   ['crisis-hta', /0,3–10 mcg\/kg\/min|déficit focal ?PAS <140/, /PAS 130–140, sin bajar de 130 \(si pasa de 220, primero a 160–180\).*Tope 10, y a esa velocidad no más de 10 min/],
   ['ic-aguda', /5 mcg\/kg\/min si crisis HTA \+ EPA \(proteger de luz\) </, /Más de 2 acumula cianuro/],
   ['tep', /100 mg IV en 2h/, /10 mg en bolo en 1–2 min \+ 90 mg en 2 h.*1,5 mg\/kg.*En paro: 50 mg en bolo/],
   ['dolor-toracico', /0,75 mg\/kg c\/12h\) (?!\.)|ajustar en insuf\. renal|3 meses \(reduce recurrencia 50%\) Reposo|12–15 UI\/kg\/h|en 30 min \+/, /en 30 min \(máx 50 mg\) \+ 0,5 mg\/kg en 60 min \(máx 35 mg\).*máx 100 mg cada una \(≥75 años: 75 mg\).*12 UI\/kg\/h \(máx 1\.000 UI\/h\).*Colchicina 0,5 mg c\/12h.*0,5 mg por día.*claritromicina/],
   ['arritmias', /0,05 mg\/kg IV \+ Fentanilo/, /Si está despierto, sedar sin demorar la descarga.*0,5–1 mg IV en 2 min, sin opioide.*Con shock o coma: sin midazolam, descargar ya[^]*Solo si es regular: Amiodarona 150 mg[^]*FA con WPW\. No dar amiodarona[^]*no cede sola: TV polimorfa\. Desfibrilar, no sincronizar/],
-  ['alt-sensorio', /con precaución, solo si BDZ puras/, /Flumazenil: no darlo a ciegas/],
+  ['alt-sensorio', /con precaución, solo si BDZ puras/, /Flumazenil: no en un coma sin causa/],
   ['intoxicaciones', /2–4 mg IV c\/5–10 min|VitK 10 mg IV\./, /2 mg IV y duplicar cada 5 min.*sin máximo/],
   ['acv', /Vitamina K 10 mg IV \+|PAS <140|Andexanet/, /PAS 130–140 mmHg, sin bajar de 130.*10 mg IV lento, máx 1 mg\/min.*CCP 4F 50 UI\/kg IV para los anti-Xa.*Idarucizumab 5 g IV/],
   ['colangitis', /Vitamina K 10 mg IV lento antes/, /10 mg IV lento, máx 1 mg\/min/],
   ['hemorragia-digestiva', /2–3 h \(máx 50 mg\)|\(reversión parcial\) (?!, también)AAS|5–10 mg IV lento \+/, /1 mg por cada 100 UI de las últimas 2–3 h, IV en 10 min, máx 50 mg por dosis.*1 mg por mg.*IV en 10 min, máx 50 mg por dosis/],
-  ['tvp', /1 mg\/kg SC c\/12ho? Rivaroxabán/, /con ClCr <30, 1 mg\/kg una vez por día/],
+  ['tvp', /1 mg\/kg SC c\/12ho? Rivaroxabán/, /Enoxaparina\s*1 mg\/kg SC c\/12 h\s*Clearance <30: una vez por día/],
   ['pcr', /Atropina 2–4 mg IV/, /Atropina 2 mg IV, duplicar c\/5 min/],
-  ['higado-descompensado', /20–40 g\/día · UCI ?$/, /No empezar con hipoxemia, disnea o sobrecarga de líquidos/],
+  ['higado-descompensado', /20–40 g\/día · UCI ?$/, /Terlipresina 1 mg IV c\/4–6 h.*No empezar con SpO₂ menor de 90%, disnea, sobrecarga de líquidos.*hubo muertes por falla respiratoria/],
   ['disnea', /inicio 45–60 seg\) ?O Rocuronio/, /No con hiperkalemia, miopatía o antecedente de hipertermia maligna/],
   ['convulsiones', /1–12 mg\/kg\/h/, /1–4 mg\/kg\/h\. Más, solo por horas/],
   ['neutropenia-febril', /Cefepime 2 g IV c\/8h ?Inestable/, /Cefepime 2 g IV c\/8h \(ClCr 30–50: c\/12h; 11–29: c\/24h/],
@@ -59,7 +59,7 @@ test('ketorolac: siempre con sus límites y la fuente de ANMAT', () => {
       assert.match(html, /ANMAT, prospecto único de ketorolac, Disposición 388\/1993/, f);
     }
   }
-  assert.equal(n, 11);
+  assert.equal(n, 10);
 });
 
 const DROGAS = [

@@ -1,97 +1,100 @@
-
-<div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">Shock = hipoperfusión tisular. PAM &lt;65 o lactato &gt;2 = tratar AHORA aunque la PA sea normal.</span></div></div>
-
+<div class="cl cl-r"><div class="cl-body"><span class="cl-title">Shock es mala perfusión, no presión baja</span>Piel fría o moteada, relleno capilar de más de 3 segundos, confusión, poca orina o lactato mayor de 2: se trata ya, aunque la presión sea normal.</div></div>
 <div class="tabs">
-  <div class="tab on" data-tab-grp="shk" onclick="switchTab(this,'shk','shk-dx')">🔍 Clasificación</div>
-  <div class="tab" data-tab-grp="shk" onclick="switchTab(this,'shk','shk-tto')">💊 Tratamiento</div>
+  <div class="tab on" data-tab-grp="sck" onclick="switchTab(this,'sck','sck-0')">Primeros 10 minutos</div>
+  <div class="tab" data-tab-grp="sck" onclick="switchTab(this,'sck','sck-1')">Qué tipo es</div>
+  <div class="tab" data-tab-grp="sck" onclick="switchTab(this,'sck','sck-2')">Drogas</div>
+  <div class="tab" data-tab-grp="sck" onclick="switchTab(this,'sck','sck-3')">Por causa</div>
 </div>
-
-<div id="shk-dx" class="tab-pane on">
-  <div class="card"><div class="card-body">
-    <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Tipo</th><th>Mecanismo</th><th>Presentación clínica</th><th>Clave diagnóstica</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag t-r">Hipovolémico</span></td><td>Pérdida de volumen intravascular</td><td>Taquicardia, piel fría, mucosas secas, venas planas, hemorragia visible o no</td><td>Historia + respuesta a volumen. Hto en descenso.</td></tr>
-        <tr><td><span class="tag t-r">Distributivo (séptico)</span></td><td>Vasodilatación periférica masiva</td><td>Piel caliente-rosada inicialmente, fiebre, foco infeccioso, lactato ↑</td><td>Hemocultivos + lactato. Ver módulo sepsis.</td></tr>
-        <tr><td><span class="tag t-r">Cardiogénico</span></td><td>Fallo de bomba</td><td>Piel fría, disnea, crepitantes, IY, antec. cardíaco</td><td>ECG + eco + troponina + BNP</td></tr>
-        <tr><td><span class="tag t-a">Obstructivo</span></td><td>Obstrucción mecánica al flujo</td><td>Variable: IY + taquicardia + hipotensión sin respuesta a volumen</td><td>TEP masivo · Taponamiento · Neumotórax a tensión</td></tr>
-        <tr><td><span class="tag t-b">Anafiláctico</span></td><td>Histamina + vasodilatación masiva</td><td>Urticaria, edema, broncoespasmo, exposición alérgeno reciente</td><td>Clínico. Respuesta a adrenalina.</td></tr>
-        <tr><td><span class="tag t-b">Neurogénico</span></td><td>Pérdida tono simpático</td><td>Bradicardia + hipotensión + lesión medular cervical o torácica alta</td><td>Contexto + bradicardia (a diferencia del resto)</td></tr>
-      </tbody>
-    </table></div>
-    <div class="sec-hd mt-12"><div class="sec-hd-lbl">Claves de diferenciación rápida en guardia</div><div class="sec-hd-line"></div></div>
-    <ul class="bullets">
-      <li><strong>IY + hipotensión + ruidos apagados → Taponamiento</strong> (tríada de Beck) · pulso paradójico</li>
-      <li><strong>IY + MV abolido unilateral → Neumotórax a tensión</strong> → descompresión inmediata sin esperar Rx</li>
-      <li><strong>IY + fallo derecho agudo + hipoxemia → TEP masivo</strong></li>
-      <li><strong>Sin IY + taquicardia + sangrado → Hipovolémico hemorrágico</strong></li>
-      <li><strong>Piel caliente + fiebre → Distributivo (séptico)</strong></li>
-    </ul>
-  </div></div>
+<div id="sck-0" class="tab-pane on">
+<div class="card"><div class="card-body">
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Monitor, oxígeno y dos vías gruesas</div><div class="step-body">Oxígeno si satura menos de 94% (88–92% en EPOC). Sin vena en dos intentos, intraósea. ECG de 12 derivaciones.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Descartar las cuatro que matan en minutos</div><div class="step-body">Neumotórax a tensión, taponamiento, hemorragia y anafilaxia. Se tratan antes de cualquier estudio: están en Por causa.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Ecografía, si la tenés</div><div class="step-body">Corazón: ¿derrame?, ¿contrae?, ¿ventrículo derecho grande? Vena cava. Pulmón: ¿desliza?, ¿líneas B? Abdomen: ¿líquido libre?, ¿aorta?</div></div></div>
+  <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">Volumen de a poco, mirando</div><div class="step-body"><span class="drug">Ringer lactato</span> <span class="dose">250–500 ml</span> en 10–15 min y volver a mirar presión, relleno capilar y pulmones.<br>Sepsis: 30 ml/kg en las primeras 3 h. <strong>Si puede ser dengue:</strong> 20 ml/kg en 15–30 min y mirar el hematocrito; 10 ml/kg en la embarazada, desde los 65 años o con falla cardíaca o renal (<a class="xref" href="#dengue" onclick="navId('dengue');return false">ver</a>). <strong>Si puede ser hantavirus</strong> (fiebre, plaquetas bajas, campo o roedores en las últimas 6 semanas): poco volumen, noradrenalina primero y llamar temprano a un centro con ECMO (<a class="xref" href="#hantavirus" onclick="navId('hantavirus');return false">ver</a>). Corazón que no contrae: nada, o <span class="dose">250 ml</span> si no hay congestión. Hemorragia: sangre, no suero.</div></div></div>
+  <div class="step"><div class="step-n crit">5</div><div class="step-c"><div class="step-title">Vasopresor temprano</div><div class="step-body">PAM de menos de 65: <span class="drug">noradrenalina</span> por una vena gruesa del antebrazo mientras se pone la central. No espera a que termine el volumen.<br><strong>Si sangra:</strong> primero sangre y parar el sangrado; la noradrenalina es un puente si con eso no llega a PAS 80–90, y no reemplaza a la sangre.</div></div></div>
+  <div class="step"><div class="step-n">6</div><div class="step-c"><div class="step-title">Laboratorio</div><div class="step-body">Lactato, gases, hemograma, ionograma, función renal y hepática, coagulación, glucemia y troponina. β-hCG si puede estar embarazada. Grupo y factor si sangra. Hemocultivos si puede haber infección.</div></div></div>
 </div>
-
-<div id="shk-tto" class="tab-pane">
-  <div class="tabs" style="margin-bottom:14px">
-    <div class="tab on" data-tab-grp="shk2" onclick="switchTab(this,'shk2','shk-hipo')">Hipovolémico</div>
-    <div class="tab" data-tab-grp="shk2" onclick="switchTab(this,'shk2','shk-anaf')">Anafiláctico</div>
-    <div class="tab" data-tab-grp="shk2" onclick="switchTab(this,'shk2','shk-tens')">Neumotórax tensión</div>
-  </div>
-  <div id="shk-hipo" class="tab-pane on">
-    <div class="card"><div class="card-body">
-      <div class="algo">
-        <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Controlar el sangrado (si hemorrágico)</div><div class="step-body">Compresión directa · Torniquete si extremidad · Cirugía de control de daño si cavitario</div></div></div>
-        <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Reposición de volumen</div><div class="step-body">
-          <span class="drug">Ringer lactato</span> o <span class="drug">SF 0,9%</span> <span class="dose">1L IV rápido</span> → evaluar respuesta → repetir (no hemorrágico)<br>
-          Hemorrágico: cristaloide mínimo y hemoderivados precoces (ver módulo Politrauma)<br>
-          Hemorrágico severo: <span class="drug">Glóbulos rojos</span> + <span class="drug">PFC</span> en relación 1:1 (si disponible)<br>
-          Objetivo: PAM ≥65 mmHg · Diuresis ≥0,5 ml/kg/h · Lactato en descenso
-        </div></div></div>
-        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Vasopresores si no responde a volumen</div><div class="step-body">
-          <span class="drug">Noradrenalina</span> <span class="dose">0,1–1 mcg/kg/min IV</span> (de elección)<br>
-          En hemorrágico: no reemplaza al volumen/sangre, es puente
-        </div></div></div>
-      </div>
-    </div></div>
-  </div>
-  <div id="shk-anaf" class="tab-pane">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">Anafilaxia — Adrenalina IM INMEDIATA, no demorar por ningún motivo</span></div></div>
-    <div class="card"><div class="card-body">
-      <div class="algo">
-        <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Adrenalina IM — primera línea SIEMPRE</div><div class="step-body">
-          <span class="drug">Adrenalina 1:1000</span> <span class="dose">0,3–0,5 mg IM en cara lateral del muslo</span><br>
-          Repetir a los 5 min si no mejora<br>
-          Si el shock no cede con 2 dosis IM: <span class="drug">Adrenalina en infusión</span> <span class="dose">1 mg en 100 ml de SF 0,9%, empezar a 0,5–1 ml/kg/h por bomba</span> (70 kg: 35–70 ml/h; con hipotensión o hipoxemia, 70) y ajustar según respuesta, con monitor y terapia intensiva. Mientras se arma, seguir con la IM c/5 min<br>
-          <strong>Bolo IV de 1 mg: solo en paro. Con pulso, nunca 1 mg:</strong> el bolo chico (10–20 mcg) es solo para quien titula vasopresores todos los días
-        </div></div></div>
-        <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Posición + O₂ + volumen</div><div class="step-body">
-          Decúbito supino con piernas elevadas (excepto disnea)<br>
-          O₂ alto flujo · <span class="drug">SF 0,9%</span> <span class="dose">1–2L IV rápido</span>
-        </div></div></div>
-        <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Antihistamínico + corticoide (adyuvantes, NO de primera línea)</div><div class="step-body">
-          <span class="drug">Difenhidramina</span> <span class="dose">50 mg IV</span> (anti-H1)<br>
-          <span class="drug">Ranitidina</span> o <span class="drug">Famotidina</span> IV (anti-H2, suma efecto)<br>
-          <span class="drug">Metilprednisolona</span> <span class="dose">125 mg IV</span> (adyuvante; no está demostrado que prevenga la reacción bifásica)<br>
-          Broncoespasmo: <span class="drug">Salbutamol</span> nebulizado
-        </div></div></div>
-      </div>
-    </div></div>
-  </div>
-  <div id="shk-tens" class="tab-pane">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">Neumotórax a tensión = emergencia con minutos de margen — descompresión SIN ESPERAR Rx</span></div></div>
-    <div class="card"><div class="card-body">
-      <div class="cl cl-b"><div class="cl-ico">ℹ️</div><div class="cl-body"><span class="cl-title">Diagnóstico clínico</span>Disnea severa súbita + MV abolido unilateral + timpanismo + desviación traqueal contralateral + IY + hipotensión. POCUS: ausencia de deslizamiento pleural.</div></div>
-      <div class="algo mt-8">
-        <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Descompresión con aguja — INMEDIATA</div><div class="step-body">
-          4°–5° espacio intercostal, por delante de la línea axilar media (alternativa: 2° EIC línea medioclavicular)<br>
-          Catéter sobre aguja 14G de 8 cm, por el borde superior de la costilla<br>
-          Salida de aire = diagnóstico confirmado
-        </div></div></div>
-        <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Drenaje pleural definitivo</div><div class="step-body">
-          Tubo de tórax 5° EIC línea axilar media tras estabilización<br>
-          Tamaño: 28–32 Fr para adulto
-        </div></div></div>
-      </div>
-    </div></div>
-  </div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">A qué apuntar</div><div class="sec-hd-line"></div></div>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Qué</th><th>Meta</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">PAM</td><td>65 (en el séptico, 60–65 desde los 65 años). Con sangrado sin controlar, PAS 80–90, <strong>salvo golpe en la cabeza o lesión medular</strong>. Con TEC grave, PAM 80 o más</td></tr>
+<tr><td class="tbl-name">Relleno capilar</td><td>3 segundos o menos</td></tr>
+<tr><td class="tbl-name">Lactato</td><td>Que baje en cada control, cada 2 h</td></tr>
+<tr><td class="tbl-name">Orina</td><td>0,5 ml/kg por hora o más</td></tr>
+</tbody></table></div>
+</div></div>
 </div>
-<p class="src-line">Fuente de la adrenalina en la anafilaxia: Resuscitation Council UK, 2021, y European Resuscitation Council, 2025. Revisión: 2026-12.</p>
+<div id="sck-1" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Tipo</th><th>Piel y cuello</th><th>Ecografía</th><th>Ya</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Hipovo&shy;lémico</td><td>Fría. Yugulares planas</td><td>Cava chica, corazón chico que contrae bien</td><td>Volumen. Si sangra, sangre y parar el sangrado</td></tr>
+<tr><td class="tbl-name">Séptico</td><td>Caliente al principio, después moteada</td><td>Contrae mucho</td><td>Anti&shy;biótico en la primera hora. <a class="xref" href="#sepsis" onclick="navId('sepsis');return false">Sepsis</a></td></tr>
+<tr><td class="tbl-name">Anafi&shy;láctico</td><td>Roncha, edema, bronco&shy;espasmo. Puede no haber piel</td><td>Cava chica</td><td>Adrenalina IM. <a class="xref" href="#anafilaxia" onclick="navId('anafilaxia');return false">Anafilaxia</a></td></tr>
+<tr><td class="tbl-name">Cardio&shy;génico</td><td>Fría y sudada. Yugulares llenas, crepi&shy;tantes</td><td>Contrae mal, líneas B</td><td>ECG, noradrena&shy;lina, hemo&shy;dinamia. <a class="xref" href="#ic-aguda" onclick="navId('ic-aguda');return false">IC aguda</a></td></tr>
+<tr><td class="tbl-name">Obstruc&shy;tivo</td><td>Fría. Yugulares llenas, pulmones limpios</td><td>Derrame, ven&shy;trículo derecho grande o pleura que no desliza</td><td>Drenar, descom&shy;primir o trombo&shy;lizar. <a class="xref" href="#tep" onclick="navId('tep');return false">TEP</a></td></tr>
+<tr><td class="tbl-name">Neuro&shy;génico</td><td>Caliente y seca. Bradi&shy;cardia</td><td>Normal</td><td>Es de descarte: primero buscar sangre. Volumen, noradrena&shy;lina, atropina</td></tr>
+</tbody></table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Lo que confunde</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><strong>Sin taquicardia</strong> también puede ser shock: betabloqueante, marcapasos, sangrado abdominal, lesión medular.</li>
+  <li><strong>El joven aguanta la presión</strong> hasta que se cae de golpe. El relleno capilar y el lactato avisan antes.</li>
+  <li><strong>No cierra o no responde a dos vasopresores:</strong> crisis suprarrenal (<span class="drug">hidrocortisona</span> <span class="dose">100 mg IV</span>), intoxicación por betabloqueante o bloqueante cálcico, <a class="xref" href="#embarazo-ectopico" onclick="navId('embarazo-ectopico');return false">ectópico</a>, <a class="xref" href="#aneurisma-aorta" onclick="navId('aneurisma-aorta');return false">aorta</a>, <a class="xref" href="#tiroides" onclick="navId('tiroides');return false">tiroides</a>.</li>
+</ul>
+</div></div>
+</div>
+<div id="sck-2" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Droga</th><th>Dosis</th><th>Cuándo</th></tr></thead>
+<tbody>
+<tr><td class="tbl-name">Noradrenalina</td><td><span class="dose">0,05–1 mcg/kg/min</span></td><td>La primera en casi todos. Empezar con 0,05–0,1 y ajustar cada 5 min</td></tr>
+<tr><td class="tbl-name">Vasopresina</td><td><span class="dose">0,03 UI/min</span>, fija</td><td>Se suma si la noradrena&shy;lina pasa de 0,25 mcg/kg/min. No se titula</td></tr>
+<tr><td class="tbl-name">Adrenalina</td><td><span class="dose">0,05–0,5 mcg/kg/min</span></td><td>Anafilaxia que no cede, o tercera droga</td></tr>
+<tr><td class="tbl-name">Dobutamina</td><td><span class="dose">2–20 mcg/kg/min</span></td><td>Corazón que no contrae. Con PAS de menos de 90, junto con noradrena&shy;lina</td></tr>
+<tr><td class="tbl-name">Hidrocortisona</td><td><span class="dose">200 mg/día IV</span> (50 mg c/6 h)</td><td>Shock séptico con noradrena&shy;lina de 0,25 mcg/kg/min o más por 4 h</td></tr>
+</tbody></table></div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Por una vena periférica</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Solo mientras se consigue la central: catéter grueso, en el antebrazo o más arriba, nunca en la mano, y mirar el sitio cada hora.</li>
+  <li>Si se extravasa: <strong>pasar la noradrenalina ya a otra vena o intraósea,</strong> sin dejarlo sin droga. En la vena dañada, aspirar por el mismo catéter antes de sacarlo, y fentolamina <span class="dose">5–10 mg</span> en 10 ml de SF alrededor, si hay.</li>
+  <li><strong>Dopamina:</strong> más arritmias que noradrenalina. No es la primera.</li>
+</ul>
+</div></div>
+</div>
+<div id="sck-3" class="tab-pane">
+<div class="card"><div class="card-body">
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Neumotórax a tensión</div><div class="sec-hd-line"></div></div>
+<div class="algo">
+  <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">No esperar la radiografía</div><div class="step-body">Falta de aire de golpe, presión que se cae, un lado sin ruidos y yugulares llenas. En la ecografía, la pleura no desliza.</div></div></div>
+  <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Aguja</div><div class="step-body">Catéter 14G de 8 cm en el 4.º–5.º espacio intercostal, por delante de la línea axilar media, por el borde superior de la costilla. Alternativa: 2.º espacio, línea medioclavicular. Si no mejora, el catéter puede no haber llegado: abrir con el dedo.</div></div></div>
+  <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Tubo de tórax</div><div class="step-body">5.º espacio, línea axilar media, 28–32 Fr.</div></div></div>
+</div>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Anafilaxia</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><span class="drug">Adrenalina</span> <span class="dose">0,5 mg IM</span> en el muslo, y repetir a los 5 min si no mejoró. Acostado, sin pararse.</li>
+  <li><strong>Sin respuesta a dos dosis:</strong> más volumen e infusión de adrenalina por bomba. La receta está en <a class="xref" href="#anafilaxia" onclick="navId('anafilaxia');return false">Anafilaxia</a>.</li>
+  <li>El bolo de 0,1 mg por vena, no, y menos el de 1 mg: con pulso puede dar una arritmia ventricular.</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Hemorragia</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>Parar el sangrado: compresión, torniquete, faja pélvica, quirófano o hemodinamia.</li>
+  <li>Sangre temprano: glóbulos, plasma y plaquetas 1:1:1. Suero, lo mínimo.</li>
+  <li><span class="drug">Ácido tranexámico</span> <span class="dose">1 g IV en 10 min</span> y <span class="dose">1 g en 8 h</span>, dentro de las 3 h del trauma.</li>
+  <li>Calcio: medir el iónico; con más de 4 unidades, darlo sin esperar el resultado. <a class="xref" href="#calcio" onclick="navId('calcio');return false">Calcio</a> · <a class="xref" href="#politrauma" onclick="navId('politrauma');return false">Politrauma</a></li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Taponamiento</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li><span class="drug">Ringer lactato</span> <span class="dose">250–500 ml</span> de puente. Evitar intubar: la presión positiva puede pararlo.</li>
+  <li>Drenar guiado por ecografía. Si es por trauma o disección, cirugía.</li>
+</ul>
+<div class="sec-hd mt-12"><div class="sec-hd-lbl">Cardiogénico</div><div class="sec-hd-line"></div></div>
+<ul class="bullets">
+  <li>ECG en 10 min y hemodinamia. <span class="drug">Noradrenalina</span> primero, <span class="drug">dobutamina</span> si no alcanza. Sin betabloqueantes. <a class="xref" href="#dolor-toracico" onclick="navId('dolor-toracico');return false">Dolor torácico</a></li>
+</ul>
+</div></div>
+</div>
+<p class="src-line">Fuentes: Resuscitation Council UK 2021 (anafilaxia), Resuscitation 2021;163:86 · Prescott et al., Surviving Sepsis Campaign 2026, Crit Care Med 2026 (doi 10.1097/CCM.0000000000007075) · Rossaint et al., guía europea de sangrado en trauma, Crit Care 2023;27:80 · OPS/OMS, guía de hantavirus (mayo de 2026) y alerta epidemiológica (11 de diciembre de 2026) · Ministerio de Salud de Neuquén, Algoritmos de manejo clínico del dengue (2024). Reescrito en diciembre de 2026.</p>

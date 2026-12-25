@@ -1,5 +1,5 @@
 
-<button class="rcp-open-btn" onclick="navId('rcp-asistente')">⏱️ Abrir asistente de RCP</button>
+<button class="rcp-open-btn" onclick="navId('rcp-asistente')">Abrir el asistente de RCP</button>
 <div class="tabs">
   <div class="tab on" data-tab-grp="pcr" onclick="switchTab(this,'pcr','pcr-algo')">⏱️ Algoritmo ALS</div>
   <div class="tab" data-tab-grp="pcr" onclick="switchTab(this,'pcr','pcr-h5t')">5H · 5T</div>
@@ -64,7 +64,7 @@
       </div>
       <div class="pcr-arr"><div class="pcr-arr-line"></div><div class="pcr-arr-head"></div></div>
       <div class="pcr-box pcr-red">
-        <strong style="font-size:14px">⚡ Desfibrilar</strong>
+        <strong>Desfibrilar</strong>
         <div class="pcr-mini">Bifásico: energía recomendada por el fabricante (por ejemplo, dosis inicial de 120–200 J); si se desconoce, la máxima disponible</div>
         <div class="pcr-mini">Monofásico: 360 J</div>
         <div class="pcr-mini">Minimizar pausa pre-descarga</div>
@@ -88,7 +88,7 @@
     </div>
     <div>
       <div class="pcr-box pcr-gray" style="text-align:left">
-        <span style="font-size:11px;font-weight:700;color:var(--text2);display:block;margin-bottom:3px;text-transform:uppercase;letter-spacing:.05em">No desfibrilable</span>
+        <span class="pcr-title">No desfibrilable</span>
         <strong style="color:var(--text)">AESP · Asistolia</strong>
       </div>
       <div class="pcr-arr"><div class="pcr-arr-line"></div><div class="pcr-arr-head"></div></div>
@@ -103,7 +103,7 @@
         <div class="pcr-mini">Tan pronto haya acceso IV o IO</div>
       </div>
       <div class="pcr-arr"><div class="pcr-arr-line"></div><div class="pcr-arr-head"></div></div>
-      <div class="pcr-box pcr-gray" style="text-align:left;font-size:12px">
+      <div class="pcr-box pcr-gray">
         <div style="font-weight:600;color:var(--text);margin-bottom:4px">Buscar 5H · 5T →</div>
         Ver pestaña "5H · 5T" para diagnóstico y tratamiento de cada causa reversible
       </div>
@@ -120,7 +120,7 @@
   <div class="pcr-box pcr-blue" style="text-align:left">
     <span class="pcr-title">Vía aérea</span>
     BVM + O₂ 100% · Cánula orofaríngea · 30:2 sin IOT
-    <div class="pcr-mini">IOT solo cuando no interrumpe compresiones · Si intubado → <strong>10 vent/min</strong> sin sincronizar</div>
+    <div class="pcr-mini">IOT solo cuando no interrumpe compresiones · <strong>Confirmar con la onda de CO₂ y dejarla puesta:</strong> sin onda, el tubo está en el esófago hasta demostrar lo contrario → sacarlo y ventilar con máscara · Con el tubo confirmado, <strong>10 vent/min</strong> sin sincronizar</div>
   </div>
 
   <div class="pcr-sep"></div>
@@ -132,6 +132,13 @@
 
   <div class="pcr-sep"></div>
 
+  <div class="pcr-box pcr-blue" style="text-align:left">
+    <span class="pcr-title">Embarazada, con el útero a la altura del ombligo o más arriba</span>
+    Una persona desplaza el útero a la izquierda con las dos manos, todo el tiempo
+    <div class="pcr-mini">Acceso por arriba del diafragma · mismas descargas y drogas · si pasaba sulfato de magnesio, cortarlo y dar calcio<br>Llamar a obstetricia y neonatología al empezar. Preparar la cesárea ahí mismo desde ese momento: si no volvió el pulso, el bebé sale a los 5 min</div>
+  </div>
+
+  <div class="pcr-sep"></div>
   <div class="pcr-box pcr-green">
     <span class="pcr-title">RCE — Retorno de circulación espontánea</span>
     Pulso palpable · PA ↑ · ETCO₂: un aumento brusco puede indicar ROSC (no hay un valor de corte absoluto)
@@ -292,7 +299,7 @@
         <div class="h5t-txt">Tríada de Beck: hipotensión + IY + ruidos apagados · Eco: líquido + colapso VD</div>
         <div class="h5t-div"></div>
         <div class="h5t-lbl h5t-lbl-g">Tratar con</div>
-        <div class="h5t-txt">Pericardiocentesis subxifoidea · Aguja 18G · 45° hacia hombro izquierdo</div>
+        <div class="h5t-txt">Pericardiocentesis subxifoidea · Aguja 18G · 45° hacia hombro izquierdo<br>En trauma, toracotomía: la aguja suele fallar</div>
       </div>
     </div>
 
@@ -349,3 +356,4 @@
   </div></div>
 </div>
 <p class="src-line">Fuente de la atropina en organofosforados: AHA 2025, circunstancias especiales. Revisión: 2026-12.</p>
+<p class="src-line">Fuentes: AHA 2025, RCP y atención cardiovascular de emergencia, soporte vital avanzado y algoritmo de paro del adulto (perfil validado por el autor en septiembre de 2026) · AHA 2025, circunstancias especiales de la reanimación, Circulation 2025;152(16 Supl 2) · ERC 2025, circunstancias especiales de la reanimación · AHA 2025, soporte vital avanzado del adulto, Circulation 2025;152(16 Supl 2) · Chrimes et al., PUMA 2022 (tubo en esófago no reconocido), Anaesthesia 2022;77:1395. Revisión: 2026-12.</p>

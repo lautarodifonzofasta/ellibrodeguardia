@@ -20,7 +20,7 @@
 // PaO₂ <60 never stays green; and a measured HCO₃ more than 5 mEq/L away from
 // Henderson–Hasselbalch is flagged as a probable typing error or venous sample.
 
-const NIV = 'VNI indicada (PaCO₂ >45 y pH ≤7,35) si persiste pese al tratamiento médico y al O₂ controlado. Repetir gases en 1–2 h.';
+const NIV = 'VNI indicada (PaCO₂ >45 y pH ≤7,35) si persiste pese al tratamiento médico y al O₂ controlado. Repetir gases en 1–2 h. No VNI con vómitos, vía aérea sin proteger, trauma de cara, obstrucción alta o neumotórax sin drenar.';
 const hh = (ph, pco2) => 0.03 * pco2 * 10 ** (ph - 6.1);
 const fmt = n => n.toFixed(0);
 
@@ -98,6 +98,15 @@ export function compute({ ph, pco2, hco3, po2 }) {
     }
   } else if (pco2 < 35 && bicarb < 22) {
     severity = 'amber';
+    // pH on the acid side with the PaCO₂ that Winter predicts: a compensated
+    // metabolic acidosis, not a mixed disorder.
+    const winter = 1.5 * bicarb + 8;
+    if (ph < 7.4 && Math.abs(pco2 - winter) <= 2) {
+      kind = 'compensated-metabolic-acidosis';
+      label = 'Acidosis metabólica compensada';
+      lines.push(`HCO₃${est} ${fmt(bicarb)} mEq/L con la PaCO₂ esperada (Winter: ${winter.toFixed(0)} ± 2). El pH normal no la descarta: pedir siempre lactato, cetonas, función renal y anión GAP.`);
+      return finish();
+    }
     kind = 'mixed';
     label = 'pH normal con PaCO₂ baja';
     lines.push(`HCO₃${est} ${fmt(bicarb)} mEq/L: alcalosis respiratoria crónica compensada (embarazo, hepatopatía) o trastorno mixto (acidosis metabólica + alcalosis respiratoria, como en sepsis o salicilatos). Con clínica de sepsis: lactato y anión GAP.`);
@@ -107,6 +116,9 @@ export function compute({ ph, pco2, hco3, po2 }) {
     label = 'Sin acidosis ni hipercapnia';
     lines.push('Los gases no indican VNI por acidosis. Seguir por clínica.');
   }
+  return finish();
+
+  function finish() {
   if (po2 !== undefined && !(po2 > 0 && po2 <= 700)) {
     lines.push('PaO₂ fuera de rango: revisá el valor.');
   } else if (po2 !== undefined && po2 < 60) {
@@ -117,4 +129,5 @@ export function compute({ ph, pco2, hco3, po2 }) {
     lines.push(`El HCO₃ cargado no coincide con el pH y la PaCO₂ (calculado: ${fmt(hh(ph, pco2))}). Revisá los valores, o si el HCO₃ es de otra muestra (química).`);
   }
   return { severity, label, lines, kind };
+  }
 }

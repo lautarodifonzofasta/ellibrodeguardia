@@ -11,7 +11,7 @@ const definition = JSON.parse(readFileSync(new URL('../../content/calculators/ca
 // in evaluation order.
 const SPEC_GROUPS = [
   ['excluye', [
-    'Anticoagulado o con trastorno de la coagulación',
+    'Toma anticoagulante o antiagregante (salvo aspirina sola), o tiene un trastorno de la coagulación',
     'Convulsión después del trauma',
     'GCS <13 en la evaluación inicial',
     'Déficit neurológico focal agudo',
@@ -40,7 +40,9 @@ const GROUP_OF = new Map(SPEC_GROUPS.flatMap(([g, labels]) => labels.map(l => [l
 
 // Result table from the spec, verbatim ("Rojo/Ámbar/Neutro" → severity).
 const EXPECTED = {
-  excluye: { severity: 'red', label: 'La regla no aplica', detail: 'Decidí la TAC por criterio clínico, no por esta regla. Con convulsión, GCS <13, déficit focal o fractura evidente, TAC indicada; anticoagulado sin otro criterio: considerar TAC dentro de las 8 h (NICE 2023).' },
+  excluye: { severity: 'red', label: 'La regla no aplica', detail: 'Decidí la TAC por criterio clínico, no por esta regla. Con convulsión, GCS <13, déficit focal o fractura evidente: TAC dentro de la hora. Con anticoagulante, antiagregante o trastorno de la coagulación: si perdió el conocimiento o tiene amnesia, TAC dentro de las 8 h del golpe (en 1 h si ya pasaron 8); sin eso, considerarla en el mismo plazo (NICE 2023).' },
+  // Revisión 25/12: an exclusion no longer hides a high-risk criterion marked with it.
+  excluyeAlto: { severity: 'red', label: 'TAC indicada', detail: 'La regla no aplica, pero la TAC está indicada. Con convulsión, GCS <13, déficit focal, lesión penetrante, signos de fractura, GCS <15 a las 2 h o 2 vómitos: TAC dentro de la hora. Si solo tiene la edad, con o sin anticoagulante: dentro de las 8 h del golpe, o en 1 h si ya pasaron 8 (NICE 2023).' },
   pediatrico: { severity: 'amber', label: 'La regla no aplica en menores de 16 años', detail: 'Usá los criterios PECARN para decidir la TAC en pediatría.' },
   alto: { severity: 'red', label: 'TAC indicada: alto riesgo', detail: 'Riesgo de requerir intervención neuroquirúrgica. TAC de cerebro sin contraste.' },
   medio: { severity: 'amber', label: 'TAC indicada: riesgo medio', detail: 'Riesgo de lesión cerebral visible en la TAC. TAC de cerebro sin contraste.' },
@@ -83,7 +85,8 @@ test('every one of the 2^16 combinations shows the first matching group, in spec
     const marked = options.filter((_, i) => mask & (1 << i));
     const score = marked.reduce((sum, o) => sum + o.points, 0);
     const groups = new Set(marked.map(o => GROUP_OF.get(o.label)));
-    const expected = ORDER.find(g => groups.has(g)) ?? 'ninguno';
+    const first = ORDER.find(g => groups.has(g)) ?? 'ninguno';
+    const expected = first === 'excluye' && groups.has('alto') ? 'excluyeAlto' : first;
     assert.deepEqual(interpret(score), EXPECTED[expected], `marked: ${marked.map(o => o.label).join(' | ') || '(nada)'}`);
   }
 });

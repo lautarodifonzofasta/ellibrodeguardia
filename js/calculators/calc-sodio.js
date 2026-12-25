@@ -37,6 +37,7 @@ export function compute({ na, peso, act, riesgo }) {
   const perBolus = riseFor({ na, tbw, ml: BOLUS_ML });
   const r1 = perBolus.toFixed(1).replace('.', ',');
   const lines = [
+    '<strong>Antes, la glucemia.</strong> Si está alta, Na corregido = Na + 2,4 por cada 100 mg/dl por encima de 100. No dar SF 3% si la hiponatremia es por hiperglucemia ni en la seudohiponatremia.',
     `<strong>Agua corporal total:</strong> ${tbw.toFixed(1).replace('.', ',')} L`,
     'Sin síntomas moderadamente graves o graves, el SF 3% no está indicado: tratar la causa (salvo hiponatremia aguda, &lt;48 h, con caída &gt;10 mEq/L: un bolo).',
     `<strong>Síntomas graves</strong> (vómitos, convulsiones, somnolencia profunda o coma): SF 3% 150 ml IV en 20 min; a los 20 min medir el Na mientras pasa el segundo bolo, sin esperar el resultado. Hasta 3 bolos o +5 mEq/L. Si mejora, cortar el 3%.`,

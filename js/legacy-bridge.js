@@ -35,17 +35,16 @@ export function installLegacyBridge() {
 // onclick attribute text to find each one's pane id — unusual, but it's
 // exactly what lets this keep working against unmodified extracted markup.
 function switchTab(btn, grp, pane) {
-  const isActive = btn.classList.contains('on');
+  // Tocar la pestaña que ya está abierta no hace nada: antes la cerraba y
+  // dejaba el módulo en blanco.
+  if (btn.classList.contains('on')) return;
   document.querySelectorAll(`[data-tab-grp="${grp}"]`).forEach(b => {
     b.classList.remove('on');
     const m = b.getAttribute('onclick')?.match(/,'([^']+)'\)$/);
     if (m) { const p = document.getElementById(m[1]); if (p) p.classList.remove('on'); }
   });
-  if (!isActive) {
-    btn.classList.add('on');
-    const el = document.getElementById(pane);
-    if (el) el.classList.add('on');
-  }
+  btn.classList.add('on');
+  document.getElementById(pane)?.classList.add('on');
 }
 
 // Ported verbatim from legacy-index.html:1387-1396 (herpes-zoster module's

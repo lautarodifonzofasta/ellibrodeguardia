@@ -15,7 +15,8 @@
       { "value": "hour", "label": "A la hora de tratamiento" }
     ] },
     { "id": "best", "label": "Mejor valor personal", "unit": "L/min", "type": "number", "min": 100, "max": 900, "step": 10, "placeholder": "Opcional" },
-    { "id": "sex", "label": "Sexo", "type": "select", "default": "m", "options": [
+    { "id": "sex", "label": "Sexo", "type": "select", "default": "", "options": [
+      { "value": "", "label": "Elegir" },
       { "value": "m", "label": "Varón" },
       { "value": "f", "label": "Mujer" }
     ] },

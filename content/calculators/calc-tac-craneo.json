@@ -10,7 +10,7 @@
       "type": "multi",
       "options": [
         {
-          "label": "Anticoagulado o con trastorno de la coagulación",
+          "label": "Toma anticoagulante o antiagregante (salvo aspirina sola), o tiene un trastorno de la coagulación",
           "points": 1000
         },
         {

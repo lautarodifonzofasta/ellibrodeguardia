@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "Wells TVP — probabilidad pre-test de trombosis venosa profunda",
-    "text": "Modelo de dos niveles (Wells 2003): ≤1 TVP improbable, ≥2 TVP probable."
+    "text": "Modelo de dos niveles (Wells 2003): ≤1 TVP improbable, ≥2 TVP probable. <strong>No usar en el embarazo o el puerperio, si ya está anticoagulado ni en el brazo:</strong> eco Doppler directo. Con sospecha de TEP, usar el Wells de TEP."
   },
   "groups": [
     {
