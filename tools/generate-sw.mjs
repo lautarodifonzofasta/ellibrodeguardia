@@ -68,19 +68,34 @@ self.addEventListener('activate', event => {
       return Promise.all(old.map(k => caches.delete(k)))
         .then(() => self.clients.claim())
         // On an update (not a first install), pages already open were built
-        // with the previous version's CSS/JS; reload them once so they don't
-        // render new content against old code.
+        // with the previous version's CSS/JS and must not render new content
+        // against old code. Reloading them right away emptied a half-filled
+        // calculator with a patient on screen, so each page is told and
+        // reloads itself at the next change of view (js/main.js). One that
+        // doesn't answer runs older code: it's reloaded from here.
         .then(() => old.length ? self.clients.matchAll({ type: 'window' }) : [])
         .then(clients => {
           // Not awaited: the reload's own request waits for this activation
           // to finish, so waiting on it here would deadlock.
-          clients.forEach(c => c.navigate(c.url).catch(() => {}));
+          clients.forEach(c => tell(c).then(ok => ok || c.navigate(c.url)).catch(() => {}));
         });
     })
   );
 });
 
+function tell(client) {
+  return new Promise(resolve => {
+    const { port1, port2 } = new MessageChannel();
+    port1.onmessage = () => resolve(true);
+    setTimeout(() => resolve(false), 1500);
+    client.postMessage('version-nueva', [port2]);
+  });
+}
+
 self.addEventListener('fetch', event => {
+  // Only this app's own files. Anything external (analytics) goes straight to
+  // the network: offline it used to get the home page's HTML back.
+  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
     caches.match(event.request).then(cached =>
       cached || fetch(event.request).catch(() => caches.match('./'))

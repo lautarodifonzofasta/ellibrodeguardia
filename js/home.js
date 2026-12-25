@@ -1,6 +1,7 @@
 // Home: the central «¿Qué tiene el paciente?» search box. Shows clinical
-// modules only (no calculators or drugs); when the query is a chief complaint,
-// the first module carries the «No te olvides» line.
+// modules, and the drug reference when a drug is typed (no calculators); when
+// the query is a chief complaint, the first module carries the «No te olvides»
+// line.
 // Results are plain #id links: the router navigates on hashchange.
 import { search, categoryName } from './search-engine.js';
 
@@ -16,7 +17,7 @@ export function mountHome(container, index) {
   const render = () => {
     const query = input.value;
     clear.hidden = !query;
-    const found = search(index, query, { kinds: ['mod'] });
+    const found = search(index, query, { kinds: ['mod', 'ref'] });
     if (!found) {
       results.innerHTML = '';
     } else if (!found.length) {

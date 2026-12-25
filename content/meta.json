@@ -10,7 +10,7 @@
     "icon": "💓",
     "sub": "BLS · ALS · Post-RCE",
     "badge": "crit",
-    "keywords": ["paro cardíaco", "paro cardiorrespiratorio", "PCR", "RCP", "reanimación", "resucitación", "FV", "fibrilación ventricular", "TV sin pulso", "asistolia", "AESP", "actividad eléctrica sin pulso", "BLS", "ACLS", "ALS", "post-RCE", "RCE", "desfibrilación", "compresiones", "masaje cardíaco", "causas reversibles", "Hs y Ts", "sin pulso", "no respira"]
+    "keywords": ["paro cardíaco", "paro cardiorrespiratorio", "PCR", "RCP", "reanimación", "resucitación", "FV", "fibrilación ventricular", "TV sin pulso", "asistolia", "AESP", "actividad eléctrica sin pulso", "BLS", "ACLS", "ALS", "post-RCE", "RCE", "desfibrilación", "compresiones", "masaje cardíaco", "causas reversibles", "Hs y Ts", "sin pulso", "no respira", "hipotermia", "ahogamiento"]
   },
   "rcp-asistente": {
     "title": "Asistente de RCP",
@@ -27,7 +27,7 @@
     "icon": "🩸",
     "sub": "Primeros 10 minutos · Tipos · Vasoactivas",
     "badge": "crit",
-    "keywords": ["hipotensión", "presión baja", "tensión baja", "shock hipovolémico", "shock cardiogénico", "shock obstructivo", "shock distributivo", "neumotórax a tensión", "taponamiento cardíaco", "vasopresores", "noradrenalina", "lactato", "hipoperfusión"]
+    "keywords": ["hipotensión", "presión baja", "tensión baja", "shock hipovolémico", "shock cardiogénico", "shock obstructivo", "shock distributivo", "neumotórax a tensión", "taponamiento cardíaco", "vasopresores", "noradrenalina", "lactato", "hipoperfusión", "taponamiento", "tubo pleural", "tubo de tórax", "drenaje pleural", "crisis suprarrenal", "extravasación", "noradrenalina por vía periférica"]
   },
   "politrauma": {
     "title": "Politrauma",
@@ -35,7 +35,14 @@
     "icon": "🚑",
     "sub": "Revisión primaria y secundaria",
     "badge": "crit",
-    "keywords": ["politraumatizado", "trauma", "traumatismo", "accidente de tránsito", "choque", "moto", "caída de altura", "atropellado", "herida de arma blanca", "herida de bala", "xABCDE", "ABCDE", "ATLS", "torniquete", "hemorragia exanguinante", "eFAST", "FAST", "control de daños", "faja pélvica", "revisión primaria", "revisión secundaria"]
+    "keywords": ["politraumatizado", "trauma", "traumatismo", "accidente de tránsito", "choque", "moto", "caída de altura", "atropellado", "herida de arma blanca", "herida de bala", "xABCDE", "ABCDE", "ATLS", "torniquete", "hemorragia exanguinante", "eFAST", "FAST", "control de daños", "faja pélvica", "revisión primaria", "revisión secundaria", "hemotórax", "tubo pleural", "tubo de tórax"]
+  },
+  "anafilaxia": {
+    "title": "Anafilaxia",
+    "category": "🚨 Emergencias críticas",
+    "icon": "🚨",
+    "badge": "crit",
+    "keywords": ["anafilaxis", "alergia", "reacción alérgica", "shock anafiláctico", "urticaria", "ronchas", "habones", "angioedema", "edema de glotis", "se le cierra la garganta", "picadura", "abeja", "avispa", "alergia alimentaria", "maní", "adrenalina", "epinefrina", "autoinyector"]
   },
   "dolor-toracico": {
     "title": "Dolor torácico",
@@ -43,13 +50,13 @@
     "icon": "❤️",
     "sub": "IAM, TEP, aorta, pericardio",
     "badge": "crit",
-    "keywords": ["dolor de pecho", "dolor en el pecho", "precordialgia", "dolor precordial", "opresión en el pecho", "puntada en el pecho", "IAM", "infarto", "SCA", "síndrome coronario agudo", "angina", "SCACEST", "SCASEST", "supradesnivel del ST", "troponina", "disección aórtica", "aorta", "pericarditis"]
+    "keywords": ["dolor de pecho", "dolor en el pecho", "precordialgia", "dolor precordial", "opresión en el pecho", "puntada en el pecho", "IAM", "infarto", "SCA", "síndrome coronario agudo", "angina", "SCACEST", "SCASEST", "supradesnivel del ST", "troponina", "disección aórtica", "aorta", "pericarditis", "ECG", "electrocardiograma", "supradesnivel"]
   },
   "arritmias": {
     "title": "Palpitaciones / Arritmias",
     "category": "🫀 Cardiovascular",
     "icon": "⚡",
-    "keywords": ["palpitaciones", "taquicardia", "arritmia", "FA", "fibrilación auricular", "aleteo auricular", "flutter", "TSV", "taquicardia supraventricular", "TV", "taquicardia ventricular", "bradicardia", "bloqueo AV", "marcapasos", "cardioversión", "adenosina", "corazón acelerado"]
+    "keywords": ["palpitaciones", "taquicardia", "arritmia", "FA", "fibrilación auricular", "aleteo auricular", "flutter", "TSV", "taquicardia supraventricular", "TV", "taquicardia ventricular", "bradicardia", "bloqueo AV", "marcapasos", "cardioversión", "adenosina", "corazón acelerado", "ECG", "electrocardiograma", "WPW"]
   },
   "ic-aguda": {
     "title": "IC aguda / Edema agudo",
@@ -68,7 +75,7 @@
     "title": "Síncope",
     "category": "🫀 Cardiovascular",
     "icon": "😵",
-    "keywords": ["desmayo", "se desmayó", "lipotimia", "pérdida de conocimiento", "perdió el conocimiento", "presíncope", "vasovagal", "ortostático", "QT largo", "Brugada", "WPW"]
+    "keywords": ["desmayo", "se desmayó", "lipotimia", "pérdida de conocimiento", "perdió el conocimiento", "presíncope", "vasovagal", "ortostático", "QT largo", "Brugada", "WPW", "ECG"]
   },
   "disnea": {
     "title": "Disnea aguda",
@@ -76,27 +83,27 @@
     "icon": "🫁",
     "sub": "Algoritmo diferencial",
     "badge": "crit",
-    "keywords": ["falta de aire", "le falta el aire", "ahogo", "se ahoga", "dificultad respiratoria", "dificultad para respirar", "insuficiencia respiratoria", "desaturación", "saturación baja", "hipoxemia", "taquipnea", "neumotórax", "no puede respirar"]
+    "keywords": ["falta de aire", "le falta el aire", "ahogo", "se ahoga", "dificultad respiratoria", "dificultad para respirar", "insuficiencia respiratoria", "desaturación", "saturación baja", "hipoxemia", "taquipnea", "neumotórax", "no puede respirar", "intubación", "intubar", "secuencia rápida", "secuencia de intubación rápida", "tubo orotraqueal", "vía aérea", "derrame pleural"]
   },
   "tep": {
     "title": "TEP",
     "category": "🫁 Respiratorio",
     "icon": "🩸",
     "badge": "crit",
-    "keywords": ["tromboembolismo pulmonar", "embolia pulmonar", "dímero D", "angiotomografía", "angioTAC", "Wells", "PESI", "trombólisis", "anticoagulación", "heparina"]
+    "keywords": ["tromboembolismo pulmonar", "embolia pulmonar", "dímero D", "angiotomografía", "angioTAC", "Wells", "PESI", "trombólisis", "anticoagulación", "heparina", "hemoptisis", "tos con sangre", "escupe sangre"]
   },
   "tvp": {
     "title": "TVP",
     "category": "🫁 Respiratorio",
     "icon": "🩸",
     "badge": "crit",
-    "keywords": ["trombosis venosa profunda", "trombosis", "pierna hinchada", "edema de pierna", "dolor de pantorrilla", "flegmasia", "eco Doppler", "enoxaparina", "HBPM"]
+    "keywords": ["trombosis venosa profunda", "trombosis", "pierna hinchada", "edema de pierna", "dolor de pantorrilla", "flegmasia", "eco Doppler", "enoxaparina", "HBPM", "trombosis superficial", "tromboflebitis", "trombosis venosa", "pierna fría sin pulso", "pierna fría", "pie frío", "isquemia de miembro"]
   },
   "neumonia": {
     "title": "Neumonía",
     "category": "🫁 Respiratorio",
     "icon": "🦠",
-    "keywords": ["NAC", "neumonía de la comunidad", "pulmonía", "tos con fiebre", "condensación", "infiltrado", "expectoración", "CURB-65", "PSI", "amoxicilina", "ceftriaxona", "claritromicina"]
+    "keywords": ["NAC", "neumonía de la comunidad", "pulmonía", "tos con fiebre", "condensación", "infiltrado", "expectoración", "CURB-65", "PSI", "amoxicilina", "ceftriaxona", "claritromicina", "gripe", "influenza", "oseltamivir"]
   },
   "epoc": {
     "title": "EPOC exacerbado",
@@ -115,14 +122,14 @@
     "category": "🧠 Neurológico",
     "icon": "🧠",
     "badge": "crit",
-    "keywords": ["ataque cerebrovascular", "accidente cerebrovascular", "stroke", "ictus", "TIA", "AIT", "derrame cerebral", "hemiparesia", "hemiplejía", "debilidad de un lado", "foco neurológico", "déficit focal", "boca torcida", "no puede hablar", "afasia", "disartria", "trombólisis", "alteplasa", "trombectomía", "código ACV", "NIHSS"]
+    "keywords": ["ataque cerebrovascular", "accidente cerebrovascular", "stroke", "ictus", "TIA", "AIT", "derrame cerebral", "hemiparesia", "hemiplejía", "debilidad de un lado", "foco neurológico", "déficit focal", "boca torcida", "no puede hablar", "afasia", "disartria", "trombólisis", "alteplasa", "trombectomía", "código ACV", "NIHSS", "hemorragia cerebral", "hemorragia intracerebral", "anticoagulado con hemorragia cerebral", "parálisis facial", "Bell"]
   },
   "convulsiones": {
     "title": "Convulsiones / Status",
     "category": "🧠 Neurológico",
     "icon": "⚡",
     "badge": "crit",
-    "keywords": ["convulsión", "convulsiona", "crisis convulsiva", "epilepsia", "status epiléptico", "estatus", "estado de mal epiléptico", "primera crisis convulsiva", "ataque epiléptico", "crisis tónico-clónica", "diazepam", "midazolam", "lorazepam", "levetiracetam", "valproato", "fenitoína", "benzodiacepinas"]
+    "keywords": ["convulsión", "convulsiona", "crisis convulsiva", "epilepsia", "status epiléptico", "estatus", "estado de mal epiléptico", "primera crisis convulsiva", "ataque epiléptico", "crisis tónico-clónica", "diazepam", "midazolam", "lorazepam", "levetiracetam", "valproato", "fenitoína", "benzodiacepinas", "status", "estado de mal"]
   },
   "tec": {
     "title": "TEC",
@@ -130,46 +137,39 @@
     "icon": "⛑️",
     "sub": "Traumatismo encefalocraneano",
     "badge": "crit",
-    "keywords": ["traumatismo encefalocraneano", "trauma de cráneo", "golpe en la cabeza", "se golpeó la cabeza", "cabeza", "cráneo", "TAC de cerebro", "TAC de cráneo", "regla canadiense", "Nueva Orleans", "PECARN", "hematoma subdural", "hematoma epidural", "conmoción cerebral", "neuroprotección", "herniación", "manitol", "Canadian CT Head Rule"]
+    "keywords": ["traumatismo encefalocraneano", "trauma de cráneo", "golpe en la cabeza", "se golpeó la cabeza", "cabeza", "cráneo", "TAC de cerebro", "TAC de cráneo", "regla canadiense", "Nueva Orleans", "PECARN", "hematoma subdural", "hematoma epidural", "conmoción cerebral", "neuroprotección", "herniación", "manitol", "Canadian CT Head Rule", "anticoagulado con golpe en la cabeza"]
   },
   "cefalea": {
     "title": "Cefalea",
     "category": "🧠 Neurológico",
     "icon": "🤕",
-    "keywords": ["dolor de cabeza", "jaqueca", "migraña", "HSA", "hemorragia subaracnoidea", "cefalea en trueno", "el peor dolor de cabeza", "arteritis temporal", "cefalea tensional", "sumatriptán"]
+    "keywords": ["dolor de cabeza", "jaqueca", "migraña", "HSA", "hemorragia subaracnoidea", "cefalea en trueno", "el peor dolor de cabeza", "arteritis temporal", "cefalea tensional", "sumatriptán", "trombosis venosa cerebral"]
   },
   "alt-sensorio": {
     "title": "Alteración del sensorio",
     "category": "🧠 Neurológico",
     "icon": "😶‍🌫️",
-    "keywords": ["sensorio", "deterioro del sensorio", "obnubilado", "somnoliento", "estupor", "coma", "inconsciente", "no responde", "confusión", "desorientado", "AEIOU TIPS", "alcohol", "borracho", "Wernicke", "tiamina"]
+    "keywords": ["sensorio", "deterioro del sensorio", "obnubilado", "somnoliento", "estupor", "coma", "inconsciente", "no responde", "confusión", "desorientado", "AEIOU TIPS", "alcohol", "borracho", "Wernicke", "tiamina", "naloxona", "flumazenil", "pupilas"]
   },
   "delirium": {
     "title": "Delirium",
     "category": "🧠 Neurológico",
     "icon": "🧠",
     "badge": "crit",
-    "keywords": ["delirio", "síndrome confusional agudo", "confuso", "desorientado", "adulto mayor confuso", "CAM", "haloperidol", "quetiapina"]
+    "keywords": ["delirio", "síndrome confusional agudo", "confuso", "desorientado", "adulto mayor confuso", "CAM", "haloperidol", "quetiapina", "confusión en el anciano"]
   },
   "sepsis": {
     "title": "Sepsis / Shock séptico",
     "category": "🔥 Infectología",
     "icon": "🦠",
     "badge": "crit",
-    "keywords": ["séptico", "shock séptico", "infección grave", "bacteriemia", "qSOFA", "SOFA", "lactato", "hemocultivos", "antibióticos", "ATB", "primera hora", "bundle", "foco infeccioso"]
-  },
-  "anafilaxia": {
-    "title": "Anafilaxia",
-    "category": "🔥 Infectología",
-    "icon": "🚨",
-    "badge": "crit",
-    "keywords": ["anafilaxis", "alergia", "reacción alérgica", "shock anafiláctico", "urticaria", "ronchas", "habones", "angioedema", "edema de glotis", "se le cierra la garganta", "picadura", "abeja", "avispa", "alergia alimentaria", "maní", "adrenalina", "epinefrina", "autoinyector"]
+    "keywords": ["séptico", "shock séptico", "infección grave", "bacteriemia", "qSOFA", "SOFA", "lactato", "hemocultivos", "antibióticos", "ATB", "primera hora", "bundle", "foco infeccioso", "noradrenalina", "septicemia"]
   },
   "fiebre": {
     "title": "Fiebre sin foco",
     "category": "🔥 Infectología",
     "icon": "🌡️",
-    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "viajero"]
+    "keywords": ["febril", "temperatura", "síndrome febril", "fiebre sin foco", "inmunosuprimido", "inmunodeprimido", "quimioterapia", "esplenectomizado", "viajero", "golpe de calor"]
   },
   "neutropenia-febril": {
     "title": "Neutropenia febril",
@@ -191,14 +191,14 @@
     "category": "🔥 Infectología",
     "icon": "🦵",
     "badge": "crit",
-    "keywords": ["erisipela", "pierna roja", "infección de piel", "absceso", "fascitis necrotizante", "impétigo", "cefalexina", "clindamicina"]
+    "keywords": ["erisipela", "pierna roja", "infección de piel", "absceso", "fascitis necrotizante", "impétigo", "cefalexina", "clindamicina", "pie diabético", "úlcera infectada", "drenaje de absceso", "forúnculo", "SAMR", "fascitis"]
   },
   "herpes-zoster": {
     "title": "Herpes Zóster",
     "category": "🔥 Infectología",
     "icon": "🧬",
     "sub": "Diagnóstico · Antiviral · Neuralgia",
-    "keywords": ["zóster", "culebrilla", "vesículas en banda", "dermatoma", "neuralgia postherpética", "zóster oftálmico", "aciclovir", "valaciclovir"]
+    "keywords": ["zóster", "culebrilla", "vesículas en banda", "dermatoma", "neuralgia postherpética", "zóster oftálmico", "aciclovir", "valaciclovir", "parálisis facial"]
   },
   "herpes-genital": {
     "title": "Herpes genital",
@@ -211,13 +211,13 @@
     "title": "ITU / Pielonefritis",
     "category": "🔥 Infectología",
     "icon": "💧",
-    "keywords": ["infección urinaria", "infección de orina", "cistitis", "pielonefritis", "disuria", "ardor al orinar", "polaquiuria", "urocultivo", "bacteriuria", "nitrofurantoína", "fosfomicina"]
+    "keywords": ["infección urinaria", "infección de orina", "cistitis", "pielonefritis", "disuria", "ardor al orinar", "polaquiuria", "urocultivo", "bacteriuria", "nitrofurantoína", "fosfomicina", "prostatitis"]
   },
   "faringoamig": {
     "title": "Faringoamigdalitis",
     "category": "🔥 Infectología",
     "icon": "🤒",
-    "keywords": ["faringitis", "amigdalitis", "anginas", "dolor de garganta", "odinofagia", "placas", "estreptococo", "Centor", "McIsaac", "absceso periamigdalino", "penicilina"]
+    "keywords": ["faringitis", "amigdalitis", "anginas", "dolor de garganta", "odinofagia", "placas", "estreptococo", "Centor", "McIsaac", "absceso periamigdalino", "penicilina", "mononucleosis"]
   },
   "fiebre-regional": {
     "title": "Síndrome febril agudo inespecífico",
@@ -292,7 +292,7 @@
     "icon": "🔎",
     "sub": "Banderas rojas · lo que veo → qué pienso",
     "badge": "crit",
-    "keywords": ["dermatología", "piel", "rash", "erupción", "sarpullido", "exantema", "brote en la piel", "manchas en la piel", "ronchas", "granitos", "ampollas", "vesículas", "petequias", "púrpura", "eritrodermia", "lesiones en la piel", "fiebre y rash", "fiebre con manchas", "rash palmoplantar", "manchas en palmas y plantas", "sarampión", "varicela", "mano-pie-boca", "corticoides tópicos", "eccema", "dermatitis"]
+    "keywords": ["dermatología", "piel", "rash", "erupción", "sarpullido", "exantema", "brote en la piel", "manchas en la piel", "ronchas", "granitos", "ampollas", "vesículas", "petequias", "púrpura", "eritrodermia", "lesiones en la piel", "fiebre y rash", "fiebre con manchas", "rash palmoplantar", "manchas en palmas y plantas", "sarampión", "varicela", "mano-pie-boca", "corticoides tópicos", "eccema", "dermatitis", "araña", "araña de los rincones", "loxoscelismo", "picadura de araña", "mpox", "viruela símica", "rubéola"]
   },
   "sifilis": {
     "title": "Sífilis: primaria, secundaria y diferenciales",
@@ -395,7 +395,7 @@
     "title": "Cólico renal",
     "category": "🤢 Abdominal",
     "icon": "💎",
-    "keywords": ["litiasis renal", "cálculo renal", "piedras en el riñón", "urolitiasis", "nefrolitiasis", "hematuria", "dolor de riñón", "ketorolac", "diclofenac"]
+    "keywords": ["litiasis renal", "cálculo renal", "piedras en el riñón", "urolitiasis", "nefrolitiasis", "hematuria", "dolor de riñón", "ketorolac", "diclofenac", "sangre en la orina"]
   },
   "colico-biliar": {
     "title": "Cólico biliar / Colecistitis",
@@ -409,7 +409,7 @@
     "icon": "🟡",
     "sub": "Abdomen agudo · Tokio 2018 · drenaje biliar",
     "badge": "crit",
-    "keywords": ["colangitis", "Charcot", "tríada de Charcot", "Reynolds", "ictericia con fiebre", "coledocolitiasis", "sepsis biliar", "CPRE", "drenaje biliar", "Tokio", "vía biliar dilatada"]
+    "keywords": ["colangitis", "Charcot", "tríada de Charcot", "Reynolds", "ictericia con fiebre", "coledocolitiasis", "sepsis biliar", "CPRE", "drenaje biliar", "Tokio", "vía biliar dilatada", "ictericia", "piel amarilla", "amarillo"]
   },
   "pancreatitis": {
     "title": "Pancreatitis aguda",
@@ -422,34 +422,34 @@
     "category": "🤢 Abdominal",
     "icon": "🩸",
     "badge": "crit",
-    "keywords": ["HDA", "HDB", "sangrado digestivo", "sangrado", "hematemesis", "vómito con sangre", "melena", "materia fecal negra", "hematoquecia", "rectorragia", "várices", "úlcera péptica", "omeprazol", "terlipresina", "Blatchford", "Oakland", "Forrest", "endoscopía", "transfusión", "anticoagulado que sangra", "angio-TC", "diverticular", "hemorragia digestiva alta", "hemorragia digestiva baja", "octreótido", "Baveno"]
+    "keywords": ["HDA", "HDB", "sangrado digestivo", "sangrado", "hematemesis", "vómito con sangre", "melena", "materia fecal negra", "hematoquecia", "rectorragia", "várices", "úlcera péptica", "omeprazol", "terlipresina", "Blatchford", "Oakland", "Forrest", "endoscopía", "transfusión", "anticoagulado que sangra", "angio-TC", "diverticular", "hemorragia digestiva alta", "hemorragia digestiva baja", "octreótido", "Baveno", "sangrado por anticoagulantes", "warfarina", "acenocumarol", "RIN alto", "hemorroides", "trombosis hemorroidal", "fisura anal"]
   },
   "gastroenteritis": {
     "title": "Gastroenteritis aguda y deshidratación",
     "category": "🤢 Abdominal",
     "icon": "💧",
-    "keywords": ["diarrea", "vómitos", "gastroenterocolitis", "GEA", "deshidratado", "sales de rehidratación", "rehidratación oral", "loperamida", "disentería", "diarrea con sangre", "intoxicación alimentaria", "síndrome urémico hemolítico", "SUH", "SRO", "comió algo en mal estado", "comida en mal estado"]
+    "keywords": ["diarrea", "vómitos", "gastroenterocolitis", "GEA", "deshidratado", "sales de rehidratación", "rehidratación oral", "loperamida", "disentería", "diarrea con sangre", "intoxicación alimentaria", "síndrome urémico hemolítico", "SUH", "SRO", "comió algo en mal estado", "comida en mal estado", "Addison"]
   },
   "higado-descompensado": {
     "title": "Hígado descompensado",
     "category": "🤢 Abdominal",
     "icon": "🟡",
     "badge": "crit",
-    "keywords": ["cirrosis", "cirrótico", "hígado", "hepatopatía", "ascitis", "encefalopatía hepática", "ictericia", "PBE", "peritonitis bacteriana espontánea", "lactulosa", "paracentesis", "síndrome hepatorrenal"]
+    "keywords": ["cirrosis", "cirrótico", "hígado", "hepatopatía", "ascitis", "encefalopatía hepática", "ictericia", "PBE", "peritonitis bacteriana espontánea", "lactulosa", "paracentesis", "síndrome hepatorrenal", "hepatorrenal", "piel amarilla", "amarillo", "falla hepática aguda", "hepatitis"]
   },
   "cad": {
     "title": "CAD / SHHNC",
     "category": "🍬 Endocrinológico",
     "icon": "🍬",
     "badge": "crit",
-    "keywords": ["cetoacidosis", "cetoacidosis diabética", "estado hiperosmolar", "hiperglucemia", "glucemia alta", "diabetes descompensada", "cetonas", "insulina", "acidosis"]
+    "keywords": ["cetoacidosis", "cetoacidosis diabética", "estado hiperosmolar", "hiperglucemia", "glucemia alta", "diabetes descompensada", "cetonas", "insulina", "acidosis", "azúcar alta"]
   },
   "hipoglucemia": {
     "title": "Hipoglucemia",
     "category": "🍬 Endocrinológico",
     "icon": "📉",
     "badge": "crit",
-    "keywords": ["glucemia baja", "glucosa baja", "azúcar baja", "dextrosa", "glucagón", "diabético", "sulfonilureas"]
+    "keywords": ["glucemia baja", "glucosa baja", "azúcar baja", "dextrosa", "glucagón", "diabético", "sulfonilureas", "octreótido", "hipoglucemiantes"]
   },
   "tiroides": {
     "title": "Crisis tiroidea",
@@ -469,7 +469,7 @@
     "category": "💧 Medio interno",
     "icon": "🧂",
     "badge": "crit",
-    "keywords": ["sodio", "sodio bajo", "natremia", "SIADH", "solución hipertónica", "SF 3%", "mielinólisis", "desmielinización osmótica"]
+    "keywords": ["sodio", "sodio bajo", "natremia", "SIADH", "solución hipertónica", "SF 3%", "mielinólisis", "desmielinización osmótica", "crisis suprarrenal", "insuficiencia suprarrenal", "Addison"]
   },
   "hipernatremia": {
     "title": "Hipernatremia",
@@ -520,20 +520,20 @@
     "category": "🫘 Nefrología",
     "icon": "🫘",
     "badge": "crit",
-    "keywords": ["insuficiencia renal aguda", "lesión renal aguda", "IRA", "creatinina alta", "uremia", "oliguria", "anuria", "no orina", "diálisis", "KDIGO", "nefrotóxicos"]
+    "keywords": ["insuficiencia renal aguda", "lesión renal aguda", "IRA", "creatinina alta", "uremia", "oliguria", "anuria", "no orina", "diálisis", "KDIGO", "nefrotóxicos", "hemodiálisis", "rabdomiólisis", "injuria renal aguda", "bicarbonato", "acidosis metabólica"]
   },
   "rao": {
     "title": "Retención aguda de orina",
     "category": "🫘 Nefrología",
     "icon": "🚽",
-    "keywords": ["RAO", "no puede orinar", "globo vesical", "sonda vesical", "sondaje", "Foley", "próstata", "hiperplasia prostática", "tamsulosina", "cauda equina", "poliuria posobstructiva", "HPB", "cistostomía"]
+    "keywords": ["RAO", "no puede orinar", "globo vesical", "sonda vesical", "sondaje", "Foley", "próstata", "hiperplasia prostática", "tamsulosina", "cauda equina", "poliuria posobstructiva", "HPB", "cistostomía", "hematuria", "sangre en la orina", "orina con sangre", "coágulos en la orina"]
   },
   "ginecoobs": {
     "title": "Emergencias ginecobstétricas",
     "category": "🤰 Ginecobstétrico",
     "icon": "🤰",
     "badge": "crit",
-    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola"]
+    "keywords": ["embarazo", "embarazada", "gestante", "sangrado vaginal", "metrorragia", "aborto", "β-hCG", "DPPNI", "desprendimiento de placenta", "placenta previa", "hemorragia posparto", "mola", "sangrado después del parto"]
   },
   "abdomen-ginecologico": {
     "title": "Abdomen agudo ginecológico",
@@ -573,7 +573,7 @@
     "icon": "🤰",
     "badge": "crit",
     "sub": "Causas obstétricas y no obstétricas · imágenes · cirugía sin demora",
-    "keywords": ["abdomen agudo obstétrico", "embarazada con dolor de panza", "dolor abdominal en el embarazo", "puérpera", "rotura uterina", "hematoma hepático", "apendicitis en embarazada", "tomografía en embarazo", "resonancia en embarazo", "radiación fetal", "analgesia en el embarazo", "AINE en el embarazo", "trauma en embarazada", "cirugía no obstétrica", "panza dura"]
+    "keywords": ["abdomen agudo obstétrico", "embarazada con dolor de panza", "dolor abdominal en el embarazo", "puérpera", "rotura uterina", "hematoma hepático", "apendicitis en embarazada", "tomografía en embarazo", "resonancia en embarazo", "radiación fetal", "analgesia en el embarazo", "AINE en el embarazo", "trauma en embarazada", "cirugía no obstétrica", "panza dura", "parto", "trabajo de parto", "contracciones"]
   },
   "hta-gestacional": {
     "title": "HTA gestacional",
@@ -587,7 +587,7 @@
     "category": "🤰 Ginecobstétrico",
     "icon": "🫧",
     "badge": "crit",
-    "keywords": ["RPM", "rotura prematura de membranas", "rompió bolsa", "bolsa rota", "líquido amniótico", "puerperio", "posparto", "endometritis", "mastitis", "fiebre puerperal", "corioamnionitis"]
+    "keywords": ["RPM", "rotura prematura de membranas", "rompió bolsa", "bolsa rota", "líquido amniótico", "puerperio", "posparto", "endometritis", "mastitis", "fiebre puerperal", "corioamnionitis", "trabajo de parto"]
   },
   "hepato-embarazo": {
     "title": "Hepatopatías del embarazo",
@@ -600,7 +600,7 @@
     "category": "🤰 Ginecobstétrico",
     "icon": "⚖️",
     "badge": "crit",
-    "keywords": ["violación", "violencia sexual", "agresión sexual", "profilaxis posexposición", "PPE", "anticoncepción de emergencia", "cadena de custodia", "denuncia"]
+    "keywords": ["violación", "violencia sexual", "agresión sexual", "profilaxis posexposición", "PPE", "anticoncepción de emergencia", "cadena de custodia", "denuncia", "profilaxis HIV", "profilaxis VIH", "profilaxis post exposición"]
   },
   "gineco-infecciones": {
     "title": "Infecciones genitales / EPI",
@@ -631,14 +631,14 @@
     "title": "Ojo rojo",
     "category": "👂 ORL / Oftalmología",
     "icon": "👁️",
-    "keywords": ["ojo", "conjuntivitis", "glaucoma agudo", "uveítis", "queratitis", "úlcera corneal", "dolor ocular", "visión borrosa", "lentes de contacto", "fotofobia"]
+    "keywords": ["ojo", "conjuntivitis", "glaucoma agudo", "uveítis", "queratitis", "úlcera corneal", "dolor ocular", "visión borrosa", "lentes de contacto", "fotofobia", "quemadura química", "quemadura ocular", "glaucoma"]
   },
   "trauma-menor": {
     "title": "Esguinces, fracturas y luxaciones",
     "category": "🦴 Traumatología",
     "icon": "🦶",
     "sub": "Ottawa · inmovilización · lo que no espera",
-    "keywords": ["esguince", "torcedura", "se torció el tobillo", "se dobló el pie", "tobillo hinchado", "fractura", "se quebró", "fisura", "luxación", "hombro salido", "se le salió el hombro", "dislocado", "yeso", "valva", "férula", "inmovilización", "cabestrillo", "Ottawa", "tobillo", "rodilla", "muñeca", "escafoides", "tabaquera anatómica", "fractura expuesta", "síndrome compartimental", "Gustilo", "golpe en la mano", "dedo en martillo", "fractura de cadera", "rótula", "clavícula", "Maisonneuve", "Lisfranc", "Aquiles", "traumatismo de miembro"]
+    "keywords": ["esguince", "torcedura", "se torció el tobillo", "se dobló el pie", "tobillo hinchado", "fractura", "se quebró", "fisura", "luxación", "hombro salido", "se le salió el hombro", "dislocado", "yeso", "valva", "férula", "inmovilización", "cabestrillo", "Ottawa", "tobillo", "rodilla", "muñeca", "escafoides", "tabaquera anatómica", "fractura expuesta", "síndrome compartimental", "Gustilo", "golpe en la mano", "dedo en martillo", "fractura de cadera", "rótula", "clavícula", "Maisonneuve", "Lisfranc", "Aquiles", "traumatismo de miembro", "luxación de hombro"]
   },
   "imagenes-trauma": {
     "title": "¿Qué imagen pido?",
@@ -652,7 +652,7 @@
     "category": "🦴 Traumatología",
     "icon": "🦴",
     "sub": "Banderas rojas + estudio",
-    "keywords": ["dolor lumbar", "dolor de espalda", "dolor de cintura", "lumbago", "ciática", "hernia de disco", "Lasègue", "cauda equina", "silla de montar", "retención urinaria", "espondilodiscitis", "compresión medular", "banderas rojas"]
+    "keywords": ["dolor lumbar", "dolor de espalda", "dolor de cintura", "lumbago", "ciática", "hernia de disco", "Lasègue", "cauda equina", "silla de montar", "retención urinaria", "espondilodiscitis", "compresión medular", "banderas rojas", "cola de caballo", "absceso epidural"]
   },
   "heridas": {
     "title": "Heridas y suturas",
@@ -672,13 +672,13 @@
     "title": "Agitación psicomotriz",
     "category": "🧬 Psiquiátrico / Toxicología",
     "icon": "🌀",
-    "keywords": ["agitado", "excitación psicomotriz", "violento", "agresivo", "contención", "contención mecánica", "sedación", "haloperidol", "midazolam", "olanzapina", "ketamina", "brote psicótico", "psicosis"]
+    "keywords": ["agitado", "excitación psicomotriz", "violento", "agresivo", "contención", "contención mecánica", "sedación", "haloperidol", "midazolam", "olanzapina", "ketamina", "brote psicótico", "psicosis", "abstinencia", "abstinencia de alcohol", "abstinencia alcohólica", "síndrome de abstinencia", "delirium tremens", "distonía", "contención física"]
   },
   "intoxicaciones": {
     "title": "Intoxicaciones",
     "category": "🧬 Psiquiátrico / Toxicología",
     "icon": "☠️",
-    "keywords": ["intoxicado", "sobredosis", "intento de suicidio", "ingesta", "tomó pastillas", "toxidrome", "antídoto", "carbón activado", "paracetamol", "flumazenil", "opioides", "naloxona", "organofosforados", "monóxido de carbono", "CO", "cocaína", "metanol", "etilenglicol", "litio", "digoxina"]
+    "keywords": ["intoxicado", "sobredosis", "intento de suicidio", "ingesta", "tomó pastillas", "toxidrome", "antídoto", "carbón activado", "paracetamol", "flumazenil", "opioides", "naloxona", "organofosforados", "monóxido de carbono", "CO", "cocaína", "metanol", "etilenglicol", "litio", "digoxina", "anticongelante", "antídotos", "benzodiacepinas", "metahemoglobinemia", "warfarina", "bicarbonato"]
   },
   "monoxido": {
     "title": "Monóxido de carbono",
@@ -779,7 +779,7 @@
     "icon": "🧮",
     "badge": "calc",
     "type": "calculator",
-    "keywords": ["gasometría", "gases en sangre", "pH", "PaCO2", "acidosis respiratoria", "hipercapnia", "indicación de VNI", "EAB", "estado ácido-base"]
+    "keywords": ["gasometría", "gases en sangre", "pH", "PaCO2", "acidosis respiratoria", "hipercapnia", "indicación de VNI", "EAB", "estado ácido-base", "alcalosis", "alcalosis metabólica"]
   },
   "calc-psi": {
     "title": "PSI / PORT",
@@ -819,6 +819,6 @@
     "sub": "53 fármacos con dosis",
     "badge": "ref",
     "type": "drugs",
-    "keywords": ["fármacos", "medicamentos", "vademécum", "dosis"]
+    "keywords": ["fármacos", "medicamentos", "vademécum", "dosis", "Adrenalina", "Epinefrina", "Amiodarona", "Ancoron", "Atropina", "Adenosina", "Adenocor", "Dobutamina", "Dobutrex", "Noradrenalina", "Dopamina", "Nitroglicerina", "Nitronal", "Furosemida", "Lasix", "Metoprolol", "Lopressor", "Labetalol", "Trandate", "Digoxina", "Lanicor", "Heparina no fraccionada", "Enoxaparina", "Clexane", "AAS", "Aspirina", "Lorazepam", "Ativan", "Diazepam", "Valium", "Midazolam", "Dormicum", "Valproato sódico", "Depakene", "Levetiracetam", "Keppra", "Fenitoína", "Epamin", "Alteplase", "Actilyse", "Dexametasona", "Fortecortin", "Manitol 20%", "Haloperidol", "Haldol", "Salbutamol", "Ventolin", "Ipratropio", "Atrovent", "Metilprednisolona", "Solu-Medrol", "Sulfato de Magnesio", "Aminofilina", "Teofilina", "Ketamina", "Ceftriaxona", "Rocefín", "Ampicilina-sulbactam", "Unasyn", "Piperacilina-tazobactam", "Tazocin", "Meropenem", "Vancomicina", "Metronidazol", "Flagyl", "Ciprofloxacina", "Cipro", "Levofloxacina", "Claritromicina", "Klaricid", "Clindamicina", "Dalacin", "Amikacina", "Morfina", "Fentanilo", "Tramadol", "Ketorolac", "Toradol", "Ibuprofeno", "Paracetamol", "Tafirol", "Diclofenac", "Voltaren", "Naloxona", "Narcan", "Lidocaína", "Xylocaína", "Ondansetrón", "Zofran", "Metoclopramida", "Primperán"]
   }
 }

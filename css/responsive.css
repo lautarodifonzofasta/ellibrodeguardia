@@ -81,8 +81,31 @@
   /* ── FAB ── */
   #fab-top { bottom: 18px; right: 14px; width: 40px; height: 40px; font-size: 16px; }
 
-  /* ── Drogas table: hide less important cols ── */
-  .tbl .tbl-note { display: none; }
+}
+
+/* Tables that don't fit on a phone (js/tablas.js marks them): one row at a
+   time, each cell under the name of its column, so none stays out of sight. */
+.tbl-ficha, .tbl-ficha tbody, .tbl-ficha tr, .tbl-ficha td { display: block; width: auto; }
+.tbl-ficha thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tbl-ficha tr { padding: 12px 14px 13px; border-bottom: 1px solid var(--border); }
+.tbl-ficha tr:last-child { border-bottom: 0; }
+.tbl.tbl-ficha td { padding: 0; border: 0; font-size: 13.5px; overflow-wrap: anywhere; }
+.tbl-ficha .tag { white-space: normal; }
+.tbl.tbl-ficha td:empty { display: none; }
+.tbl.tbl-ficha td:first-child { font-size: 14px; font-weight: 700; color: var(--text); }
+.tbl-ficha td[data-th] { margin-top: 7px; }
+.tbl-ficha td[data-th]::before {
+  content: attr(data-th); display: block; margin-bottom: 1px;
+  font-family: var(--font); font-size: 10.5px; font-weight: 700; line-height: 1.5;
+  letter-spacing: .05em; text-transform: uppercase; color: var(--text3);
+}
+
+/* The ones that compare slide sideways under a fixed first column. */
+.tbl-comp th:first-child, .tbl-comp td:first-child { position: sticky; left: 0; z-index: 1; min-width: 88px; max-width: 128px; }
+.tbl-comp td:first-child { background: var(--bg2); }
+.tbl-sigue::before {
+  content: 'Deslizá la tabla para ver el resto →'; display: block; position: sticky; left: 0;
+  padding: 8px 12px 0; font-size: 12px; color: var(--text3);
 }
 
 /* Phones: the four home shortcuts stay in one row, name only (the subtitle
