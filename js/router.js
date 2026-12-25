@@ -10,6 +10,7 @@ import { renderRcp } from './rcp/ui.js';
 import { setActiveSidebarItem } from './sidebar.js';
 import { mountHome } from './home.js';
 import { resolveRedirect } from './redirects.js';
+import { fitTables } from './tablas.js';
 
 const NOT_FOUND_HTML = `<div class="view active"><div style="padding:40px;text-align:center;color:var(--text3)"><div style="font-size:32px;margin-bottom:12px">🔧</div><div style="font-size:15px;font-weight:600;margin-bottom:6px">Módulo en construcción</div><div style="font-size:13px">Disponible en la próxima actualización.</div></div></div>`;
 
@@ -27,6 +28,13 @@ let drugsCache = null;
 // cleaned up immediately instead of being kept.
 let viewCleanup = null;
 let navToken = 0;
+// Set when a new version took over with the app open (js/main.js): the next
+// view is opened by reloading, so it never mixes new content with old code.
+let reloadPending = false;
+
+export function reloadOnNextView() {
+  reloadPending = true;
+}
 
 export function initRouter({ meta: metaData, searchIndex: index, sidebarEl: sb, screenEl, bcCurEl, bcSepEl, onNavigate }) {
   meta = metaData;
@@ -53,6 +61,10 @@ export function goTo(id) {
 }
 
 async function navigate(id) {
+  if (reloadPending) {
+    location.reload();
+    return;
+  }
   // A renamed module: open the one that replaced it and fix the address in
   // place, so the back button does not return to the old id.
   const target = resolveRedirect(id);
@@ -86,6 +98,7 @@ async function navigate(id) {
     return;
   }
   if (typeof cleanup === 'function') viewCleanup = cleanup;
+  fitTables(screen);
   screen.scrollTop = 0;
   if (onNavigateCallback) onNavigateCallback(id);
 }

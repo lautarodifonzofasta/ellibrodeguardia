@@ -1,4 +1,6 @@
 import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -9,4 +11,11 @@ test('sw.js is up to date with the files it precaches', () => {
     cwd: fileURLToPath(new URL('..', import.meta.url)),
     stdio: 'pipe',
   });
+});
+
+test('an update never reloads a page that can do it by itself', () => {
+  const read = p => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
+  assert.match(read('sw.js'), /tell\(c\)\.then\(ok => ok \|\| c\.navigate\(c\.url\)\)/);
+  assert.match(read('js/main.js'), /e\.data !== 'version-nueva'/);
+  assert.match(read('js/router.js'), /if \(reloadPending\) \{\s*location\.reload\(\);/);
 });

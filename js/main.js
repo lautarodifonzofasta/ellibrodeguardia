@@ -8,7 +8,7 @@ import { renderSidebar, filterSidebar } from './sidebar.js';
 import { buildSearchIndex } from './search-engine.js';
 import { initSearch } from './search.js';
 import { initTheme } from './theme.js';
-import { initRouter, goTo } from './router.js';
+import { initRouter, goTo, currentId, reloadOnNextView } from './router.js';
 
 runSplash();
 installLegacyBridge();
@@ -125,9 +125,28 @@ function initInstallPrompt() {
 
 function registerServiceWorker() {
   if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.addEventListener('message', e => {
+    if (e.data !== 'version-nueva') return;
+    e.ports[0]?.postMessage('ok');
+    reloadWhenItLosesNothing();
+  });
   navigator.serviceWorker.register('sw.js')
     .then(() => console.log('SW: El Libro de Guardia registrado'))
     .catch(e => console.warn('SW no disponible:', e.message));
+}
+
+// A new version took over while the app was open (sw.js says so). Reloading
+// right then would empty a half-filled calculator or cut the RCP assistant, so
+// the page waits: it reloads when the user opens another view, or on coming
+// back after a while (never on the RCP assistant).
+const A_WHILE = 60 * 60 * 1000;
+let hiddenAt = 0;
+function reloadWhenItLosesNothing() {
+  reloadOnNextView();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (hiddenAt && Date.now() - hiddenAt > A_WHILE && currentId() !== 'rcp-asistente') location.reload();
+  });
 }
 
 boot();

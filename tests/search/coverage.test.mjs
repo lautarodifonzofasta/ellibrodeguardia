@@ -132,6 +132,40 @@ const homeBox = [
   ['tríada de Charcot', 'colangitis'],
   ['sodio bajo', 'hiponatremia'],
   ['potasio alto', 'hiperkalemia'],
+  // Búsquedas que hasta el 25/12 no encontraban nada o abrían otro módulo
+  ['parto', 'abdomen-obstetrico'], // abría PCR
+  ['hipotermia', 'pcr'], // abría Disnea
+  ['golpe de calor', 'fiebre'], // abría TEC
+  ['derrame pleural', 'disnea'], // abría ACV
+  ['tubo pleural', 'shock'], // abría Abdomen ginecológico
+  ['tubo orotraqueal', 'disnea'],
+  ['intubación', 'disnea'],
+  ['secuencia rápida', 'disnea'], // abría Arritmias
+  ['vía aérea', 'disnea'], // abría Colangitis
+  ['azúcar alta', 'cad'], // abría Crisis hipertensiva
+  ['crisis suprarrenal', 'shock'],
+  ['pie diabético', 'celulitis'], // abría Trauma menor
+  ['sangre en la orina', 'colico-renal'], // abría Hemorragia digestiva
+  ['hemoptisis', 'tep'], // abría Medio interno
+  ['tos con sangre', 'tep'],
+  ['pierna fría sin pulso', 'tvp'], // abría PCR
+  ['isquemia de miembro', 'tvp'], // abría Isquemia mesentérica
+  ['parálisis facial', 'acv'], // abría Hipokalemia
+  ['trombosis venosa cerebral', 'cefalea'], // abría TVP
+  ['sangrado por anticoagulantes', 'hemorragia-digestiva'],
+  ['warfarina', 'hemorragia-digestiva'],
+  ['abstinencia', 'agitacion'],
+  ['delirium tremens', 'agitacion'],
+  ['ECG', 'dolor-toracico'],
+  ['gripe', 'neumonia'],
+  ['hepatitis', 'higado-descompensado'],
+  ['hemorroides', 'hemorragia-digestiva'],
+  ['prostatitis', 'itu'],
+  ['quemadura química', 'ojo-rojo'],
+  ['araña de los rincones', 'dermatologia'],
+  ['mononucleosis', 'faringoamig'],
+  ['hemodiálisis', 'falla-renal'],
+  ['cauda equina', 'lumbalgia'],
 ];
 
 const anyBox = [
@@ -178,4 +212,22 @@ test('«No te olvides» order for testicular and abdominal pain (only the first 
     ['Gangrena de Fournier', 'Hernia inguinal estrangulada', 'Cólico renal (dolor referido)', 'Aneurisma de aorta abdominal']);
   assert.deepEqual(first('dolor abdominal', HOME).dontMiss.map(d => d.label),
     ['Embarazo ectópico', 'Aneurisma de aorta', 'Isquemia mesentérica', 'Torsión testicular']);
+});
+
+test('a drug name brings the drug reference in the home box and in the search modal', () => {
+  const asHome = { kinds: ['mod', 'ref'] }; // js/home.js
+  for (const query of ['amiodarona', 'morfina', 'vancomicina', 'fentanilo', 'Lasix']) {
+    assert.ok(search(index, query, asHome).some(r => r.id === 'drogas'), `"${query}"`);
+    assert.ok(search(index, query).some(r => r.id === 'drogas'), `"${query}"`);
+  }
+});
+
+test('every drug of the reference is a search word', () => {
+  const words = meta.drogas.keywords.map(k => k.toLowerCase());
+  for (const cat of read('content/drugs/index.json').categories) {
+    for (const d of read(`content/drugs/${cat}.json`).drugs) {
+      const name = d.name.replace(/<[^>]+>/g, ' ').split(/[(/,+]/)[0].trim().toLowerCase();
+      assert.ok(words.some(w => name.startsWith(w) || w.startsWith(name)), d.name);
+    }
+  }
 });

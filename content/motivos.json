@@ -14,7 +14,7 @@
   },
   {
     "title": "Disnea",
-    "aliases": ["falta de aire", "ahogo", "dificultad para respirar", "se ahoga"],
+    "aliases": ["falta de aire", "ahogo", "dificultad para respirar", "se ahoga", "no satura"],
     "opens": ["disnea"],
     "dontMiss": [
       { "label": "TEP", "module": "tep" },
@@ -61,7 +61,7 @@
       { "label": "Crisis hipertensiva", "module": "crisis-hta" },
       { "label": "Preeclampsia", "module": "hta-gestacional" },
       { "label": "Intoxicación por CO", "module": "monoxido" },
-      { "label": "Trombosis venosa cerebral", "module": null }
+      { "label": "Trombosis venosa cerebral", "module": "cefalea" }
     ]
   },
   {
@@ -164,18 +164,18 @@
     "dontMiss": [
       { "label": "Shock hemorrágico", "module": "shock" },
       { "label": "Várices en el cirrótico", "module": "hemorragia-digestiva" },
-      { "label": "Anticoagulado o antiagregado", "module": null }
+      { "label": "Anticoagulado o antiagregado", "module": "hemorragia-digestiva" }
     ]
   },
   {
     "title": "Dolor de espalda",
-    "aliases": ["dolor lumbar", "lumbalgia", "dolor de cintura", "ciática"],
+    "aliases": ["dolor lumbar", "lumbalgia", "dolor de cintura", "ciática", "cauda equina"],
     "opens": ["lumbalgia", "colico-renal"],
     "dontMiss": [
       { "label": "Aneurisma de aorta", "module": "lumbalgia" },
       { "label": "Cauda equina", "module": "lumbalgia" },
       { "label": "Espondilodiscitis", "module": "lumbalgia" },
-      { "label": "Absceso epidural", "module": null },
+      { "label": "Absceso epidural", "module": "lumbalgia" },
       { "label": "Pielonefritis", "module": "itu" },
       { "label": "Metástasis", "module": "lumbalgia" }
     ]
@@ -189,7 +189,7 @@
       { "label": "Fascitis necrotizante", "module": "celulitis" },
       { "label": "Flegmasia", "module": "tvp" },
       { "label": "Isquemia arterial aguda", "module": null },
-      { "label": "Síndrome compartimental", "module": null }
+      { "label": "Síndrome compartimental", "module": "trauma-menor" }
     ]
   },
   {
@@ -200,7 +200,7 @@
       { "label": "Glaucoma agudo", "module": "ojo-rojo" },
       { "label": "Queratitis", "module": "ojo-rojo" },
       { "label": "Uveítis", "module": "ojo-rojo" },
-      { "label": "Quemadura química", "module": null }
+      { "label": "Quemadura química", "module": "ojo-rojo" }
     ]
   },
   {
@@ -318,7 +318,7 @@
     "opens": ["rao"],
     "dontMiss": [
       { "label": "Cauda equina", "module": "lumbalgia" },
-      { "label": "Prostatitis aguda", "module": null },
+      { "label": "Prostatitis aguda", "module": "itu" },
       { "label": "Falla renal obstructiva", "module": "falla-renal" }
     ]
   },
@@ -364,7 +364,7 @@
       { "label": "Hiperkalemia con cambios en el ECG", "module": "hiperkalemia" },
       { "label": "QT largo por potasio, calcio o magnesio bajos", "module": "magnesio-fosforo" },
       { "label": "Cetoacidosis", "module": "cad" },
-      { "label": "Insuficiencia suprarrenal", "module": null },
+      { "label": "Insuficiencia suprarrenal", "module": "hiponatremia" },
       { "label": "Falla renal aguda", "module": "falla-renal" }
     ]
   },

@@ -188,6 +188,7 @@ Si en algún momento la app deja de andar bien después de un cambio, en GitHub 
 - Un módulo o calculadora no carga: lo más común es un error de JSON (falta una coma, comillas, o `{`/`}` sin cerrar) — VS Code suele subrayarlo en rojo apenas lo abrís.
 - Agregaste un módulo nuevo pero no aparece en el menú ni en el buscador: revisá que lo hayas agregado también en `content/meta.json` (paso 5b).
 - Publicaste un cambio pero la app instalada sigue mostrando lo viejo: corré `node tools/generate-sw.mjs`, guardá el archivo `sw.js` que genera y volvé a subirlo. Hace falta después de cualquier cambio, no solo al agregar archivos.
+- Quien tiene la app abierta cuando publicás no ve que se recargue: la versión nueva entra cuando abre otro módulo. Así no se borra una calculadora a medio llenar ni se corta el asistente de RCP.
 
 ---
 
@@ -198,7 +199,7 @@ Estructura del proyecto, para quien ya tenga más experiencia:
 - `index.html` — shell de la app (sidebar, barra superior, buscador)
 - `css/` — estilos (tokens de tema, layout, componentes, responsive). `tokens.css` tiene los colores de los dos temas (oscuro y claro); la portada usa sus propios tokens `--hero-*` (fondo bordó). En el contenido usá siempre los tokens (`var(--red)`, `var(--text2)`…), nunca colores fijos, así se ve bien en los dos temas.
 - `content/` — el contenido real: un archivo por módulo clínico (`content/modules/`), por calculadora (`content/calculators/`) y por categoría de fármacos (`content/drugs/`), más `meta.json` con título/categoría/ícono/keywords de cada uno y `motivos.json` con los motivos de consulta del buscador
-- `js/` — router, buscador (`search-engine.js`, compartido por la portada, la lupa y el filtro lateral), motor de calculadoras y demás lógica
+- `js/` — router, buscador (`search-engine.js`, compartido por la portada, la lupa y el filtro lateral), motor de calculadoras y demás lógica. En el teléfono, `tablas.js` muestra renglón por renglón las tablas que no entran, con el nombre de cada columna. Si la primera columna no tiene título, la toma como una comparación: se desliza hacia el costado
 - Intro al abrir la app: el dibujo está en `index.html` (el libro es el logo calcado de la animación original), la animación en `js/splash.js` y los estilos en `css/splash.css`. Sale una vez por sesión, se saltea con un toque y no aparece si se entra por un enlace directo a un módulo.
 - `manifest.json` / `sw.js` — instalación como app y funcionamiento offline
 - `tools/` — scripts de desarrollo (servidor local, generación del service worker)
