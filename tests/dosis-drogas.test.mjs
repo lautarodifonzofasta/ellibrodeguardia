@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const leer = p => readFileSync(new URL(`../content/${p}`, import.meta.url), 'utf8');
 const plano = s => s.replace(/<[^>]*>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&shy;|\u00ad/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
-const tabla = id => Object.fromEntries(['cardio', 'neuro', 'resp', 'analgesia'].flatMap(f => JSON.parse(leer(`drugs/${f}.json`)).drugs).map(d => [d.name.split(' ')[0], `${d.dose} | ${d.caution}`]))[id];
+const tabla = id => Object.fromEntries(['cardio', 'neuro', 'resp', 'analgesia', 'atb'].flatMap(f => JSON.parse(leer(`drugs/${f}.json`)).drugs).map(d => [d.name.split(' ')[0], `${d.dose} | ${d.caution}`]))[id];
 const casos = [
   ['convulsiones', /Fenitoína 20 mg\/kg IV \(máx 1500 mg\), a no más de 50 mg\/min; en mayores o cardiópatas, a no más de 25 mg\/min/, /máx 50 mg\/min\) — diluir|cardiópatas, 25 —/],
   ['pcr', /Solo con potasio bajo medido/, /ClK 20–40 mEq IV diluido lento/],
@@ -21,6 +21,22 @@ const casos = [
   ['sepsis', /No más de 10 mg por minuto .*nunca en bolo/, null],
   ['tep', /HNF si está inestable, puede necesitar trombólisis o tiene depuración <30/, /Ahí, enoxaparina o HNF/],
   ['magnesio-fosforo', /calcio muy bajo o fósforo alto/, /Con potasio >4 mEq\/L o insuficiencia renal/],
+  // antieméticos, sumatriptán, quetiapina, tiamina y penicilinas (26/12/2026)
+  ['hemorragia-digestiva', /mirar antes el QT y el potasio\. Eritromicina 250 mg IV en 100 ml de SF, en 20–60 min \(nunca en bolo: da arritmias; no con QT largo.*Entre 30 y 120 min antes, Eritromicina 250 mg IV en 100 ml de SF, en 20–60 min: nunca en bolo, y no con QT largo/, /Eritromicina previa/],
+  ['meningitis', /Penicilina G sódica 4 millones de UI IV c\/4 h \(nunca la benzatínica: por vena mata\) o Ceftriaxona.*La sódica, con falla renal: la primera completa y después 3 millones c\/4 h con clearance menor de 50/, /Penicilina G 4 MU/],
+  ['meningitis', /Con falla renal, la primera dosis va completa\. Las siguientes: ampicilina, c\/6 h con clearance menor de 50, c\/8 h con menos de 30 y c\/12 h con menos de 10; aciclovir/, null],
+  ['sepsis', /Piperacilina-tazobactam: c\/8 h con clearance menor de 40 y c\/12 h con menos de 20\. Meropenem: c\/12 h con 50 o menos/, null],
+  ['neumonia', /el de 875\/125 no va.*Levofloxacina: la primera de 750 mg; después, 750 mg c\/48 h con menos de 50/, /estas cambian/],
+  ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con menos de 40.*Cefalexina: máximo 1 g por día con menos de 60/, null],
+  ['sepsis', /Claritromicina: en 250 ml y en 60 min, nunca en bolo\. No con QT largo ni con potasio o magnesio bajos/, null],
+  ['neumonia', /Claritromicina y azitromicina: 500 mg en 250 ml y en 60 min.*Con QT largo, o potasio o magnesio bajos, no van claritromicina, azitromicina ni levofloxacina/, null],
+  ['otitis', /Adultos: Ibuprofeno 400 mg VO c\/8 h o Paracetamol 1 g VO c\/6–8 h\. Niños: ibuprofeno 10 mg\/kg/, null],
+  ['oclusion-intestinal', /Ondansetrón 4–8 mg IV \(mirar el QT y el potasio\)/, null],
+  ['cefalea', /IMAO \(tampoco hasta 2 semanas después de dejarlo\)/, null],
+  ['cefalea', /hasta 2 inyecciones en 24 h, con 1 h o más entre una y otra/, null],
+  ['agitacion', /con QT normal, quetiapina/, /ninguna de las dos: quetiapina/],
+  ['hepato-embarazo', /Con hipoglucemia, primero la glucosa/, /Siempre dar Tiamina ANTES/],
+  ['otitis', /Amoxicilina-clavulánico 875\/125 mg VO c\/12 h × 7 días en adultos y desde los 40 kg/, /80–90 mg\/kg\/día \(comp\. de amox\.\)/],
 ];
 for (const [id, si, no] of casos) test(`${id}: ${String(si).slice(1, 48)}`, () => {
   const t = plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
@@ -38,4 +54,14 @@ test('la tabla de drogas dice lo mismo que los módulos', () => {
   assert.match(tabla('Midazolam'), /no en shock.*alcohol u opioides/);
   assert.match(tabla('Atropina'), /Mobitz II/);
   assert.match(tabla('Lorazepam'), /Ansiedad: 1–2 mg SL o VO/);
+  assert.match(tabla('Ondansetrón'), /no con QT largo, y corregir antes potasio y magnesio.*máx 8 mg por día/);
+  assert.match(tabla('Metoclopramida'), /5 mg por dosis con menos de 60 kg.*feocromocitoma, epilepsia ni Parkinson/);
+  assert.match(tabla('Piperacilina-tazobactam'), /ClCr &lt;40: la primera completa y después c\/8 h; &lt;20: c\/12 h.*no en alérgicos/);
+  assert.match(tabla('Ampicilina-sulbactam'), /ClCr &lt;30: la primera completa y después c\/12 h/);
+  assert.match(tabla('Meropenem'), /ClCr 50 o menos: la primera completa y después c\/12 h.*No con valproato/);
+  assert.match(tabla('Levofloxacina'), /ClCr &lt;50: 750 mg c\/48 h/);
+  assert.match(tabla('Claritromicina'), /nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos/);
+  assert.match(tabla('Vancomicina'), /nunca en bolo \(monitorear nivel\) · Con falla renal, la primera completa/);
+  assert.match(tabla('Levofloxacina'), /ni con QT largo o potasio bajo/);
+  assert.match(tabla('Ciprofloxacina'), /No con tizanidina/);
 });

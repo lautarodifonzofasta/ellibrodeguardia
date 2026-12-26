@@ -65,14 +65,14 @@
     {
       "name": "Ondansetrón (Zofran)",
       "indication": "Náuseas/vómitos",
-      "dose": "4–8 mg IV lento c/8h · 4 mg SL",
-      "caution": "QT largo. Embarazo: 2ª línea, evitar antes de las 10 semanas si es posible."
+      "dose": "4–8 mg IV lento c/8h · 4 mg SL · Hiperemesis: 8 mg IV en 15 min, c/12 h · Desde los 65 años, si va IV: en 50–100 ml y en 15 min",
+      "caution": "Alarga el QT: no con QT largo, y corregir antes potasio y magnesio. Con insuficiencia hepática moderada o grave, máx 8 mg por día. Embarazo: 2ª línea; en el primer trimestre, solo si no hay otra opción."
     },
     {
       "name": "Metoclopramida (Primperán)",
       "indication": "Náuseas, gastroparesia, migraña",
-      "dose": "10 mg IV/IM/VO c/8h",
-      "caution": "No en oclusión intestinal, perforación ni Parkinson. Por vena, en 3 min o más. Síntomas extrapiramidales (tratar con difenhidramina)"
+      "dose": "10 mg IV/IM/VO c/8h (máx 30 mg/día) · 5 mg por dosis con menos de 60 kg, ClCr &lt;60 o insuficiencia hepática grave; considerarlo desde los 75 años · ClCr &lt;15: 2,5 mg por dosis",
+      "caution": "No en oclusión intestinal, perforación, feocromocitoma, epilepsia ni Parkinson. En la hemorragia digestiva, solo una dosis antes de la endoscopía. Por vena, en 3 min o más. Síntomas extrapiramidales (tratar con difenhidramina)"
     }
   ]
 }
