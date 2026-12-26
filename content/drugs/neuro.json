@@ -11,62 +11,62 @@
     {
       "name": "Lorazepam (Ativan)",
       "indication": "Status epiléptico 1ª línea, ansiolítico",
-      "dose": "0,1 mg/kg IV (máx 4 mg/dosis)",
-      "caution": "Depresión respiratoria"
+      "dose": "Status: 0,1 mg/kg IV (máx 4 mg por dosis, 8 en total), no más de 2 mg por minuto · Ansiedad: 1–2 mg SL o VO",
+      "caution": "Depresión respiratoria, sobre todo con alcohol u opioides"
     },
     {
       "name": "Diazepam (Valium)",
       "indication": "Status epiléptico, abstinencia alcohólica",
-      "dose": "0,15–0,2 mg/kg IV lento (máx 10 mg por dosis, 5 mg/min) · IM: 10 mg · Rectal: 10–20 mg",
-      "caution": "Depresión respiratoria"
+      "dose": "Status: 0,15–0,2 mg/kg IV lento (máx 10 mg por dosis, 5 mg/min) o 10–20 mg rectal; sin vía, midazolam IM · Abstinencia: 5–10 mg IV lento (mayor o frágil: 2–5 mg), repetir c/5–10 min hasta que esté tranquilo; sin vía, lorazepam 2–4 mg IM (mayor o frágil: 1 mg) · El diazepam IM absorbe mal",
+      "caution": "Depresión respiratoria, sobre todo con alcohol u opioides"
     },
     {
       "name": "Midazolam (Dormicum)",
       "indication": "Sedación, status epiléptico, agitación",
-      "dose": "Status del adulto: 10 mg IM, también en mayores · Agitación: 5 mg IM, y otros 5 a los 15 min si hace falta (máx 10) · Sedación: 1–2,5 mg IV en 2 min, titular · Para sedar o calmar desde los 60 años: 2–3 mg IM o 0,5–1 mg IV",
-      "caution": "Hipotensión, depresión respiratoria"
+      "dose": "Status del adulto: 10 mg IM una sola vez, también en mayores (con 40 kg o menos, 5 mg) · Agitación: 5 mg IM, y otros 5 a los 15 min si hace falta (máx 10) · Sedación: 1–2,5 mg IV en 2 min; esperar 2 min o más y repetir de a 1 mg (máx 5 mg, con monitor) · Para sedar o calmar desde los 60 años: 2–3 mg IM o 0,5–1 mg IV; en el frágil, evitarlo IM (si no queda otra, 1 mg)",
+      "caution": "Para calmar: no en shock, ni si respira mal, ni si tomó alcohol u opioides. Para un procedimiento con un opioide puesto, menos dosis y con monitor. Hipotensión, depresión respiratoria"
     },
     {
       "name": "Valproato sódico (Depakene)",
       "indication": "Status epiléptico 2ª línea",
       "dose": "40 mg/kg IV en 10 min (máx 3000 mg)",
-      "caution": "Hepatotoxicidad, embarazo"
+      "caution": "No con hepatopatía, embarazo posible, pancreatitis ni enfermedad mitocondrial"
     },
     {
       "name": "Levetiracetam (Keppra)",
       "indication": "Status epiléptico 2ª línea",
       "dose": "60 mg/kg IV en 10 min (máx 4500 mg)",
-      "caution": "Agitación, ajustar en IR"
+      "caution": "Embarazada que convulsiona: primero sulfato de magnesio. En IR se baja el mantenimiento, no la carga"
     },
     {
       "name": "Fenitoína (Epamin)",
       "indication": "Status epiléptico 2ª línea",
-      "dose": "20 mg/kg IV (máx 50 mg/min)",
-      "caution": "Hipotensión, arritmias durante infusión"
+      "dose": "20 mg/kg IV (máx 1500 mg), a no más de 50 mg/min; en mayores o cardiópatas, a no más de 25 mg/min",
+      "caution": "Solo en SF, con ECG y presión. No con bradicardia ni bloqueo AV"
     },
     {
       "name": "Alteplase (Actilyse)",
       "indication": "ACV isquémico, TEP masivo, IAM",
-      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg), 10% en bolo y el resto en 60 min · TEP: 10 mg en bolo + 90 mg en 2 h (&lt;65 kg: total máx 1,5 mg/kg); en paro, 50 mg en bolo",
+      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg), 10% en bolo y el resto en 60 min · TEP: 10 mg en bolo + 90 mg en 2 h (&lt;65 kg: total máx 1,5 mg/kg); en paro, 50 mg en bolo · IAM: es otro esquema, ver Dolor torácico",
       "caution": "Hemorragia. Contraindicaciones absolutas."
     },
     {
       "name": "Dexametasona (Fortecortin)",
       "indication": "Edema cerebral por tumor, meningitis",
       "dose": "Edema: 10 mg IV → 4 mg c/6h · Meningitis: 0,15 mg/kg c/6h",
-      "caution": "Hiperglucemia, infección"
+      "caution": "No en el traumatismo de cráneo: aumenta las muertes. Hiperglucemia, infección"
     },
     {
       "name": "Manitol 20%",
       "indication": "Hipertensión endocraneal, glaucoma agudo",
-      "dose": "0,5–1,5 g/kg IV en 20–30 min",
-      "caution": "No con hipotensión ni anuria. Monitorear osmolaridad."
+      "dose": "Signos de herniación: 0,25–1 g/kg IV en 20–30 min · Glaucoma agudo: 1–1,5 g/kg IV en 30–45 min",
+      "caution": "No con hipotensión, anuria, edema de pulmón ni insuficiencia cardíaca descompensada. Monitorear osmolaridad."
     },
     {
       "name": "Haloperidol (Haldol)",
       "indication": "Agitación, psicosis",
-      "dose": "5 mg IM, repetir recién a la hora (máx 20 mg/día) · Adulto mayor: 0,5–1 mg IM (máx 5 mg/día)",
-      "caution": "No por vena. No en Parkinson, cuerpos de Lewy, QT largo, potasio bajo ni fiebre con rigidez (puede ser síndrome neuroléptico maligno)"
+      "dose": "Agitación o psicosis: 5 mg IM, repetir recién a la hora (máx 20 mg/día) · Delirium: 0,5–1 mg IM, repetir recién a las 2–4 h (máx 10 mg/día) · Adulto mayor: 0,5–1 mg IM, repetir recién a las 2–4 h (máx 5 mg/día)",
+      "caution": "No por vena. No en Parkinson, cuerpos de Lewy, QT largo u otra droga que lo alargue, torsades previas, potasio bajo, infarto reciente, IC descompensada ni fiebre con rigidez (puede ser síndrome neuroléptico maligno)"
     }
   ]
 }

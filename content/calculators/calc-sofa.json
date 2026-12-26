@@ -5,7 +5,7 @@
     "kind": "b",
     "icon": "ℹ️",
     "title": "SOFA Score — evaluación de fallo orgánico",
-    "text": "Sepsis = aumento agudo de ≥2 puntos sobre el SOFA basal por la infección (Sepsis-3); si el basal no se conoce, se asume 0. Usá el peor valor de las últimas 24 h y el Glasgow previo a la sedación."
+    "text": "Sepsis = aumento agudo de ≥2 puntos sobre el SOFA basal por la infección (Sepsis-3); si el basal no se conoce, se asume 0. Usá el peor valor de las últimas 24 h y el Glasgow previo a la sedación. Es el SOFA original (1996), el que usa la definición vigente de sepsis. El SOFA-2 (2025) tiene otros cortes y todavía no lo reemplaza para eso: no mezclar los puntajes."
   },
   "groups": [
     {

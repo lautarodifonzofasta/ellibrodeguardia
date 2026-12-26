@@ -10,56 +10,56 @@
   "drugs": [
     {
       "name": "Morfina",
-      "indication": "Dolor severo, EPA, IAM",
-      "dose": "0,05–0,1 mg/kg IV titulada · 5–10 mg SC/IM",
-      "caution": "Depresión respiratoria, náuseas. Antídoto: naloxona."
+      "indication": "Dolor severo, IAM",
+      "dose": "0,05–0,1 mg/kg IV (máx 10 mg); después, 2–3 mg c/5–10 min · IAM: 2–4 mg IV c/5–15 min, hasta 10 mg en total, si no cede con nitratos · 5–10 mg SC/IM c/4 h, no en shock · Desde los 65 años, la mitad",
+      "caution": "Parar si el dolor cede, si se duerme o si respira menos de 12. Menos dosis si tomó alcohol o sedantes. Riñón afectado: mejor fentanilo. Antídoto: naloxona."
     },
     {
       "name": "Fentanilo",
       "indication": "Dolor severo, inducción, IOT",
-      "dose": "1–2 mcg/kg IV · 50–100 mcg IV titulado",
-      "caution": "Rigidez torácica (dosis altas), IR (acumulación)"
+      "dose": "Dolor: 0,5–1 mcg/kg IV en 1–2 min (máx 100 mcg); después, 25–50 mcg c/5–10 min · Intubación: 1–2 mcg/kg · Desde los 65 años, la mitad",
+      "caution": "Pasado rápido pone rígido el tórax y no se lo puede ventilar. Si respira solo, hasta 200 mcg en total. Antídoto: naloxona."
     },
     {
       "name": "Tramadol (Tramadol)",
       "indication": "Dolor moderado-severo",
-      "dose": "100 mg IV/IM c/8h · 50–100 mg VO c/6–8h",
-      "caution": "No con IMAO ni epilepsia. Con ISRS, síndrome serotoninérgico. Náuseas"
+      "dose": "50–100 mg IV o IM c/6–8 h, por vena en 2–3 min · 50–100 mg VO c/6–8 h (el de liberación prolongada, c/12 h) · Máx 400 mg/día; más de 75 años, 300; ClCr &lt;30, 200 y c/12 h",
+      "caution": "No con IMAO, epilepsia, otro opioide (metadona incluida), embarazo ni intoxicado con alcohol o sedantes. Con ISRS, duales o tricíclicos, convulsiones y síndrome serotoninérgico"
     },
     {
       "name": "Ketorolac (Toradol)",
       "indication": "Dolor agudo, cólico, odontalgias",
       "dose": "10 mg IV/IM; después, 10–30 mg c/8h (máx 90 mg/día, 2 días) · 10 mg VO c/6h (máx 5 días) · No en mayores de 65, embarazo, asma, deshi&shy;dratación, anticoa&shy;gulados ni con otro AINE",
-      "caution": "IR, úlcera, sangrado. No &gt;5 días."
+      "caution": "No con clearance menor de 60, úlcera, sangrado, dengue, varicela, insuficiencia cardíaca ni falla hepática. No &gt;5 días."
     },
     {
       "name": "Ibuprofeno",
       "indication": "Dolor/fiebre moderada",
       "dose": "400–600 mg VO c/8h (con alimentos)",
-      "caution": "IR, úlcera, embarazo, IC"
+      "caution": "No con falla renal o hepática, deshidratación, úlcera, sangrado, anticoagulado, asma por AINE, IC, embarazo, dengue ni varicela"
     },
     {
       "name": "Paracetamol (Tafirol)",
       "indication": "Dolor/fiebre, embarazo",
       "dose": "1g VO/IV c/6h (máx 4g/día · 2g/día en hepatópata) · Menos de 50 kg: 15 mg/kg c/6h",
-      "caution": "Hepatotoxicidad en sobredosis o alcohol crónico"
+      "caution": "Con alcoholismo, también máx 2 g/día. Contar el de antigripales y combinados. Hepatotoxicidad en sobredosis"
     },
     {
       "name": "Diclofenac (Voltaren)",
       "indication": "Dolor agudo, cólico",
-      "dose": "75 mg IM · 50 mg VO c/8h",
-      "caution": "IR, úlcera, embarazo, asma por AINE, enfermedad coronaria, insuficiencia cardíaca, ACV, anticoagulado, dengue. No dar IV directa."
+      "dose": "75 mg IM una vez por día, hasta 2 días · 50 mg VO c/8h · Máx 150 mg/día sumando las dos",
+      "caution": "No con falla renal o hepática, deshidratación, úlcera, sangrado, embarazo, asma por AINE, enfermedad coronaria, arteriopatía periférica, insuficiencia cardíaca, ACV, anticoagulado, dengue ni varicela. No dar IV directa."
     },
     {
       "name": "Naloxona (Narcan)",
       "indication": "Intoxicación por opiáceos",
-      "dose": "0,04–0,4 mg IV y titular c/2–3 min hasta FR ≥12 · En apnea: 2 mg IV, IM o nasal (vida media corta: repetir o infusión)",
-      "caution": "Precipita síndrome abstinencia en dependientes"
+      "dose": "0,04–0,4 mg IV y titular c/2–3 min hasta FR ≥12 · En apnea: ventilar con bolsa y máscara, y 2 mg IV o IM (5 ampollas de 0,4 mg; nasal, solo con spray) · Si recae: infusión por hora de dos tercios de la dosis que funcionó",
+      "caution": "Dura menos que el opioide: vigilar 6 h desde la última dosis, 12 o más si es de acción larga. Precipita abstinencia"
     },
     {
       "name": "Lidocaína (Xylocaína)",
       "indication": "Anestesia local, antiarrítmico",
-      "dose": "Infiltración: 1–2% s/adrenalina, máx 4,5 mg/kg y nunca más de 300 mg (desde 67 kg: 30 ml al 1% o 15 al 2%; con 50 kg: 22 ml al 1% u 11 al 2%) · Arritmia: 1–1,5 mg/kg IV",
+      "dose": "Infiltración: 1–2% s/adrenalina, máx 4,5 mg/kg y nunca más de 300 mg (desde 67 kg: 30 ml al 1% o 15 al 2%; con 50 kg: 22 ml al 1% u 11 al 2%) · Arritmia: 1–1,5 mg/kg IV; si hay que repetir, 0,5–0,75 mg/kg",
       "caution": "Convulsiones y cardiotoxicidad si sobredosis"
     },
     {
@@ -72,7 +72,7 @@
       "name": "Metoclopramida (Primperán)",
       "indication": "Náuseas, gastroparesia, migraña",
       "dose": "10 mg IV/IM/VO c/8h",
-      "caution": "Síntomas extrapiramidales (tratar con difenhidramina)"
+      "caution": "No en oclusión intestinal, perforación ni Parkinson. Por vena, en 3 min o más. Síntomas extrapiramidales (tratar con difenhidramina)"
     }
   ]
 }
