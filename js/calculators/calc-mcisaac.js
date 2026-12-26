@@ -9,5 +9,5 @@ export function interpret(score) {
   const pedi = 'En niños y adolescentes, si el test rápido es negativo, confirmar con cultivo.';
   if (score === 3) return { severity: 'amber', label: `Probabilidad de estreptococo ${p}`, detail: `Test rápido o cultivo; antibiótico solo si es positivo. Sin test disponible, el consenso SADI 2012 acepta tratar desde 3 criterios. ${pedi}` };
   if (score >= 2) return { severity: 'amber', label: `Probabilidad de estreptococo ${p}`, detail: `Test rápido o cultivo; antibiótico solo si es positivo. ${pedi}` };
-  return { severity: 'green', label: `Probabilidad de estreptococo ${p}`, detail: 'Sin test ni antibiótico.' };
+  return { severity: 'green', label: `Probabilidad de estreptococo ${p}`, detail: 'Sin test ni antibiótico. Excepción: fiebre reumática previa, conviviente con estreptococo o signos de complicación (absceso, escarlatina, shock tóxico): testear igual (IDSA 2025).' };
 }

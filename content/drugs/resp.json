@@ -11,8 +11,8 @@
     {
       "name": "Salbutamol (Ventolin)",
       "indication": "Asma, EPOC",
-      "dose": "Nebuliz: 2,5–5 mg c/20 min · Inhaler: 4–8 puff · IV: excepcional, 250 mcg muy lento, con monitor",
-      "caution": "Taquicardia, hipopotasemia"
+      "dose": "Asma leve: 4 puffs; si hace falta, repetir una sola vez a los 30–60 min · Moderada: 4–6 puffs o 2,5 mg nebulizado · Grave: 6–10 puffs o 5 mg · Estas dos, c/20–30 min si hace falta, hasta 3 veces · EPOC: 2,5–5 mg nebulizado o 1–2 puffs c/1 h, 2–3 veces · IV: excepcional, 250 mcg muy lento, con monitor",
+      "caution": "Taquicardia, hipopotasemia. Con dosis altas sube el lactato y parece que el asma empeora"
     },
     {
       "name": "Ipratropio (Atrovent)",
@@ -22,14 +22,14 @@
     },
     {
       "name": "Metilprednisolona (Solu-Medrol)",
-      "indication": "Asma severa, EPOC, IC, alergia",
-      "dose": "Asma: 40–60 mg IV · EPOC: 40 mg IV c/12h",
-      "caution": "Hiperglucemia, infección"
+      "indication": "Asma severa, EPOC, anafilaxia del asmático o con shock que no cede (125 mg IV, después de la adrenalina)",
+      "dose": "Asma: 40–60 mg/día IV · EPOC: 40 mg/día IV",
+      "caution": "Más de 250 mg, en 30 min o más: en bolo dio arritmias y paro. Hiperglucemia, infección"
     },
     {
       "name": "Sulfato de Magnesio",
       "indication": "Asma refractaria, Torsades, eclampsia",
-      "dose": "Asma: 2g IV en 20 min · Eclampsia: 4g en 20 min → 1 g/h (2 g/h solo con riñón normal; falla renal u oliguria: máx 20 g en 48 h). Suspender si pierde el reflejo rotuliano u orina menos de 100 ml en 4 h",
+      "dose": "Asma: 2 g IV en 20 min · Torsades: 2 g IV en 10–15 min; sin pulso, en bolo · Eclampsia: 4 g IV en 20 min → 1 g/h (2 g/h solo con riñón normal; falla renal u oliguria: máx 20 g en 48 h). Suspender si respira menos de 16 veces por minuto, si pierde el reflejo rotuliano o si orina menos de 100 ml en 4 h",
       "caution": "No en miastenia gravis. Hipotensión, parálisis respiratoria si se acumula: antídoto, gluconato de calcio"
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "Ketamina",
       "indication": "IOT de secuencia rápida, asma refractaria",
-      "dose": "1–2 mg/kg IV · Asma: 0,5–1 mg/kg IV",
+      "dose": "1–2 mg/kg IV en 1 min; en shock, 0,5–1 mg/kg · Asma: 0,5–1 mg/kg IV",
       "caution": "Alucinaciones, aumento PIO/PIC"
     }
   ]

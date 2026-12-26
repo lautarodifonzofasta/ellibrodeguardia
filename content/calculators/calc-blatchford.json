@@ -34,7 +34,7 @@
           "points": 6
         }
       ],
-      "hint": "Urea, no BUN. Con BUN: multiplicá por 2,14 (BUN 20 = urea 43)."
+      "hint": "Urea, no BUN. Con BUN: multiplicá por 2,14 (BUN 20 = urea 43). Si viene en g/l, por 100 (0,45 g/l = 45 mg/dl)."
     },
     {
       "id": "hb",
