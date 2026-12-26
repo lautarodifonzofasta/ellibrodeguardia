@@ -146,12 +146,20 @@
 .tbl th {
   text-align: left; vertical-align: bottom; padding: 9px 12px;
   font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
-  color: var(--text3); background: var(--bg3);
+  color: var(--text2); background: var(--fila-cab);
   border-bottom: 1px solid var(--border);
 }
 .tbl td { padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--text2); vertical-align: top; }
 .tbl tr:last-child td { border-bottom: none; }
-@media (hover: hover) { .tbl tr:hover td { background: var(--bg3); } }
+/* Every other row in the other gray, so the eye doesn't skip a line. The color
+   goes on the row: on a phone the row is a block (.tbl-ficha), and the fixed
+   first column (.tbl-comp) takes it from there. */
+.tbl tbody tr:nth-child(odd)  { background: var(--fila1); }
+.tbl tbody tr:nth-child(even) { background: var(--fila2); }
+@media (hover: hover) { .tbl tbody tr:hover { background: var(--fila-cab); } }
+/* Reds and blues are a tone stronger here: ≥4.5:1 on the darker gray and on the header */
+.tbl { --red: #ff9a94; --acc: #86c0ff; --purple: #d4b0ff; --text3: #97a5bd; }
+[data-theme="light"] .tbl { --red: #a8151f; --amber: #6b4600; --acc: #0d49ad; --chip: #0d49ad; --purple: #5e34b0; --text3: #5d6a82; }
 .tbl-name { font-family: var(--mono); font-weight: 700; color: var(--text); font-size: 12px; }
 .tbl-dose { font-family: var(--mono); font-weight: 600; color: var(--acc); font-size: 12px; }
 .tbl-note { font-size: 12px; color: var(--text3); }
@@ -477,6 +485,22 @@ ul.bullets li strong { color: var(--text); }
 
 /* ── MODULE SOURCE LINE ── small muted "Fuente(s): …" at the end of a module */
 .src-line { margin: 22px 0 16px; font-size: 11px; line-height: 1.5; color: var(--text2); } /* bottom margin clears the fixed copyright strip */
+/* …folded into one row at the end of the module (js/fuentes.js) */
+.src-box { margin: 18px 0 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg2); }
+.src-btn {
+  display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 48px; padding: 12px 16px;
+  border: 0; border-radius: 14px; background: none; color: var(--text);
+  font-family: inherit; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer;
+}
+.src-btn::after { content: '›'; content: '›' / ''; color: var(--text3); font-size: 20px; font-weight: 400; line-height: 1; transition: transform .2s ease; }
+.src-box.open .src-btn::after { transform: rotate(90deg); }
+.src-btn:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+.src-fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .36s cubic-bezier(.22,1,.36,1); }
+.src-box.open .src-fold { grid-template-rows: 1fr; }
+.src-fold > div { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility .36s; }
+.src-box.open .src-fold > div { visibility: visible; }
+.src-box .src-line { margin: 0; padding: 0 16px 14px; font-size: 12px; }
+@media (prefers-reduced-motion: reduce) { .src-btn::after, .src-fold, .src-fold > div { transition: none; } }
 
 /* ══ MÓDULO: POLITRAUMA ══ */
 /* content/modules/politrauma.html. Tab 1: sticky x-A-B-C-D-E jump bar
@@ -734,6 +758,10 @@ ul.bullets li strong { color: var(--text); }
 .pt-exam thead th { border-top: 0; padding-top: 0; font-size: 11.5px; font-weight: 600; color: var(--text2); }
 .pt-exam tbody th { width: 8.5em; padding-right: 12px; font-weight: 700; color: var(--text); }
 .pt-exam td { color: var(--text2); }
+.pt-exam tbody tr:nth-child(odd)  { background: var(--fila1); }
+.pt-exam tbody tr:nth-child(even) { background: var(--fila2); }
+.pt-exam tbody th { padding-left: 10px; }
+.pt-exam tbody td { padding-right: 10px; }
 @media (min-width: 769px) { .pt-exam tbody th { width: 11em; } }
 
 .pt-tec {
@@ -741,7 +769,6 @@ ul.bullets li strong { color: var(--text); }
   border-top: 1px solid var(--border);
   font-size: 13px; color: var(--text2);
 }
-.pt-src { margin: 22px 0 16px; font-size: 11px; color: var(--text2); } /* bottom margin clears the fixed copyright strip */
 
 /* Windows contrast themes: the rail, stems and dots are background-drawn
    (forced to Canvas, so they vanish) and the arrowhead's transparent side
@@ -789,7 +816,6 @@ ul.bullets li strong { color: var(--text); }
   font-size: 13px; font-weight: 700; color: var(--text);
 }
 .tbl.tec-gcs tbody tr:last-child th { border-bottom: none; }
-.tbl.tec-gcs tbody tr:hover th { background: var(--bg3); }
 .tec-gcs-n { white-space: nowrap; font-family: var(--mono); color: var(--text); }
 @media (max-width: 768px) { .tbl.tec-gcs tbody th { padding: 9px 10px; font-size: 12px; } }
 

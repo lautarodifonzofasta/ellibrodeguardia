@@ -1,7 +1,7 @@
 // Lo que corrigió el control droga por droga de diciembre de 2026: que no vuelva.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 const leer = p => readFileSync(new URL(`../content/${p}`, import.meta.url), 'utf8');
 const plano = s => s.replace(/<[^>]*>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&shy;|\u00ad/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
 const tabla = id => Object.fromEntries(['cardio', 'neuro', 'resp', 'analgesia', 'atb'].flatMap(f => JSON.parse(leer(`drugs/${f}.json`)).drugs).map(d => [d.name.split(' ')[0], `${d.dose} | ${d.caution}`]))[id];
@@ -46,6 +46,16 @@ const casos = [
   ['agitacion', /con QT normal, quetiapina/, /ninguna de las dos: quetiapina/],
   ['hepato-embarazo', /Con hipoglucemia, primero la glucosa/, /Siempre dar Tiamina ANTES/],
   ['otitis', /Amoxicilina-clavulánico 875\/125 mg VO c\/12 h × 7 días en adultos y desde los 40 kg/, /80–90 mg\/kg\/día \(comp\. de amox\.\)/],
+  ['abdomen-ginecologico', /Clindamicina 900 mg IV c\/8h \(diluida, en 30 min, nunca en bolo/, null],
+  ['trauma-menor', /Clindamicina 900 mg IV c\/8 h \(diluida, en 30 min, nunca en bolo/, null],
+  ['celulitis', /TMP-SMX 160\/800 mg c\/12 h × 5–7 días \(no si toma metotrexato; con acenocumarol, controlar el RIN\).*primera opción si toma IECA, ARA II o espironolactona/, null],
+  ['mordeduras', /no si toma metotrexato, IECA, ARA II o espironolactona\)\. Con metotrexato, tampoco ciprofloxacina: levofloxacina\. Con acenocumarol, controlar el RIN/, null],
+  ['brucelosis', /160\/800 mg c\/12h \(no si toma metotrexato; si toma IECA, ARA II o espironolactona, controlar el potasio/, /Si no puede recibir doxiciclina: /],
+  ['meningitis', /No con alergia a sulfas\. Si toma metotrexato, en el embarazo/, null],
+  ['herpes-zoster', /Aciclovir IV ya, la primera completa y las demás según el clearance/, /IV ya, ajustado al clearance/],
+  ['herpes-zoster', /Solo con clearance bajo y sin fiebre.*suspender el antiviral/, /nada de eso/],
+  ['herpes-zoster', /Con obesidad, los mg\/kg van por el peso ajustado/, null],
+  ['abuso-sexual', /Darunavir\/ritonavir.*Nunca con ergotamina/, null],
 ];
 for (const [id, si, no] of casos) test(`${id}: ${String(si).slice(1, 48)}`, () => {
   const t = plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
@@ -75,4 +85,11 @@ test('la tabla de drogas dice lo mismo que los módulos', () => {
   assert.match(tabla('Ceftriaxona'), /no junto con Ringer lactato ni calcio IV.*La preparada con lidocaína, solo IM: nunca por vena/);
   assert.match(tabla('Clindamicina'), /en 20 min o más.*nunca en bolo/);
   assert.match(tabla('Ciprofloxacina'), /No con tizanidina/);
+  assert.match(tabla('Clindamicina'), /C\. difficile: suspender la clindamicina y no dar loperamida/);
+  assert.match(tabla('Metronidazol'), /en 30–60 min, nunca en bolo.*Child-Pugh C\), la mitad.*controlar el RIN/);
+});
+test('la clindamicina por vena dice a qué velocidad en todos los módulos que la indican', () => {
+  const ids = readdirSync(new URL('../content/modules', import.meta.url)).filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5)).filter((id) => /Clindamicina (600|900)[^.;]{0,8} mg IV/.test(plano(leer(`modules/${id}.html`))));
+  assert.ok(ids.length >= 6, ids.join());
+  for (const id of ids) assert.match(plano(leer(`modules/${id}.html`)), /[Cc]lindamicina[^.]{0,60}en (20|30) min/, id);
 });

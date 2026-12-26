@@ -5,6 +5,9 @@
   --bg2:      #1e232e;
   --bg3:      #252c3a;
   --surface:  #2c364a;
+  --fila1:    #171c26;   /* tables: dark row, light row, dark row… */
+  --fila2:    #272d3b;   /* --text3 stays ≥4.5:1 on both */
+  --fila-cab: #323a4a;
   --border:   #2b3343;
   --border2:  #3e4961;
   --text:     #e8edf6;
@@ -94,6 +97,9 @@
   --bg2:      #ffffff;
   --bg3:      #eef1f6;
   --surface:  #ffffff;
+  --fila1:    #e6ebf2;
+  --fila2:    #fbfcfe;
+  --fila-cab: #d3dbe6;
   --border:   #dfe4ec;
   --border2:  #b4bfd0;
   --text:     #141a26;

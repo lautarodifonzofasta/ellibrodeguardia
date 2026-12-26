@@ -113,7 +113,7 @@
 
 /* The ones that compare slide sideways under a fixed first column. */
 .tbl-comp th:first-child, .tbl-comp td:first-child { position: sticky; left: 0; z-index: 1; min-width: 88px; max-width: 128px; }
-.tbl-comp td:first-child { background: var(--bg2); }
+.tbl-comp td:first-child { background: inherit; }
 .tbl-sigue::before {
   content: 'Deslizá la tabla para ver el resto →'; display: block; position: sticky; left: 0;
   padding: 8px 12px 0; font-size: 12px; color: var(--text3);
