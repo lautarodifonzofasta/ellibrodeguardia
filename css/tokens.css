@@ -46,6 +46,11 @@
     radial-gradient(90% 45% at 100% 34%, rgba(232,92,64,.36) 0%, rgba(232,92,64,0) 70%),
     radial-gradient(110% 50% at 0% 0%, rgba(128,34,42,.85) 0%, rgba(128,34,42,0) 72%),
     linear-gradient(180deg, #3a1a1f 0%, #29161b 48%, #1c1519 100%);
+  /* First color of the home on a phone, also behind the clock (js/franja.js):
+     flat, because iOS can only paint one color there. And its last color. */
+  --hero-top:      #4e1c22;
+  --hero-top-0:    rgba(78,28,34,0);
+  --hero-end:      #1c1519;
   --hero-fg:       #f6eeec;
   --hero-fg2:      rgba(246,238,236,.72);
   --hero-acc:      #ff8a73;
@@ -72,7 +77,18 @@
   --t:        .15s ease;
   --sb-w:     300px;
   --top-h:    56px;
+  /* Room for the home bar of an installed iPhone, and the strip at the bottom
+     of every screen that holds the copyright line above it. */
+  --pie:      0px;
+  --foot-h:   calc(18px + var(--pie));
 }
+
+/* html.instalada: opened from its icon on an iPhone (index.html). There the page
+   runs to the very edge of the screen, and env(safe-area-inset-bottom) is 0
+   without viewport-fit=cover. Adding cover would send the app under the clock on
+   phones that already have it installed. */
+@media (max-width: 500px) and (min-height: 700px) { html.instalada { --pie: 20px; } }
+@media (max-height: 500px) and (min-width: 700px) { html.instalada { --pie: 14px; } }
 [data-theme="light"] {
   --bg:       #f4f6fa;
   --bg2:      #ffffff;
@@ -113,6 +129,9 @@
     radial-gradient(90% 45% at 100% 34%, rgba(255,138,115,.30) 0%, rgba(255,138,115,0) 70%),
     radial-gradient(110% 50% at 0% 0%, rgba(214,104,96,.16) 0%, rgba(214,104,96,0) 72%),
     linear-gradient(180deg, #fbf1ee 0%, #f8efec 48%, #f5efee 100%);
+  --hero-top:      #f8e8e5;
+  --hero-top-0:    rgba(248,232,229,0);
+  --hero-end:      #f5efee;
   --hero-fg:       #2a1a1d;
   --hero-fg2:      #675556;   /* ≥4.5:1 on the hero ground (was #6e5a5c, 4.2) */
   --hero-acc:      #bf432e;

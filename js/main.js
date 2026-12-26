@@ -9,6 +9,7 @@ import { buildSearchIndex } from './search-engine.js';
 import { initSearch } from './search.js';
 import { initTheme } from './theme.js';
 import { initRouter, goTo, currentId, reloadOnNextView } from './router.js';
+import { pintarFranja } from './franja.js';
 
 runSplash();
 installLegacyBridge();
@@ -88,12 +89,14 @@ function initSidebarToggle() {
   openBtn.addEventListener('click', () => {
     sidebarEl.classList.add('open');
     overlay.classList.add('open');
+    pintarFranja();
   });
   overlay.addEventListener('click', closeSidebar);
 }
 function closeSidebar() {
   sidebarEl.classList.remove('open');
   document.getElementById('sb-overlay').classList.remove('open');
+  pintarFranja();
 }
 
 function initScrollFab() {
