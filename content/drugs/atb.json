@@ -15,17 +15,17 @@
     {
       "name": "Ampicilina-sulbactam (Unasyn)",
       "indication": "Gram+, Gram-, anaerobios, Listeria",
-      "dose": "3 g c/6h IV, en 100 ml de SF y en 15–30 min · ClCr &lt;30: la primera completa y después c/12 h; &lt;15: c/24 h · En abdomen no va como empírica (resistencia de E. coli) · Es una penicilina: no en alérgicos"
+      "dose": "3 g c/6h IV, en 100 ml de SF y en 15–30 min · ClCr 15–29: la primera completa y después c/12 h; &lt;15: c/24 h · En abdomen no va como empírica (resistencia de E. coli) · Es una penicilina: no en alérgicos"
     },
     {
       "name": "Piperacilina-tazobactam (Tazocin)",
       "indication": "Gram+ /-, Pseudomonas, anaerobios",
-      "dose": "4,5 g c/6h IV, en 100 ml de SF y en 30 min · ClCr &lt;40: la primera completa y después c/8 h; &lt;20: c/12 h · No a la vez por la misma vía con amikacina, gentamicina ni Ringer lactato, salvo que el prospecto lo admita · Es una penicilina: no en alérgicos"
+      "dose": "4,5 g c/6h IV, en 100 ml de SF y en 30 min · ClCr 20–39: la primera completa y después c/8 h; &lt;20: c/12 h · No a la vez por la misma vía con amikacina, gentamicina ni Ringer lactato, salvo que el prospecto lo admita · Es una penicilina: no en alérgicos"
     },
     {
       "name": "Meropenem (Meropenem)",
       "indication": "Amplio espectro incluyendo BLEE",
-      "dose": "1 g c/8h IV, en 15–30 min · Meningitis: 2 g c/8h · ClCr 50 o menos: la primera completa y después c/12 h; 25 o menos: la mitad c/12 h; &lt;10: la mitad c/24 h · No con valproato: le baja el nivel y puede convulsionar"
+      "dose": "1 g c/8h IV, en 15–30 min · Meningitis: 2 g c/8h · ClCr 26–50: la primera completa y después c/12 h; 10–25: la mitad c/12 h; &lt;10: la mitad c/24 h · No con valproato: le baja el nivel y puede convulsionar"
     },
     {
       "name": "Vancomicina",
@@ -40,12 +40,12 @@
     {
       "name": "Ciprofloxacina (Cipro)",
       "indication": "Gram- incluyendo Pseudomonas, ITU",
-      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr &lt;60: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo"
+      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr 30–59: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo"
     },
     {
       "name": "Levofloxacina",
       "indication": "Neumonía atípica, ITU, Legionella",
-      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr &lt;50: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia ni con QT largo o potasio bajo"
+      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr 20–49: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia ni con QT largo o potasio bajo"
     },
     {
       "name": "Claritromicina (Klaricid)",

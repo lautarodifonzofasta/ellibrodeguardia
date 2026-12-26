@@ -33,7 +33,7 @@ const MODULOS = [
   ['higado-descompensado', /20–40 g\/día · UCI ?$/, /Terlipresina 1 mg IV c\/4–6 h.*No empezar con SpO₂ menor de 90%, disnea, sobrecarga de líquidos.*hubo muertes por falla respiratoria/],
   ['disnea', /inicio 45–60 seg\) ?O Rocuronio/, /No con hiperkalemia, miopatía, denervación, inmovilización larga o hipertermia maligna propia o familiar/],
   ['convulsiones', /1–12 mg\/kg\/h/, /1–4 mg\/kg\/h\. Más, solo por horas/],
-  ['neutropenia-febril', /Cefepime 2 g IV c\/8h ?Inestable/, /Cefepime 2 g IV c\/8h \(ClCr 30–50: c\/12h; 11–29: c\/24h/],
+  ['neutropenia-febril', /Cefepime 2 g IV c\/8h ?Inestable/, /Cefepime 2 g IV c\/8h\. Desde la segunda dosis: 2 g c\/12h con clearance de 30 a 50; 2 g c\/24h con 11 a 29/],
   ['hernia-complicada', /Midazolam 1–2 mg IV con monitoreo/, /Midazolam 1–2 mg IV en 2 min \(desde los 60 años, 0,5 mg\)/],
   ['fiebre', /preferido, seguro/, /1g c\/6h VO\/IV, de elección \(menos de 50 kg: 15 mg\/kg por dosis\)/],
   ['lumbalgia', /1g c\/6h como/, /1g c\/6h \(menos de 50 kg: 15 mg\/kg por dosis\)/],
