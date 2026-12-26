@@ -34,13 +34,13 @@
     },
     {
       "name": "Metronidazol (Flagyl)",
-      "indication": "Anaerobios, C. difficile, Giardia",
-      "dose": "500 mg c/8h IV/VO"
+      "indication": "Anaerobios, Giardia. C. difficile: primero vancomicina VO; metronidazol solo si no hay, o IV sumado a ella en la fulminante",
+      "dose": "500 mg c/8h IV/VO, por vena el frasco de 100 ml en 30–60 min, nunca en bolo · Con falla hepática grave (Child-Pugh C), la mitad · Con acenocumarol, controlar el RIN; con litio, la litemia · Sin alcohol hasta 3 días después de terminarlo"
     },
     {
       "name": "Ciprofloxacina (Cipro)",
       "indication": "Gram- incluyendo Pseudomonas, ITU",
-      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr &lt;60: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina ni teofilina, en la miastenia ni con QT largo o potasio bajo"
+      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr &lt;60: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo"
     },
     {
       "name": "Levofloxacina",
@@ -55,7 +55,7 @@
     {
       "name": "Clindamicina (Dalacin)",
       "indication": "Gram+, anaerobios, piel/tejidos blandos",
-      "dose": "600 mg c/8h IV, en 50 ml o más y en 20 min o más (900 mg, en 30 min o más); nunca en bolo: da hipotensión y paro · 300 mg c/6h VO"
+      "dose": "600 mg c/8h IV, en 50 ml o más y en 20 min o más (900 mg, en 30 min o más); nunca en bolo: da hipotensión y paro · 300 mg c/6h VO · Si aparece diarrea, incluso 2 meses después, pensar en C. difficile: suspender la clindamicina y no dar loperamida"
     },
     {
       "name": "Amikacina",
