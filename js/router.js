@@ -11,6 +11,7 @@ import { setActiveSidebarItem } from './sidebar.js';
 import { mountHome } from './home.js';
 import { resolveRedirect } from './redirects.js';
 import { fitTables } from './tablas.js';
+import { foldSources } from './fuentes.js';
 import { pintarFranja } from './franja.js';
 
 const NOT_FOUND_HTML = `<div class="view active"><div style="padding:40px;text-align:center;color:var(--text3)"><div style="font-size:32px;margin-bottom:12px">🔧</div><div style="font-size:15px;font-weight:600;margin-bottom:6px">Módulo en construcción</div><div style="font-size:13px">Disponible en la próxima actualización.</div></div></div>`;
@@ -154,6 +155,7 @@ async function render(id, container) {
     }
     renderDrugReference(container, drugsCache.index, drugsCache.categories);
     addViewHeader(container, m);
+    foldSources(container);
     return;
   }
   // Plain content module.
@@ -164,6 +166,7 @@ async function render(id, container) {
   }
   container.innerHTML = await res.text();
   if (m) addViewHeader(container, m);
+  foldSources(container);
   await mountEmbeddedCalculators(container);
   return mountEmbeddedAssists(container);
 }
