@@ -23,11 +23,20 @@ const casos = [
   ['magnesio-fosforo', /calcio muy bajo o fósforo alto/, /Con potasio >4 mEq\/L o insuficiencia renal/],
   // antieméticos, sumatriptán, quetiapina, tiamina y penicilinas (26/12/2026)
   ['hemorragia-digestiva', /mirar antes el QT y el potasio\. Eritromicina 250 mg IV en 100 ml de SF, en 20–60 min \(nunca en bolo: da arritmias; no con QT largo.*Entre 30 y 120 min antes, Eritromicina 250 mg IV en 100 ml de SF, en 20–60 min: nunca en bolo, y no con QT largo/, /Eritromicina previa/],
-  ['meningitis', /Penicilina G sódica 4 millones de UI IV c\/4 h \(nunca la benzatínica: por vena mata\) o Ceftriaxona.*La sódica, con falla renal: la primera completa y después 3 millones c\/4 h con clearance menor de 50/, /Penicilina G 4 MU/],
-  ['meningitis', /Con falla renal, la primera dosis va completa\. Las siguientes: ampicilina, c\/6 h con clearance menor de 50, c\/8 h con menos de 30 y c\/12 h con menos de 10; aciclovir/, null],
+  ['meningitis', /Penicilina G sódica 4 millones de UI IV c\/4 h \(nunca la benzatínica: por vena mata\) o Ceftriaxona.*La sódica, con falla renal: la primera completa; después, 3 millones c\/4 h con clearance menor de 50; 2 millones/, /Penicilina G 4 MU/],
+  ['meningitis', /Sin alergia a la penicilina: Ceftriaxona 2 g IV c\/12 h.*Con alergia a la penicilina, ampicilina no.*Meropenem 2 g IV c\/8 h en lugar de ceftriaxona y ampicilina; la vancomicina va igual.*máx\. 320 mg por dosis.*en 60–90 min, nunca en bolo/, /Siempre: Ceftriaxona/],
+  ['meningitis', /Con falla renal, la primera dosis va completa\. Las siguientes, según el clearance \(ml\/min\): ?Ceftriaxona: con menos de 10.*Ampicilina: c\/6 h con menos de 50; c\/8 h con menos de 30, y c\/12 h con menos de 10/, null],
+  ['itu', /Con clearance menor de 45, nitrofurantoína no: dar cefalexina 500 mg c\/12 h/, null],
+  ['lumbalgia', /No dar si toma ciprofloxacina/, null],
+  ['celulitis', /Por vena, nunca en bolo ?Vancomicina: no más de 10 mg por minuto.*Clindamicina: 600 mg en 50 ml o más, en 20 min o más/, null],
+  ['neutropenia-febril', /Vancomicina 15–20 mg\/kg IV c\/12h, a no más de 10 mg por minuto/, null],
+  ['rpm-puerperal', /Vancomicina 15–20 mg\/kg IV c\/12h, a no más de 10 mg por minuto/, null],
+  ['sepsis', /Es una penicilina, igual que la ampicilina: no en alérgicos\. En su lugar, Meropenem 1 g IV c\/8 h/, null],
+  ['ojo-rojo', /Manitol 20% 1–1,5 g\/kg IV en 30–45 min\. No con hipotensión, anuria/, null],
+  ['epoc', /no dar si toma teofilina/, null],
   ['sepsis', /Piperacilina-tazobactam: c\/8 h con clearance menor de 40 y c\/12 h con menos de 20\. Meropenem: c\/12 h con 50 o menos/, null],
   ['neumonia', /el de 875\/125 no va.*Levofloxacina: la primera de 750 mg; después, 750 mg c\/48 h con menos de 50/, /estas cambian/],
-  ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con menos de 40.*Cefalexina: máximo 1 g por día con menos de 60/, null],
+  ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con menos de 40.*Cefalexina: máximo 500 mg c\/12 h con menos de 60.*TMP-SMX: la mitad con menos de 30; con menos de 15 no se recomienda/, null],
   ['sepsis', /Claritromicina: en 250 ml y en 60 min, nunca en bolo\. No con QT largo ni con potasio o magnesio bajos/, null],
   ['neumonia', /Claritromicina y azitromicina: 500 mg en 250 ml y en 60 min.*Con QT largo, o potasio o magnesio bajos, no van claritromicina, azitromicina ni levofloxacina/, null],
   ['otitis', /Adultos: Ibuprofeno 400 mg VO c\/8 h o Paracetamol 1 g VO c\/6–8 h\. Niños: ibuprofeno 10 mg\/kg/, null],
@@ -63,5 +72,7 @@ test('la tabla de drogas dice lo mismo que los módulos', () => {
   assert.match(tabla('Claritromicina'), /nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos/);
   assert.match(tabla('Vancomicina'), /nunca en bolo \(monitorear nivel\) · Con falla renal, la primera completa/);
   assert.match(tabla('Levofloxacina'), /ni con QT largo o potasio bajo/);
+  assert.match(tabla('Ceftriaxona'), /no junto con Ringer lactato ni calcio IV.*La preparada con lidocaína, solo IM: nunca por vena/);
+  assert.match(tabla('Clindamicina'), /en 20 min o más.*nunca en bolo/);
   assert.match(tabla('Ciprofloxacina'), /No con tizanidina/);
 });

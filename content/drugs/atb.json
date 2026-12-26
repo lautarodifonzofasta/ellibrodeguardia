@@ -10,7 +10,7 @@
     {
       "name": "Ceftriaxona (Rocefín)",
       "indication": "Gram-, neumococo, meningococo, N. gonorrhoeae",
-      "dose": "1–2 g c/24h IV · Meningitis: 2 g c/12h"
+      "dose": "1–2 g c/24h IV, en 50–100 ml de SF y en 30 min o más · Meningitis: 2 g c/12h (ClCr &lt;10: hasta 2 g por día, con infectología) · Precipita con el calcio: no junto con Ringer lactato ni calcio IV, sino uno después del otro, lavando la vía con SF · La preparada con lidocaína, solo IM: nunca por vena"
     },
     {
       "name": "Ampicilina-sulbactam (Unasyn)",
@@ -40,7 +40,7 @@
     {
       "name": "Ciprofloxacina (Cipro)",
       "indication": "Gram- incluyendo Pseudomonas, ITU",
-      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr &lt;60: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, en la miastenia ni con QT largo o potasio bajo"
+      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr &lt;60: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina ni teofilina, en la miastenia ni con QT largo o potasio bajo"
     },
     {
       "name": "Levofloxacina",
@@ -55,12 +55,12 @@
     {
       "name": "Clindamicina (Dalacin)",
       "indication": "Gram+, anaerobios, piel/tejidos blandos",
-      "dose": "600 mg c/8h IV · 300 mg c/6h VO"
+      "dose": "600 mg c/8h IV, en 50 ml o más y en 20 min o más (900 mg, en 30 min o más); nunca en bolo: da hipotensión y paro · 300 mg c/6h VO"
     },
     {
       "name": "Amikacina",
       "indication": "Gram- (incluyendo resistentes), bacterias sinérgico",
-      "dose": "15–20 mg/kg c/24h IV (dosis única diaria) · Con falla renal, la primera completa; las demás, según nivel"
+      "dose": "15–20 mg/kg c/24h IV, en 30–60 min (dosis única diaria) · Con falla renal, la primera completa; las demás, según nivel"
     }
   ]
 }

@@ -30,7 +30,7 @@
       "name": "Valproato sódico (Depakene)",
       "indication": "Status epiléptico 2ª línea",
       "dose": "40 mg/kg IV en 10 min (máx 3000 mg)",
-      "caution": "No con hepatopatía, embarazo posible, pancreatitis ni enfermedad mitocondrial"
+      "caution": "No con hepatopatía, embarazo posible, pancreatitis ni enfermedad mitocondrial. Con meropenem o ertapenem pierde efecto y vuelven las convulsiones: cambiar uno de los dos"
     },
     {
       "name": "Levetiracetam (Keppra)",
