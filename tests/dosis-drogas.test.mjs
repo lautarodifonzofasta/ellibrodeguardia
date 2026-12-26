@@ -36,7 +36,7 @@ const casos = [
   ['epoc', /no dar si toma teofilina/, null],
   ['sepsis', /Piperacilina-tazobactam: c\/8 h con clearance de 20 a 39 y c\/12 h con menos de 20\. Meropenem: c\/12 h con 26 a 50/, null],
   ['neumonia', /el de 875\/125 no va.*Levofloxacina: la primera de 750 mg; después, 750 mg c\/48 h con 20 a 49/, /estas cambian/],
-  ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con 20 a 39.*Cefalexina: máximo 500 mg c\/12 h con 30 a 59.*TMP-SMX: la mitad con menos de 30; con menos de 15 no se recomienda/, null],
+  ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con 20 a 39.*Cefalexina: máximo 500 mg c\/12 h con 30 a 59.*TMP-SMX: la mitad con 15 a 29; con menos de 15 no se recomienda/, null],
   ['sepsis', /Claritromicina: en 250 ml y en 60 min, nunca en bolo\. No con QT largo ni con potasio o magnesio bajos/, null],
   ['neumonia', /Claritromicina y azitromicina: 500 mg en 250 ml y en 60 min.*Con QT largo, o potasio o magnesio bajos, no van claritromicina, azitromicina ni levofloxacina/, null],
   ['otitis', /Adultos: Ibuprofeno 400 mg VO c\/8 h o Paracetamol 1 g VO c\/6–8 h\. Niños: ibuprofeno 10 mg\/kg/, null],
@@ -101,9 +101,36 @@ test('la clindamicina por vena dice a qué velocidad en todos los módulos que l
   assert.ok(ids.length >= 6, ids.join());
   for (const id of ids) assert.match(plano(leer(`modules/${id}.html`)), /[Cc]lindamicina[^.]{0,60}en (20|30) min/, id);
 });
+const PISADOS = [
+  /c\/\d+ h con (?:clearance menor de|menos de) \d+[;,y ]+(?:y )?(?:la mitad )?c\/\d+ h con menos de/,
+  /la mitad con menos de \d+; con menos de \d+/,
+  /(?:ClCr|[Cc]learance) (?:<|&lt;|menor de )\s*\d+: [^.;·]{0,40}[.;·] ?(?:[Cc]on )?(?:<|&lt;|menos de)\s*\d+/,
+  /(\d+)[–-](\d+): [^;.]{3,40}[;.] ?(?:[Cc]learance )?(\d+)[–-]\1:/,
+  /con (\d+)[–-]\d+, [^;]{3,20}; (\d+)[–-]\1,/,
+];
 test('los cortes de clearance van en franjas: ninguno se pisa con el siguiente', () => {
   for (const f of readdirSync(new URL('../content/modules', import.meta.url)).filter((x) => x.endsWith('.html'))) {
     const t = plano(leer(`modules/${f}`));
-    assert.doesNotMatch(t, /c\/\d+ h con (?:clearance menor de|menos de) \d+[;,y ]+(?:y )?(?:la mitad )?c\/\d+ h con menos de/, f);
+    for (const x of PISADOS) assert.doesNotMatch(t, x, f);
   }
+  for (const f of readdirSync(new URL('../content/drugs', import.meta.url)).filter((x) => x.endsWith('.json'))) for (const x of PISADOS) assert.doesNotMatch(leer(`drugs/${f}`), x, f);
+});
+test('lo que marcó la última lectura del 26/12 a la noche', () => {
+  const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
+  assert.match(t('dolor-toracico'), /ClCr de 15 a 29: 1 mg\/kg una vez por día\. Con menos de 15 no va la enoxaparina/);
+  assert.match(t('tvp'), /De elección en embarazo\. Clearance de 15 a 29: una vez por día; con menos de 15 no va: heparina sódica.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
+  assert.match(t('herpes-genital'), /Valaciclovir, con 10 a 29: el esquema de 1 g c\/12 h pasa a 1 g por día/);
+  assert.match(t('sinusitis'), /Con clearance menor de 30, el de 875\/125 no va/);
+  assert.match(t('trauma-menor'), /la clindamicina del paso 1 \(si la alergia fue leve, sumada a la cefazolina\)/);
+  assert.match(t('herpes-zoster'), /con 25–49, c\/12 h; 10–24, c\/24 h; menos de 10, la mitad c\/24 h.*En diálisis, la dosis más baja de cada uno/);
+  assert.match(t('herpes-zoster'), /Duloxetina 30–60 mg\/día VO ?Moderada\. No con clearance menor de 30/);
+  assert.match(t('herpes-genital'), /Famciclovir: con 40 a 59 solo cambia el esquema de 1 g c\/12 h, que pasa a 500 mg c\/12 h/);
+  assert.match(t('neumonia'), /con clearance de 31 a 60, 30 mg c\/12 h; de 11 a 30, 30 mg por día; en diálisis, 30 mg ya y al terminar cada sesión/);
+  assert.match(t('neutropenia-febril'), /Piperacilina-tazobactam 4,5 g IV c\/6h\. Desde la segunda dosis: c\/8h con clearance de 20 a 39; c\/12h con menos de 20/);
+  for (const id of ['neutropenia-febril', 'otitis']) assert.match(t(id), /30 a 59/, id);
+  assert.match(t('brucelosis'), /Con ictericia, ni rifampicina ni trimetoprima-sulfametoxazol: el esquema lo elige infectología/);
+  assert.match(t('sinusitis'), /Ibuprofeno 400–600 mg c\/8h: no con riñón afectado, deshidratación, embarazo.*Doxiciclina 100 mg c\/12 h \(no en el embarazo/);
+  for (const id of ['ginecoobs', 'hta-gestacional']) assert.match(t(id), /Con clearance menor de 30: 1 g\/h como máximo.*20 g en 48 h contando la carga: a las 15 h hay que cortarla/, id);
+  assert.match(t('higado-descompensado'), /es una penicilina: con alergia, meropenem; con Stevens-Johnson, necrólisis o DRESS previos, ningún betalactámico.*Piperacilina-tazobactam: c\/8 h con 20 a 39; c\/12 h con menos de 20/);
+  for (const d of ['Ciprofloxacina', 'Levofloxacina', 'Claritromicina']) assert.match(tabla(d), /Con acenocumarol, controlar el RIN/, d);
 });

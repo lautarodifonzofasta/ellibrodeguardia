@@ -40,17 +40,17 @@
     {
       "name": "Ciprofloxacina (Cipro)",
       "indication": "Gram- incluyendo Pseudomonas, ITU",
-      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr 30–59: máx 500 mg c/12h VO; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo"
+      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr 30–59: máx 500 mg VO o 400 mg IV c/12 h; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Levofloxacina",
       "indication": "Neumonía atípica, ITU, Legionella",
-      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr 20–49: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia ni con QT largo o potasio bajo"
+      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr 20–49: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia ni con QT largo o potasio bajo · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Claritromicina (Klaricid)",
       "indication": "Atípicos, S. pyogenes, H. pylori",
-      "dose": "500 mg c/12h IV/VO, por vena en 250 ml y en 60 min, nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos; tampoco con colchicina, simvastatina, ergotamina ni ticagrelor"
+      "dose": "500 mg c/12h IV/VO, por vena en 250 ml y en 60 min, nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos; tampoco con colchicina, simvastatina, ergotamina ni ticagrelor · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Clindamicina (Dalacin)",
