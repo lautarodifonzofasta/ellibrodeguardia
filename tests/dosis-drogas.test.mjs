@@ -32,14 +32,14 @@ const casos = [
   ['neutropenia-febril', /Vancomicina 15–20 mg\/kg IV c\/12h, a no más de 10 mg por minuto/, null],
   ['rpm-puerperal', /Vancomicina 15–20 mg\/kg IV c\/12h, a no más de 10 mg por minuto/, null],
   ['sepsis', /Es una penicilina, igual que la ampicilina: no en alérgicos\. En su lugar, Meropenem 1 g IV c\/8 h/, null],
-  ['ojo-rojo', /Manitol 20% 1–1,5 g\/kg IV en 30–45 min\. No con hipotensión, anuria/, null],
+  ['ojo-rojo', /Manitol 20% 1–1,5 g\/kg IV en 30–45 min\. No en diálisis ni si no orina, ni con hipotensión/, null],
   ['epoc', /no dar si toma teofilina/, null],
   ['sepsis', /Piperacilina-tazobactam: c\/8 h con clearance de 20 a 39 y c\/12 h con menos de 20\. Meropenem: c\/12 h con 26 a 50/, null],
   ['neumonia', /el de 875\/125 no va.*Levofloxacina: la primera de 750 mg; después, 750 mg c\/48 h con 20 a 49/, /estas cambian/],
   ['celulitis', /Con el riñón enfermo, la dosis cambia.*Piperacilina-tazobactam: c\/8 h con 20 a 39.*Cefalexina: máximo 500 mg c\/12 h con 30 a 59.*TMP-SMX: la mitad con 15 a 29; con menos de 15 no se recomienda/, null],
   ['sepsis', /Claritromicina: en 250 ml y en 60 min, nunca en bolo\. No con QT largo ni con potasio o magnesio bajos/, null],
   ['neumonia', /Claritromicina y azitromicina: 500 mg en 250 ml y en 60 min.*Con QT largo, o potasio o magnesio bajos, no van claritromicina, azitromicina ni levofloxacina/, null],
-  ['otitis', /Adultos: Ibuprofeno 400 mg VO c\/8 h o Paracetamol 1 g VO c\/6–8 h\. Niños: ibuprofeno 10 mg\/kg/, null],
+  ['otitis', /Paracetamol 1 g VO c\/6–8 h o Ibuprofeno 400 mg VO c\/8 h\. Con embarazo.*solo paracetamol\. Niños: ibuprofeno 10 mg\/kg/, null],
   ['oclusion-intestinal', /Ondansetrón 4–8 mg IV \(mirar el QT y el potasio\)/, null],
   ['cefalea', /IMAO \(tampoco hasta 2 semanas después de dejarlo\)/, null],
   ['cefalea', /hasta 2 inyecciones en 24 h, con 1 h o más entre una y otra/, null],
@@ -88,7 +88,7 @@ test('la tabla de drogas dice lo mismo que los módulos', () => {
   assert.match(tabla('Meropenem'), /ClCr 26–50: la primera completa y después c\/12 h.*No con valproato/);
   assert.match(tabla('Levofloxacina'), /ClCr 20–49: 750 mg c\/48 h/);
   assert.match(tabla('Claritromicina'), /nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos/);
-  assert.match(tabla('Vancomicina'), /nunca en bolo \(monitorear nivel\) · Con falla renal, la primera completa/);
+  assert.match(tabla('Vancomicina'), /nunca en bolo \(monitorear nivel\).*Con falla renal, la primera completa/);
   assert.match(tabla('Levofloxacina'), /ni con QT largo o potasio bajo/);
   assert.match(tabla('Ceftriaxona'), /no junto con Ringer lactato ni calcio IV.*La preparada con lidocaína, solo IM: nunca por vena/);
   assert.match(tabla('Clindamicina'), /en 20 min o más.*nunca en bolo/);
@@ -118,11 +118,11 @@ test('los cortes de clearance van en franjas: ninguno se pisa con el siguiente',
 test('lo que marcó la última lectura del 26/12 a la noche', () => {
   const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
   assert.match(t('dolor-toracico'), /ClCr de 15 a 29: 1 mg\/kg una vez por día\. Con menos de 15 no va la enoxaparina/);
-  assert.match(t('tvp'), /De elección en embarazo\. Clearance de 15 a 29: una vez por día; con menos de 15 no va: heparina sódica.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
+  assert.match(t('tvp'), /De elección en embarazo\. Clearance de 15 a 29: una vez por día; con menos de 15 la enoxaparina no va; mejor heparina sódica.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
   assert.match(t('herpes-genital'), /Valaciclovir, con 10 a 29: el esquema de 1 g c\/12 h pasa a 1 g por día/);
   assert.match(t('sinusitis'), /Con clearance menor de 30, el de 875\/125 no va/);
   assert.match(t('trauma-menor'), /la clindamicina del paso 1 \(si la alergia fue leve, sumada a la cefazolina\)/);
-  assert.match(t('herpes-zoster'), /con 25–49, c\/12 h; 10–24, c\/24 h; menos de 10, la mitad c\/24 h.*En diálisis, la dosis más baja de cada uno/);
+  assert.match(t('herpes-zoster'), /con 25–49, c\/12 h; 10–24, c\/24 h; menos de 10, la primera completa y después la mitad c\/24 h.*En diálisis, la dosis más baja de cada uno/);
   assert.match(t('herpes-zoster'), /Duloxetina 30–60 mg\/día VO ?Moderada\. No con clearance menor de 30/);
   assert.match(t('herpes-genital'), /Famciclovir: con 40 a 59 solo cambia el esquema de 1 g c\/12 h, que pasa a 500 mg c\/12 h/);
   assert.match(t('neumonia'), /con clearance de 31 a 60, 30 mg c\/12 h; de 11 a 30, 30 mg por día; en diálisis, 30 mg ya y al terminar cada sesión/);
@@ -130,7 +130,7 @@ test('lo que marcó la última lectura del 26/12 a la noche', () => {
   for (const id of ['neutropenia-febril', 'otitis']) assert.match(t(id), /30 a 59/, id);
   assert.match(t('brucelosis'), /Con ictericia, ni rifampicina ni trimetoprima-sulfametoxazol: el esquema lo elige infectología/);
   assert.match(t('sinusitis'), /Ibuprofeno 400–600 mg c\/8h: no con riñón afectado, deshidratación, embarazo.*Doxiciclina 100 mg c\/12 h \(no en el embarazo/);
-  for (const id of ['ginecoobs', 'hta-gestacional']) assert.match(t(id), /Con clearance menor de 30: 1 g\/h como máximo.*20 g en 48 h contando la carga: a las 15 h hay que cortarla/, id);
+  for (const id of ['ginecoobs', 'hta-gestacional']) assert.match(t(id), /[Cc]on clearance menor de 30: 1 g\/h como máximo.*20 g en 48 h contando la carga: se corta a las 15 h/, id);
   assert.match(t('higado-descompensado'), /es una penicilina: con alergia, meropenem; con Stevens-Johnson, necrólisis o DRESS previos, ningún betalactámico.*Piperacilina-tazobactam: c\/8 h con 20 a 39; c\/12 h con menos de 20/);
   for (const d of ['Ciprofloxacina', 'Levofloxacina', 'Claritromicina']) assert.match(tabla(d), /Con acenocumarol, controlar el RIN/, d);
 });

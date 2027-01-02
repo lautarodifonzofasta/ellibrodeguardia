@@ -11,7 +11,7 @@
     {
       "name": "Morfina",
       "indication": "Dolor severo, IAM",
-      "dose": "0,05–0,1 mg/kg IV (máx 10 mg); después, 2–3 mg c/5–10 min · IAM: 2–4 mg IV c/5–15 min, hasta 10 mg en total, si no cede con nitratos · 5–10 mg SC/IM c/4 h, no en shock · Desde los 65 años, la mitad",
+      "dose": "0,05–0,1 mg/kg IV (máx 10 mg); después, 2–3 mg c/5–10 min · IAM: 2–4 mg IV c/5–15 min, hasta 10 mg en total, si no cede con nitratos · 5–10 mg SC/IM c/4 h, no en shock · Desde los 65 años, la mitad · Hipotenso o sangrando: 2–3 mg por vez, desde la primera",
       "caution": "Parar si el dolor cede, si se duerme o si respira menos de 12. Menos dosis si tomó alcohol o sedantes. Riñón afectado: mejor fentanilo. Antídoto: naloxona."
     },
     {
@@ -23,8 +23,8 @@
     {
       "name": "Tramadol (Tramadol)",
       "indication": "Dolor moderado-severo",
-      "dose": "50–100 mg IV o IM c/6–8 h, por vena en 2–3 min · 50–100 mg VO c/6–8 h (el de liberación prolongada, c/12 h) · Máx 400 mg/día; más de 75 años, 300; ClCr &lt;30, 200 y c/12 h",
-      "caution": "No con IMAO, epilepsia, otro opioide (metadona incluida), embarazo ni intoxicado con alcohol o sedantes. Con ISRS, duales o tricíclicos, convulsiones y síndrome serotoninérgico"
+      "dose": "50–100 mg IV o IM c/6–8 h, por vena en 2–3 min · 50–100 mg VO c/6–8 h (el de liberación prolongada, c/12 h) · Máx 400 mg/día; más de 75 años, 300; ClCr 10–29, 200 y c/12 h; &lt;10, no va",
+      "caution": "No con IMAO, epilepsia, otro opioide (metadona incluida), embarazo ni intoxicado con alcohol o sedantes. Con ISRS, duales o tricíclicos, convulsiones y síndrome serotoninérgico. Si la creatinina está subiendo o casi no orina: fentanilo"
     },
     {
       "name": "Ketorolac (Toradol)",
@@ -53,14 +53,14 @@
     {
       "name": "Naloxona (Narcan)",
       "indication": "Intoxicación por opiáceos",
-      "dose": "0,04–0,4 mg IV y titular c/2–3 min hasta FR ≥12 · En apnea: ventilar con bolsa y máscara, y 2 mg IV o IM (5 ampollas de 0,4 mg; nasal, solo con spray) · Si recae: infusión por hora de dos tercios de la dosis que funcionó",
-      "caution": "Dura menos que el opioide: vigilar 6 h desde la última dosis, 12 o más si es de acción larga. Precipita abstinencia"
+      "dose": "0,04–0,4 mg IV y titular c/2–3 min hasta FR ≥12 · En apnea: ventilar con bolsa y máscara, y 2 mg IV o IM (5 ampollas de 0,4 mg; nasal, solo con spray), repetir c/2–3 min · Si recae: repetir el total que funcionó y seguir con infusión, dos tercios de ese total por hora",
+      "caution": "Dura menos que el opioide: vigilar 6 h desde la última dosis, 12 o más si es de acción larga. Con 10 mg sin respuesta, buscar otra causa. Precipita abstinencia"
     },
     {
       "name": "Lidocaína (Xylocaína)",
       "indication": "Anestesia local, antiarrítmico",
-      "dose": "Infiltración: 1–2% s/adrenalina, máx 4,5 mg/kg y nunca más de 300 mg (desde 67 kg: 30 ml al 1% o 15 al 2%; con 50 kg: 22 ml al 1% u 11 al 2%) · Arritmia: 1–1,5 mg/kg IV; si hay que repetir, 0,5–0,75 mg/kg",
-      "caution": "Convulsiones y cardiotoxicidad si sobredosis"
+      "dose": "Infiltración: 1–2% s/adrenalina, máx 4,5 mg/kg y nunca más de 300 mg (desde 67 kg: 30 ml al 1% o 15 al 2%; con 50 kg: 22 ml al 1% u 11 al 2%) · Paro con FV o TV: 1–1,5 mg/kg IV en bolo; si sigue, 0,5–0,75 mg/kg una sola vez más",
+      "caution": "Hormigueo en la boca o zumbido: parar. Si convulsiona o entra en paro: emulsión lipídica"
     },
     {
       "name": "Ondansetrón (Zofran)",

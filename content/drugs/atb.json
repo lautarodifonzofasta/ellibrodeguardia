@@ -30,7 +30,7 @@
     {
       "name": "Vancomicina",
       "indication": "MRSA, Gram+ resistentes",
-      "dose": "15–20 mg/kg c/8–12h IV (máx 2 g por dosis), a no más de 10 mg/min (1 g en 100 min), nunca en bolo (monitorear nivel) · Con falla renal, la primera completa; las demás, según nivel"
+      "dose": "15–20 mg/kg c/8–12h IV (máx 2 g por dosis; en la sepsis, la primera de 25–30 mg/kg, máx 3 g), a no más de 10 mg/min (1 g en 100 min), nunca en bolo (monitorear nivel) · Con un betalactámico precipita: lavar la vía entre uno y otro · Con falla renal, la primera completa; las demás, según nivel"
     },
     {
       "name": "Metronidazol (Flagyl)",
@@ -40,17 +40,17 @@
     {
       "name": "Ciprofloxacina (Cipro)",
       "indication": "Gram- incluyendo Pseudomonas, ITU",
-      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr 30–59: máx 500 mg VO o 400 mg IV c/12 h; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia ni con QT largo o potasio bajo · Con acenocumarol, controlar el RIN"
+      "dose": "400 mg c/12h IV, en 60 min · 500 mg c/12h VO (Pseudomonas: 750 mg c/12h VO) · ClCr 30–59: máx 500 mg VO o 400 mg IV c/12 h; &lt;30: 500 mg VO o 400 mg IV c/24 h · No con tizanidina, teofilina ni metotrexato, en la miastenia, la epilepsia, con aneurisma de aorta ni con QT largo o potasio bajo · Con insulina o sulfonilureas, hipoglucemia grave · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Levofloxacina",
       "indication": "Neumonía atípica, ITU, Legionella",
-      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr 20–49: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia ni con QT largo o potasio bajo · Con acenocumarol, controlar el RIN"
+      "dose": "750 mg c/24h IV/VO, por vena en 90 min · ClCr 20–49: 750 mg c/48 h; &lt;20: la primera de 750 mg y después 500 mg c/48 h · No en la miastenia, la epilepsia, con aneurisma de aorta ni con QT largo o potasio bajo · Con insulina o sulfonilureas, hipoglucemia grave · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Claritromicina (Klaricid)",
       "indication": "Atípicos, S. pyogenes, H. pylori",
-      "dose": "500 mg c/12h IV/VO, por vena en 250 ml y en 60 min, nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos; tampoco con colchicina, simvastatina, ergotamina ni ticagrelor · Con acenocumarol, controlar el RIN"
+      "dose": "500 mg c/12h IV/VO, por vena en 250 ml y en 60 min, nunca en bolo · ClCr &lt;30: la mitad · No con QT largo ni con potasio o magnesio bajos; tampoco con colchicina, simvastatina, lovastatina, ergotamina, ticagrelor, domperidona ni quetiapina · Con acenocumarol, controlar el RIN"
     },
     {
       "name": "Clindamicina (Dalacin)",
@@ -60,7 +60,7 @@
     {
       "name": "Amikacina",
       "indication": "Gram- (incluyendo resistentes), bacterias sinérgico",
-      "dose": "15–20 mg/kg c/24h IV, en 30–60 min (dosis única diaria) · Con falla renal, la primera completa; las demás, según nivel"
+      "dose": "15–20 mg/kg c/24h IV, en 30–60 min (máx 1.500 mg por día) · Con falla renal, la primera completa; las demás, según nivel · No con miastenia"
     }
   ]
 }

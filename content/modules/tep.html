@@ -32,7 +32,7 @@
   <div class="card"><div class="card-header"><div class="card-ico ico-blue">📊</div><div class="card-header-text"><div class="card-title">Score de Wells para TEP</div></div></div>
   <div class="card-body">
     <div data-calculator="calc-wells-tep"></div>
-    <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><strong>D-dímero</strong> solo útil si probabilidad baja/moderada. Alto D-dímero sin TC <em>no confirma</em> TEP. En &gt;50 años: usar umbral ajustado = edad × 10 mcg/L.</div></div>
+    <div class="cl cl-a mt-8"><div class="cl-ico">⚠️</div><div class="cl-body"><strong>D-dímero</strong> solo útil si probabilidad baja/moderada. Alto D-dímero sin TC <em>no confirma</em> TEP. Desde los 50 años, el corte es edad × 10 (en ng/ml FEU, no DDU).</div></div>
     <div class="sec-hd mt-12"><div class="sec-hd-lbl">ECG en TEP</div><div class="sec-hd-line"></div></div>
     <ul class="bullets">
       <li>Más frecuente: <strong>taquicardia sinusal</strong></li>
@@ -48,18 +48,18 @@
     <div class="tab" data-tab-grp="tep2" onclick="switchTab(this,'tep2','tep-submas')">Riesgo intermedio / bajo</div>
   </div>
   <div id="tep-masivo" class="tab-pane on">
-    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo = paro cardíaco, shock obstructivo (PAS &lt;90 o vasopresores + hipoperfusión), o PAS &lt;90 / caída ≥40 mmHg durante más de 15 min no explicada por arritmia, hipovolemia o sepsis</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta. Empezar <span class="drug">HNF IV</span> con bolo ajustado a peso apenas se sospecha.</div></div>
+    <div class="cl cl-r"><div class="cl-ico">🚨</div><div class="cl-body"><span class="cl-title">TEP de alto riesgo = paro cardíaco, shock obstructivo (PAS &lt;90 o vasopresores + hipoperfusión), o PAS &lt;90 / caída ≥40 mmHg durante más de 15 min no explicada por arritmia, hipovolemia o sepsis</span>Trombolisis sistémica INMEDIATA salvo contraindicación absoluta. Empezar <span class="drug">HNF IV</span>, <span class="dose">80 UI/kg en bolo (máx 10.000 UI)</span>, apenas se sospecha. Con trombocitopenia por heparina, actual o previa, la heparina no va: hematología ya.</div></div>
     <div class="card"><div class="card-body">
       <div class="algo">
         <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Trombolisis sistémica</div><div class="step-body">
           <span class="drug">Alteplase (rtPA)</span> <span class="dose">10 mg en bolo en 1–2 min + 90 mg en 2 h</span> (menos de 65 kg: total máximo <span class="dose">1,5 mg/kg</span>). En paro: <span class="dose">50 mg en bolo</span> (<a class="xref" href="#pcr" onclick="navId('pcr');return false">ver PCR</a>)<br>
-          O <span class="drug">Estreptoquinasa</span> <span class="dose">250.000 UI IV en 30 min → 100.000 UI/h durante 12–24 h</span> (o 1,5 millones UI en 2 h)<br>
+          O <span class="drug">Estreptoquinasa</span> <span class="dose">1.500.000 UI IV en 2 h</span>. Si ya la recibió alguna vez, no va<br>
           <strong>Contraindicaciones absolutas (ESC 2019):</strong> ACV hemorrágico o de origen desconocido, ACV isquémico &lt;6 meses, neoplasia del SNC, trauma mayor, cirugía o TEC &lt;3 semanas, diátesis hemorrágica, sangrado activo<br><strong>Relativas:</strong> AIT &lt;6 meses, anticoagulación oral, embarazo o 1.ª semana posparto, punción no compresible, RCP traumática, PAS &gt;180, hepatopatía avanzada, endocarditis, úlcera péptica activa<br>Si no se puede trombolizar: embolectomía quirúrgica o tratamiento por catéter
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Anticoagulación post-trombolisis</div><div class="step-body">Con estreptoquinasa: suspender la HNF durante la infusión. Al terminar el trombolítico, medir KPTT y (re)iniciar la infusión de HNF sin bolo cuando sea &lt;2× el control; ajustar a 1,5–2,5×</div></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-c"><div class="step-title">Soporte hemodinámico</div><div class="step-body">
-          <span class="drug">Noradrenalina</span> <span class="dose">0,2–1 mcg/kg/min</span> si hipotensión refractaria<br>
-          Cuidado con volemización: el VD dilatado empeora si sobrecarga
+          <span class="drug">Noradrenalina</span> apenas la PAM baja de 65: <span class="dose">0,05–0,1 mcg/kg/min</span>, y ajustar cada 5 min<br>
+          Volumen: no más de 500 ml en total, o el ventrículo derecho empeora
         </div></div></div>
       </div>
     </div></div>
@@ -69,9 +69,10 @@
       <div class="algo">
         <div class="step"><div class="step-n">1</div><div class="step-c"><div class="step-title">Anticoagulación inmediata</div><div class="step-body">
           <span class="drug">Enoxaparina</span> <span class="dose">1 mg/kg SC c/12h</span> (de elección frente a la HNF en la mayoría)<br>
-          O <span class="drug">HNF IV</span> <span class="dose">80 UI/kg en bolo → 18 UI/kg/h</span> (KPTT 1,5–2,5× el control) si hay inestabilidad o reperfusión prevista, depuración de creatinina &lt;30 ml/min u obesidad extrema<br>
+          O <span class="drug">HNF IV</span> <span class="dose">80 UI/kg en bolo (máx 10.000 UI) → 18 UI/kg/h</span> (KPTT 1,5–2,5× el control) si hay inestabilidad o reperfusión prevista, depuración de creatinina &lt;30 ml/min u obesidad extrema<br>
           O por boca, desde el primer día: <span class="drug">Rivaroxabán</span> <span class="dose">15 mg c/12 h × 21 días → 20 mg/día</span>, siempre con comida, o <span class="drug">Apixabán</span> <span class="dose">10 mg c/12 h × 7 días → 5 mg c/12 h</span><br>
-          <strong>No dar directos:</strong> inestable o si puede necesitar trombólisis, embarazo, lactancia, síndrome antifosfolipídico, válvula mecánica, depuración &lt;15 ml/min, cirrosis Child C (rivaroxabán, ni con B) ni con rifampicina, carbamazepina, fenitoína o ritonavir. Ahí, enoxaparina; pero HNF si está inestable, puede necesitar trombólisis o tiene depuración &lt;30 ml/min. Lista completa y cuándo sumar acenocumarol: <a class="xref" href="#tvp" onclick="navId('tvp');return false">TVP</a>
+          <strong>Con trombocitopenia por heparina, actual o previa,</strong> no van ni la enoxaparina ni la HNF: fondaparinux SC una vez por día (<span class="dose">5 mg</span> con menos de 50 kg, <span class="dose">7,5 mg</span> de 50 a 100 kg, <span class="dose">10 mg</span> con más de 100 kg; con clearance menor de 30 no va) o, si está estable, rivaroxabán o apixabán. Con hematología<br>
+          <strong>No dar directos:</strong> inestable o si puede necesitar trombólisis, embarazo, lactancia, síndrome antifosfolipídico, válvula mecánica, depuración &lt;15 ml/min, cirrosis Child C (rivaroxabán, ni con B) ni con rifampicina, carbamazepina, fenitoína o ritonavir. Ahí, enoxaparina; pero HNF si está inestable, puede necesitar trombólisis o tiene depuración &lt;30 ml/min. <strong>Con trombocitopenia por heparina, ninguna de las dos:</strong> si tampoco puede recibir fondaparinux ni directos, hematología ya, para argatrobán o bivalirudina. Lista completa y cuándo sumar acenocumarol: <a class="xref" href="#tvp" onclick="navId('tvp');return false">TVP</a>
         </div></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">Decisión de internación — score sPESI</div><div class="step-body">
           <strong>sPESI = 0</strong>, sin disfunción del VD (eco o TC) y con troponina normal → candidato a alta precoz si no hay comorbilidad grave y están asegurados el seguimiento y la anticoagulación<br>
@@ -99,4 +100,4 @@
 </tbody></table></div>
 <p class="mt-8">Se agrega «R» si tiene hipoxemia, taquipnea o pide cada vez más oxígeno. Sin hemodinamia: trombolizar acá al que se deteriora y no trasladarlo inestable.</p>
 </div></div>
-<p class="src-line">Fuentes: Konstantinides et al., guía ESC de TEP agudo, Eur Heart J 2020;41:543 (tablas 4 y 10) · registro de TEP de alto riesgo, J Am Coll Cardiol 2024;83:35 (mortalidad) · AEMPS, ficha técnica de alteplasa (bolo y tope por peso) · Creager et al., AHA/ACC 2026 (TEP), Circulation 2026;153:e977 · Maan et al., TEP en centros sin hemodinamia, Crit Care Resusc 2026;28:100218. Revisión: 2026-12.</p>
+<p class="src-line">Fuentes: Konstantinides et al., guía ESC de TEP agudo, Eur Heart J 2020;41:543 (tablas 4 y 10) · registro de TEP de alto riesgo, J Am Coll Cardiol 2024;83:35 (mortalidad) · AEMPS, ficha técnica de alteplasa (bolo y tope por peso) · Creager et al., AHA/ACC 2026 (TEP), Circulation 2026;153:e977 · Maan et al., TEP en centros sin hemodinamia, Crit Care Resusc 2026;28:100218. Revisión: 2027-01.</p>

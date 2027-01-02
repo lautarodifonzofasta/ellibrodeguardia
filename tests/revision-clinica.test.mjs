@@ -129,7 +129,7 @@ test('hydralazine IV: 20 mg is the maximum, in the three modules', () => {
 });
 
 test('terlipressin: same warnings for varices and hepatorenal syndrome', () => {
-  assert.match(modulo('hemorragia-digestiva'), /Terlipresina, no con isquemia.*SpO₂ menor de 90%.*octreótido o somatostatina/);
+  assert.match(modulo('hemorragia-digestiva'), /menos de 50 kg, 1 mg.*Con isquemia coronaria.*SpO₂ menor de 90%.*no va.*Octreótido.*Somatostatina/);
   assert.match(modulo('higado-descompensado'), /Oximetría continua: si baja de 90% o le falta el aire, suspenderla/);
 });
 

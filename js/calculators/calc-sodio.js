@@ -43,7 +43,7 @@ export function compute({ na, peso, act, riesgo }) {
     `<strong>Síntomas graves</strong> (vómitos, convulsiones, somnolencia profunda o coma): SF 3% 150 ml IV en 20 min (2 ml/kg si el peso es extremo); a los 20 min medir el Na mientras pasa el segundo bolo, sin esperar el resultado. Hasta 3 bolos o +5 mEq/L. Si mejora, cortar el 3%.`,
     `<strong>Moderadamente graves</strong> (náuseas, confusión, cefalea): un solo bolo de SF 3% 150 ml (guía europea; la británica 2022 usa el mismo esquema que en los graves); meta +5 mEq/L en 24 h.`,
     `<strong>Límite en 24 h:</strong> +${limit} mEq/L${highRisk ? ' (alto riesgo de desmielinización)' : '; después, +8 en cada 24 h siguientes'}.`,
-    '⚠ Es una estimación: no calcular el volumen total con la fórmula (no cuenta pérdidas ni diuresis). Manda el Na medido: tras los bolos, si mejoró, a las 6 y 12 h; si sigue el SF 3%, c/4 h. Con poliuria el Na puede subir de golpe.',
+    '⚠ Es una estimación: no calcular el volumen total con la fórmula (no cuenta pérdidas ni diuresis). Manda el Na medido: tras los bolos, si mejoró, a las 6 y 12 h; si sigue el SF 3%, después de cada bolo. Con poliuria el Na puede subir de golpe.',
   ];
   return { severity: highRisk ? 'red' : 'amber', score: `+${r1}`, label: `mEq/L por cada bolo de 150 ml de SF 3% (estimado)`, lines, tbw, perBolus, limit };
 }
