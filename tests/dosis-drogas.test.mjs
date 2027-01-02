@@ -118,7 +118,7 @@ test('los cortes de clearance van en franjas: ninguno se pisa con el siguiente',
 test('lo que marcó la última lectura del 26/12 a la noche', () => {
   const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
   assert.match(t('dolor-toracico'), /ClCr de 15 a 29: 1 mg\/kg una vez por día\. Con menos de 15 no va la enoxaparina/);
-  assert.match(t('tvp'), /De elección en embarazo\. Clearance de 15 a 29: una vez por día; con menos de 15 la enoxaparina no va; mejor heparina sódica.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
+  assert.match(t('tvp'), /De elección en embarazo\. Con clearance menor de 30, mejor heparina sódica\. Si no hay bomba o KPTT: con 15 a 29, enoxaparina una vez por día; con menos de 15 no va.*Preferirla con clearance (?:&lt;|<)30.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
   assert.match(t('herpes-genital'), /Valaciclovir, con 10 a 29: el esquema de 1 g c\/12 h pasa a 1 g por día/);
   assert.match(t('sinusitis'), /Con clearance menor de 30, el de 875\/125 no va/);
   assert.match(t('trauma-menor'), /la clindamicina del paso 1 \(si la alergia fue leve, sumada a la cefazolina\)/);
@@ -133,4 +133,10 @@ test('lo que marcó la última lectura del 26/12 a la noche', () => {
   for (const id of ['ginecoobs', 'hta-gestacional']) assert.match(t(id), /[Cc]on clearance menor de 30: 1 g\/h como máximo.*20 g en 48 h contando la carga: se corta a las 15 h/, id);
   assert.match(t('higado-descompensado'), /es una penicilina: con alergia, meropenem; con Stevens-Johnson, necrólisis o DRESS previos, ningún betalactámico.*Piperacilina-tazobactam: c\/8 h con 20 a 39; c\/12 h con menos de 20/);
   for (const d of ['Ciprofloxacina', 'Levofloxacina', 'Claritromicina']) assert.match(tabla(d), /Con acenocumarol, controlar el RIN/, d);
+});
+
+test('TEP y TVP con clearance menor de 30: heparina sódica, y debajo lo que dice la guía estadounidense', () => {
+  const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
+  for (const m of ['tep', 'tvp']) assert.match(t(m), /AHA\/ACC 2026\) difiere:.*no exceptúa al riñón\. Con clearance menor de 30 la pasa a una vez por día/);
+  assert.match(t('tep'), /con clearance de 15 a 29 y sin bomba o KPTT: enoxaparina 1 mg\/kg SC una vez por día; con menos de 15 no va/);
 });

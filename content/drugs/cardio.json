@@ -89,7 +89,7 @@
     {
       "name": "Enoxaparina (Clexane)",
       "indication": "SCA, TEP, TVP",
-      "dose": "1 mg/kg SC c/12h (ClCr 15–29: una vez por día; &lt;15: no) · Angio&shy;plastia primaria: 0,5 mg/kg IV · Con trombo&shy;lítico: ver Dolor torácico",
+      "dose": "1 mg/kg SC c/12h (ClCr 15–29: una vez por día, pero en TEP y TVP mejor heparina sódica; &lt;15: no) · Angio&shy;plastia primaria: 0,5 mg/kg IV · Con trombo&shy;lítico: ver Dolor torácico",
       "caution": "No con trombocitopenia por heparina, actual o previa: la sódica tampoco (ver TEP). Falla renal: ajustar la dosis o heparina sódica"
     },
     {
