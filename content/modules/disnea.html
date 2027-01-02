@@ -24,9 +24,7 @@
   <div class="card"><div class="card-header"><div class="card-ico ico-blue">🔍</div><div class="card-header-text"><div class="card-title">Algoritmo diagnóstico diferencial — primeros 10 minutos</div></div></div>
   <div class="card-body">
     <div class="algo">
-      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Auscultación + SpO₂ + FC + PA — SIMULTÁNEOS al ingreso</div><div class="step-body">
-        Estos 4 datos en 60 segundos orientan el 80% de los diagnósticos.
-      </div></div></div>
+      <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">Auscultación + SpO₂ + FC + PA — SIMULTÁNEOS al ingreso</div><div class="step-body"></div></div></div>
       <div class="step"><div class="step-n">2</div><div class="step-c"><div class="step-title">¿Hay sibilancias?</div><div class="step-body">
         <strong>Sibilancias espiratorias difusas:</strong> Asma severa · EPOC exacerbado · <strong>Anafilaxia</strong> (algo nuevo que comió, tomó o lo picó; urticaria, labios o lengua hinchados, hipotensión; la piel puede estar normal) → <span class="drug">Adrenalina</span> <span class="dose">0,5 mg IM</span> ya (<a class="xref" href="#anafilaxia" onclick="navId('anafilaxia');return false">ver</a>)<br>
         <strong>Sibilancias + crepitantes basales + IY:</strong> IC aguda (asma cardíaca)<br>
@@ -74,10 +72,12 @@
   <div class="card"><div class="card-body">
     <div class="algo">
       <div class="step"><div class="step-n crit">1</div><div class="step-c"><div class="step-title">O₂ suplementario — objetivo según diagnóstico</div><div class="step-body">
-        <strong>Mayoría de causas:</strong> SpO₂ objetivo ≥94% → cánula nasal 2–4 L/min o máscara simple<br>
-        <strong>EPOC:</strong> SpO₂ objetivo 88–92% → Venturi 24–28% o cánula 1–2 L/min (evitar hipercapnia)<br>
-        <strong>Asma:</strong> SpO₂ objetivo 92–95% (ver <a class="xref" href="#asma" onclick="navId('asma');return false">módulo Asma</a>)<br>
-        <strong>SpO₂ &lt;90% refractaria:</strong> máscara con reservorio 10–15 L/min
+        <strong>SpO₂ &lt;85%, o no llega al objetivo (salvo EPOC):</strong> máscara con reservorio a 15 L/min<br>
+        <strong>Mayoría de causas:</strong> SpO₂ objetivo 94–98% → cánula nasal 2–4 L/min o máscara simple<br>
+        <strong>Edema pulmonar o infarto:</strong> solo si SpO₂ &lt;90%<br>
+        <strong>Monóxido:</strong> máscara con reservorio a 15 L/min, aunque el oxímetro dé normal<br>
+        <strong>EPOC:</strong> SpO₂ objetivo 88–92% → Venturi 24–28% o cánula 1–2 L/min (evitar hipercapnia). Si no llega a 88%: cánula 2–6 L/min o máscara simple a 5 L/min, y gases ya. En shock, sepsis grave o paro: reservorio a 15 L/min hasta tener los gases<br>
+        <strong>Asma:</strong> SpO₂ objetivo 92–95% (ver <a class="xref" href="#asma" onclick="navId('asma');return false">módulo Asma</a>)
       </div></div></div>
       <div class="step"><div class="step-n crit">2</div><div class="step-c"><div class="step-title">Posición</div><div class="step-body">
         Sentado o semi-fowler 45° en IC/EPA y asma<br>
@@ -92,8 +92,8 @@
       </div></div></div>
       <div class="step"><div class="step-n">4</div><div class="step-c"><div class="step-title">IOT de secuencia rápida — si VMNI falla o contraindicada</div><div class="step-body">
         GCS ≤8 · PaO₂/FiO₂ &lt;100 · acidosis <strong>respiratoria</strong> grave (pH &lt;7,20 con PaCO₂ alta) · agotamiento · apnea<br><strong>Si la acidosis es metabólica</strong> (cetoacidosis, salicilatos, falla renal), respirar rápido es lo que lo compensa: tratar la causa y evitar intubar. Si no hay otra: el más experto, apnea mínima y frecuencia alta en el respirador<br>
-        <span class="drug">Etomidato</span> <span class="dose">0,3 mg/kg IV</span> (inducción, estabilidad hemodinámica; suprime transitoriamente el eje suprarrenal)<br>
-        O <span class="drug">Ketamina</span> <span class="dose">1,5 mg/kg IV</span> (broncodilatador, útil en asma)<br>
+        <span class="drug">Etomidato</span> <span class="dose">0,3 mg/kg IV</span>; en shock o mayores, <span class="dose">0,15–0,2 mg/kg</span><br>
+        O <span class="drug">Ketamina</span> <span class="dose">1,5 mg/kg IV</span>; en shock, <span class="dose">0,5–1 mg/kg</span> (broncodilatador, útil en asma)<br>
         + <span class="drug">Succinilcolina</span> <span class="dose">1,5 mg/kg IV</span> (actúa en 45–60 s). <strong>No</strong> con hiperkalemia, miopatía, denervación, inmovilización larga o hipertermia maligna propia o familiar, ni pasadas 24 h de una quemadura grave, aplastamiento, politraumatismo, ACV o lesión medular: paro por potasio<br>
         O <span class="drug">Rocuronio</span> <span class="dose">1,2 mg/kg IV</span> (actúa en 60 s, dura cerca de 1 h).<br>
         En la crisis asmática: <span class="drug">Ketamina</span> + <span class="drug">Rocuronio</span> (ver <a class="xref" href="#asma" onclick="navId('asma');return false">módulo Asma</a>)
@@ -101,4 +101,4 @@
     </div>
   </div></div>
 </div>
-<p class="src-line">Fuentes de las contraindicaciones de la succinilcolina: fichas técnicas de la AEMPS y la FDA · ATLS 11.ª ed. (ACS, 2025) · Cardona et al., World Allergy Organization 2020 (anafilaxia) · Mosier et al., vía aérea fisiológicamente difícil, West J Emerg Med 2015;16:1109 · Ministerio de Salud de la Nación, guía de monóxido de carbono (2019) · ESC 2026 (insuficiencia cardíaca), Eur Heart J 2026;47:5346. Revisión: 2026-12.</p>
+<p class="src-line">Fuentes de las contraindicaciones de la succinilcolina: fichas técnicas de la AEMPS y la FDA · ATLS 11.ª ed. (ACS, 2025) · Cardona et al., World Allergy Organization 2020 (anafilaxia) · Mosier et al., vía aérea fisiológicamente difícil, West J Emerg Med 2015;16:1109 · Ministerio de Salud de la Nación, guía de monóxido de carbono (2019) · ESC 2026 (insuficiencia cardíaca), Eur Heart J 2026;47:5346 · O'Driscoll et al., British Thoracic Society 2017 (oxígeno). Revisión: 2027-01.</p>

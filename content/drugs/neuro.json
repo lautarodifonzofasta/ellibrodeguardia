@@ -42,25 +42,25 @@
       "name": "Fenitoína (Epamin)",
       "indication": "Status epiléptico 2ª línea",
       "dose": "20 mg/kg IV (máx 1500 mg), a no más de 50 mg/min; en mayores o cardiópatas, a no más de 25 mg/min",
-      "caution": "Solo en SF, con ECG y presión. No con bradicardia ni bloqueo AV"
+      "caution": "Solo en SF, con ECG y presión. No con bradicardia ni bloqueo AV. Si ya toma fenitoína, mejor levetiracetam"
     },
     {
       "name": "Alteplase (Actilyse)",
       "indication": "ACV isquémico, TEP masivo, IAM",
-      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg), 10% en bolo y el resto en 60 min · TEP: 10 mg en bolo + 90 mg en 2 h (&lt;65 kg: total máx 1,5 mg/kg); en paro, 50 mg en bolo · IAM: es otro esquema, ver Dolor torácico",
-      "caution": "Hemorragia. Contraindicaciones absolutas."
+      "dose": "ACV: 0,9 mg/kg IV (máx 90 mg), 10% en bolo y el resto en 60 min; antes del bolo, tirar lo que pasa de la dosis total · TEP: 10 mg en bolo + 90 mg en 2 h (&lt;65 kg: total máx 1,5 mg/kg); en paro, 50 mg en bolo · IAM: es otro esquema, ver Dolor torácico",
+      "caution": "Repasar las contraindicaciones en voz alta. En el ACV, 24 h sin ácido acetilsalicílico ni heparina"
     },
     {
       "name": "Dexametasona (Fortecortin)",
       "indication": "Edema cerebral por tumor, meningitis",
-      "dose": "Edema: 10 mg IV → 4 mg c/6h · Meningitis: 0,15 mg/kg c/6h",
+      "dose": "Edema: 10 mg IV → 4 mg c/6h · Meningitis: 10 mg IV c/6h × 4 días, antes o con el antibiótico",
       "caution": "No en el traumatismo de cráneo: aumenta las muertes. Hiperglucemia, infección"
     },
     {
       "name": "Manitol 20%",
       "indication": "Hipertensión endocraneal, glaucoma agudo",
       "dose": "Signos de herniación: 0,25–1 g/kg IV en 20–30 min · Glaucoma agudo: 1–1,5 g/kg IV en 30–45 min",
-      "caution": "No con hipotensión, anuria, edema de pulmón ni insuficiencia cardíaca descompensada. Monitorear osmolaridad."
+      "caution": "No en diálisis ni si no orina, ni con hipotensión, edema de pulmón o insuficiencia cardíaca descompensada. Si el frasco tiene cristales, no pasarlo así. Monitorear osmolaridad."
     },
     {
       "name": "Haloperidol (Haldol)",
