@@ -118,7 +118,7 @@ test('los cortes de clearance van en franjas: ninguno se pisa con el siguiente',
 test('lo que marcó la última lectura del 26/12 a la noche', () => {
   const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
   assert.match(t('dolor-toracico'), /ClCr de 15 a 29: 1 mg\/kg una vez por día\. Con menos de 15 no va la enoxaparina/);
-  assert.match(t('tvp'), /De elección en embarazo\. Clearance de 15 a 29: una vez por día; con menos de 15 la enoxaparina no va; mejor heparina sódica.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
+  assert.match(t('tvp'), /De elección en embarazo\. Con clearance menor de 30, mejor heparina sódica\. Si no hay bomba o KPTT: con 15 a 29, enoxaparina una vez por día; con menos de 15 no va.*Preferirla con clearance (?:&lt;|<)30.*Enoxaparina con clearance de 15 a 29: 20–30 mg por día; con menos de 15 no va/);
   assert.match(t('herpes-genital'), /Valaciclovir, con 10 a 29: el esquema de 1 g c\/12 h pasa a 1 g por día/);
   assert.match(t('sinusitis'), /Con clearance menor de 30, el de 875\/125 no va/);
   assert.match(t('trauma-menor'), /la clindamicina del paso 1 \(si la alergia fue leve, sumada a la cefazolina\)/);
