@@ -134,3 +134,9 @@ test('lo que marcó la última lectura del 26/12 a la noche', () => {
   assert.match(t('higado-descompensado'), /es una penicilina: con alergia, meropenem; con Stevens-Johnson, necrólisis o DRESS previos, ningún betalactámico.*Piperacilina-tazobactam: c\/8 h con 20 a 39; c\/12 h con menos de 20/);
   for (const d of ['Ciprofloxacina', 'Levofloxacina', 'Claritromicina']) assert.match(tabla(d), /Con acenocumarol, controlar el RIN/, d);
 });
+
+test('TEP y TVP con clearance menor de 30: heparina sódica, y debajo lo que dice la guía estadounidense', () => {
+  const t = (id) => plano(leer(`modules/${id}.html`)).replace(/\s+([.,;:)])/g, '$1');
+  for (const m of ['tep', 'tvp']) assert.match(t(m), /AHA\/ACC 2026\) difiere:.*no exceptúa al riñón\. Con clearance menor de 30 la pasa a una vez por día/);
+  assert.match(t('tep'), /con clearance de 15 a 29 y sin bomba o KPTT: enoxaparina 1 mg\/kg SC una vez por día; con menos de 15 no va/);
+});
